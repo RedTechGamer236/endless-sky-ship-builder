@@ -13084,7 +13084,7 @@
       "large explosion": "40",
       "huge explosion": "10",
       "final explode": "\"final explosion large\"",
-      "description": "The Carrier is more than just a warship: it is practically a mobile space station, with docking bays for an entire squadron of drones and fighters and enough crew to fill a small village. Although designed primarily for engaging enemies from a distance, a Carrier can also do significant damage in close combat."
+      "description": "The Carrier is more than just a warship: it is practically a mobile space station, with docking bays for an entire squadron of drones and fighters, and enough crew to fill a small village. It is designed to hang back during engagements, relying on its carried drones and fighters to directly engage enemies while providing fire support with its long-ranged weaponry."
     },
     {
       "name": "Class C Freighter",
@@ -23920,6 +23920,7 @@
       "bays": [],
       "sprite": "ship/wardragon",
       "thumbnail": "thumbnail/wardragon",
+      "never disabled": true,
       "administrative cost": "11",
       "attributes": {
         "category": "Heavy Warship",
@@ -24249,6 +24250,7 @@
       "bays": [],
       "sprite": "ship/modified boxwing",
       "thumbnail": "thumbnail/modified boxwing",
+      "never disabled": true,
       "administrative cost": "2",
       "attributes": {
         "category": "Interceptor",
@@ -24397,6 +24399,7 @@
       "bays": [],
       "sprite": "ship/battleship",
       "thumbnail": "thumbnail/battleship",
+      "never disabled": true,
       "administrative cost": "8",
       "attributes": {
         "category": "Heavy Warship",
@@ -24555,6 +24558,7 @@
       "bays": [],
       "sprite": "ship/modified ladybug",
       "thumbnail": "ship/modified ladybug",
+      "never disabled": true,
       "administrative cost": "6",
       "attributes": {
         "category": "Medium Warship",
@@ -24639,6 +24643,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/waverider",
+      "never disabled": true,
       "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
@@ -24749,6 +24754,7 @@
       "bays": [],
       "sprite": "ship/hauler vi",
       "thumbnail": "thumbnail/hauler vi",
+      "never disabled": true,
       "administrative cost": "5",
       "attributes": {
         "category": "Heavy Freighter",
@@ -27325,7 +27331,7 @@
       "large explosion": "50",
       "huge explosion": "15",
       "final explode": "\"final explosion large\" 1",
-      "description": "With the advent of more powerful ramscoops, the need for extensive propellant logistics networks all but disappeared. The Swan had the misfortune of being born as a tanker; as such, it had to survive as nothing more than a set of detailed drawings inside some dusty folders. Eventually, decades after its conception, the need for such a vehicle became apparent and production could finally begin. \tOn top of its fuel-storage capabilities, the Swan makes for an interesting warship in its own right. Four drone bays have been added below its fuel-bearing wings, each a fair bit larger than the Terns they tend to carry. On top of this, despite not being nearly as well-shielded, its weapons complement nears that of the Albatross: in essence, the largest support ship the Remnant have built."
+      "description": "With the advent of more powerful ramscoops, the need for extensive propellant logistics networks all but disappeared. The Swan had the misfortune of being born as a tanker; as such, it had to survive as nothing more than a set of detailed drawings inside some dusty folders. Eventually, decades after its conception, the need for such a vehicle became apparent and production could finally begin. \tOn top of its fuel-storage capabilities, the Swan makes for an interesting warship in its own right. Four drone bays have been added below its fuel-bearing wings, each a fair bit larger than the Terns they tend to carry. On top of this, despite not being nearly as well-shielded, its weapons complement nears that of the Albatross: in essence, it is the largest support ship the Remnant have built."
     },
     {
       "name": "Tern",
@@ -27787,6 +27793,473 @@
       "description": "The Sheragi, being too large to effectively pilot ships this small, invested heavily in the development of autonomous fighters. The hardware that controls this isn't much more complex than the combat drones in human space, but it is bigger, and the lack of life support systems and amenities for a pilot allows it to carry extra outfitting space. \tThe fighter also comes equipped with a powerful hull repair system to aid in its survival. This system doesn't work while the fighter is under fire, though, requiring the fighter to have not taken damage for a short while before activating. \tFighters do not come equipped with a hyperdrive. You cannot carry a fighter unless you have a ship in your fleet with a fighter bay."
     },
     {
+      "name": "Resja, of the Nine Eyes",
+      "engines": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "reverseEngines": [],
+      "steeringEngines": [],
+      "guns": [
+        {
+          "x": 4,
+          "y": -73,
+          "gun": ""
+        },
+        {
+          "x": -4,
+          "y": -73,
+          "gun": ""
+        },
+        {
+          "x": 0,
+          "y": -72,
+          "gun": ""
+        },
+        {
+          "x": 7,
+          "y": -72,
+          "gun": ""
+        },
+        {
+          "x": -7,
+          "y": -72,
+          "gun": ""
+        },
+        {
+          "x": 34,
+          "y": -20,
+          "gun": ""
+        },
+        {
+          "x": -34,
+          "y": -20,
+          "gun": ""
+        },
+        {
+          "x": 32,
+          "y": -19,
+          "gun": ""
+        },
+        {
+          "x": -32,
+          "y": -19,
+          "gun": ""
+        }
+      ],
+      "turrets": [],
+      "bays": [],
+      "Resjan, of the Nine Eyes": true,
+      "sprite": "ship/resja of the nine eyes",
+      "thumbnail": "thumbnail/resja of the nine eyes",
+      "never disabled": true,
+      "attributes": {
+        "category": "Medium Warship",
+        "cost": 55000000,
+        "shields": 4000,
+        "hull": 62500,
+        "automaton": 1,
+        "bunks": 18,
+        "mass": 440,
+        "drag": 4.2,
+        "heat dissipation": 0.5,
+        "fuel capacity": 400,
+        "cargo space": 10,
+        "outfit space": 382,
+        "weapon capacity": 153,
+        "hull repair rate": 1.25,
+        "hull energy": 1.75,
+        "hull heat": 1.75,
+        "multimodal armor": 1,
+        "#": [
+          "Resja uses their shields for attack, not defense.",
+          "Their permeable shields won't stop special damage, so this makes these ships less vulnerable to it.",
+          "For protection against missiles",
+          "Engines"
+        ],
+        "shield generation multiplier": 1,
+        "high shield permeability": 1,
+        "low shield permeability": 1,
+        "heat protection": 1,
+        "ion protection": 1,
+        "scramble protection": 1,
+        "slowing protection": 1,
+        "corrosion protection": 1,
+        "discharge protection": 1,
+        "burn protection": 1,
+        "radar jamming": 80,
+        "optical jamming": 80,
+        "thrust": 82,
+        "thrusting shields": 1.4,
+        "thrusting heat": 3.15,
+        "flare sprite": "effect/predecessor flare",
+        "flare sound": "ion large",
+        "turn": 1850,
+        "turning shields": 0.95,
+        "turning energy": 3.15,
+        "turning heat": 2.54,
+        "steering flare sound": "ion large",
+        "afterburner thrust": 123,
+        "afterburner shields": 12.2,
+        "afterburner heat": 8.3,
+        "afterburner energy": 4.8,
+        "afterburner effect": "resja afterburner",
+        "weapon": {
+          "blast radius": 100,
+          "shield damage": 1000,
+          "hull damage": 500,
+          "hit force": 1500
+        }
+      },
+      "tiny explosion": "18",
+      "small explosion": "36",
+      "medium explosion": "24",
+      "large explosion": "8",
+      "final explode": "\"final explosion medium\"",
+      "description": "Resja engraved the hull of each of the ships that bore their name personally, carving into the squirming metal a poem that they came to know by heart: Four eyes for Houses who're no longer there, Three for the cursed stars' shimmering flare, Two for the bitter rings, blinking with light, And a final one missing, lost to the night."
+    },
+    {
+      "name": "Hasur, Vowsworn",
+      "engines": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "reverseEngines": [],
+      "steeringEngines": [],
+      "guns": [
+        {
+          "x": -12,
+          "y": -64,
+          "gun": ""
+        },
+        {
+          "x": -7,
+          "y": -60,
+          "gun": ""
+        },
+        {
+          "x": 7,
+          "y": -60,
+          "gun": ""
+        },
+        {
+          "x": 12,
+          "y": -64,
+          "gun": ""
+        }
+      ],
+      "turrets": [],
+      "bays": [],
+      "Hasuran, Vowsworn": true,
+      "sprite": "ship/hasur vowsworn",
+      "thumbnail": "thumbnail/hasur vowsworn",
+      "never disabled": true,
+      "attributes": {
+        "category": "Light Warship",
+        "cost": 55000000,
+        "shields": 2500,
+        "hull": 39200,
+        "automaton": 1,
+        "bunks": 10,
+        "mass": 280,
+        "drag": 3.2,
+        "heat dissipation": 0.6,
+        "fuel capacity": 400,
+        "cargo space": 10,
+        "outfit space": 310,
+        "weapon capacity": 96,
+        "hull repair rate": 1.25,
+        "hull energy": 1.75,
+        "hull heat": 1.75,
+        "multimodal armor": 1,
+        "#": [
+          "Hasur uses their shields for attack, not defense.",
+          "Their permeable shields won't stop special damage, so this makes these ships less vulnerable to it.",
+          "For protection against missiles",
+          "Engines"
+        ],
+        "shield generation multiplier": 1,
+        "high shield permeability": 1,
+        "low shield permeability": 1,
+        "heat protection": 1,
+        "ion protection": 1,
+        "scramble protection": 1,
+        "slowing protection": 1,
+        "corrosion protection": 1,
+        "discharge protection": 1,
+        "burn protection": 1,
+        "radar jamming": 80,
+        "optical jamming": 80,
+        "thrust": 49,
+        "thrusting shields": 0.84,
+        "thrusting heat": 1.9,
+        "flare sprite": "effect/predecessor flare",
+        "flare sound": "ion large",
+        "turn": 1110,
+        "turning shields": 0.55,
+        "turning energy": 1.9,
+        "turning heat": 1.5,
+        "steering flare sound": "ion large",
+        "afterburner thrust": 74,
+        "afterburner shields": 7.3,
+        "afterburner heat": 5,
+        "afterburner energy": 2.9,
+        "afterburner effect": "hasur afterburner",
+        "weapon": {
+          "blast radius": 100,
+          "shield damage": 1000,
+          "hull damage": 500,
+          "hit force": 1500
+        }
+      },
+      "tiny explosion": "18",
+      "small explosion": "36",
+      "medium explosion": "24",
+      "large explosion": "8",
+      "final explode": "\"final explosion medium\"",
+      "description": "One would think that, immured deep within those hostile, rotting abscesses of the stars, the constructs of the foolish Myiara would prove themselves inadequate; that their artificial minds would splinter and falter and crumble like their so-false flesh, festering on the bone. And yet they remain, eternally dying but never dead, consumed by programmed rage and unknowable perception. The constructs will keep their promises, interloper: \tThey'll kill you. They'll do it quick."
+    },
+    {
+      "name": "Queru, Luminous Gaze",
+      "engines": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "reverseEngines": [],
+      "steeringEngines": [],
+      "guns": [
+        {
+          "x": 0,
+          "y": -70,
+          "gun": ""
+        }
+      ],
+      "turrets": [
+        {
+          "x": 32,
+          "y": -21,
+          "turret": ""
+        },
+        {
+          "x": -32,
+          "y": -21,
+          "turret": ""
+        }
+      ],
+      "bays": [],
+      "Querun, Luminous Gazes": true,
+      "sprite": "ship/queru luminous gaze",
+      "thumbnail": "thumbnail/queru luminous gaze",
+      "never disabled": true,
+      "attributes": {
+        "category": "Light Warship",
+        "cost": 55000000,
+        "shields": 4200,
+        "hull": 32500,
+        "automaton": 1,
+        "bunks": 14,
+        "mass": 260,
+        "drag": 3.2,
+        "heat dissipation": 0.65,
+        "fuel capacity": 400,
+        "cargo space": 10,
+        "outfit space": 320,
+        "weapon capacity": 116,
+        "hull repair rate": 1.25,
+        "hull energy": 1.75,
+        "hull heat": 1.75,
+        "multimodal armor": 1,
+        "#": [
+          "Hasur uses their shields for attack, not defense.",
+          "Their permeable shields won't stop special damage, so this makes these ships less vulnerable to it.",
+          "For protection against missiles",
+          "Engines"
+        ],
+        "shield generation multiplier": 1,
+        "high shield permeability": 1,
+        "low shield permeability": 1,
+        "heat protection": 1,
+        "ion protection": 1,
+        "scramble protection": 1,
+        "slowing protection": 1,
+        "corrosion protection": 1,
+        "discharge protection": 1,
+        "burn protection": 1,
+        "radar jamming": 80,
+        "optical jamming": 80,
+        "thrust": 49,
+        "thrusting shields": 0.84,
+        "thrusting heat": 1.9,
+        "flare sprite": "effect/predecessor flare",
+        "flare sound": "ion large",
+        "turn": 1110,
+        "turning shields": 0.55,
+        "turning energy": 1.9,
+        "turning heat": 1.5,
+        "steering flare sound": "ion large",
+        "afterburner thrust": 74,
+        "afterburner shields": 7.3,
+        "afterburner heat": 5,
+        "afterburner energy": 2.9,
+        "afterburner effect": "queru afterburner",
+        "weapon": {
+          "blast radius": 100,
+          "shield damage": 1000,
+          "hull damage": 500,
+          "hit force": 1500
+        }
+      },
+      "tiny explosion": "18",
+      "small explosion": "36",
+      "medium explosion": "24",
+      "large explosion": "8",
+      "final explode": "\"final explosion medium\"",
+      "description": "Queru came last, and was the most inspired of the three, eviscerating at a distance before it could even be seen. For their part, Resja hated it - but by then, Resja's fate had long been sealed."
+    },
+    {
+      "name": "Valkkyiara-Khorasaqra",
+      "engines": [
+        {
+          "x": -5,
+          "y": 69
+        },
+        {
+          "x": 5,
+          "y": 69
+        }
+      ],
+      "reverseEngines": [
+        {
+          "x": -28,
+          "y": 0,
+          "position": "over"
+        },
+        {
+          "x": 28,
+          "y": 0,
+          "position": "over"
+        }
+      ],
+      "steeringEngines": [
+        {
+          "x": -10,
+          "y": -65,
+          "position": "right"
+        },
+        {
+          "x": 10,
+          "y": -65,
+          "position": "left"
+        },
+        {
+          "x": -28,
+          "y": 0,
+          "position": "over"
+        },
+        {
+          "x": 28,
+          "y": 0,
+          "position": "over"
+        }
+      ],
+      "guns": [
+        {
+          "x": -31,
+          "y": -22,
+          "gun": ""
+        },
+        {
+          "x": -27,
+          "y": -28,
+          "gun": ""
+        },
+        {
+          "x": -22,
+          "y": -36,
+          "gun": ""
+        },
+        {
+          "x": 31,
+          "y": -22,
+          "gun": ""
+        },
+        {
+          "x": 27,
+          "y": -28,
+          "gun": ""
+        },
+        {
+          "x": 21,
+          "y": -36,
+          "gun": ""
+        },
+        {
+          "x": 0,
+          "y": -110,
+          "gun": ""
+        }
+      ],
+      "turrets": [
+        {
+          "x": 0,
+          "y": 36,
+          "turret": ""
+        },
+        {
+          "x": 0,
+          "y": -26,
+          "turret": ""
+        }
+      ],
+      "bays": [],
+      "sprite": "ship/valkkyiara-khorasaqra",
+      "thumbnail": "thumbnail/valkkyiara-khorasaqra",
+      "plural": "\"Valkkyiara-Khorasaqran\"",
+      "never disabled": true,
+      "attributes": {
+        "category": "Medium Warship",
+        "cost": 400000000,
+        "shields": 12500,
+        "hull": 95000,
+        "hull repair rate": 4.75,
+        "hull energy": 4.75,
+        "hull heat": 4.75,
+        "required crew": 22,
+        "bunks": 30,
+        "mass": 775,
+        "drag": 8,
+        "heat dissipation": 0.5,
+        "fuel capacity": 1200,
+        "cargo space": 25,
+        "outfit space": 606,
+        "weapon capacity": 285,
+        "engine capacity": 120,
+        "spinal mount": 1,
+        "ramscoop": 6,
+        "multimodal armor": 1,
+        "weapon": {
+          "blast radius": 100,
+          "shield damage": 1000,
+          "hull damage": 500,
+          "hit force": 1500
+        }
+      },
+      "leak": "50 50",
+      "flame": "30 80",
+      "tiny explosion": "18",
+      "small explosion": "36",
+      "medium explosion": "24",
+      "large explosion": "8",
+      "final explode": "\"final explosion medium\"",
+      "description": "During the collapse of their Predecessors' empire, the High Houses of the Myiara stored away as much of their wealth and property as they could manage. Included in this were their private fleets of warships, by now passed down for over a thousand years as priceless family heirlooms. Despite being far more powerful than anything else in Successor space, these vessels almost never leave the ground, since the High Houses have no desire to risk these irreplaceable ships that are so deeply intertwined with their family history. \tBy the time of the collapse, the Valkkyiara-Khorasaqra was already a time-proven design; a clean and elegant expression of Myiaran martial artistry. Clad in dense mirrored armor, these mostly saw action in conflicts between the Houses, using their high speed and long-ranged weapons to menace colonies and outmaneuver more lumbering warships."
+    },
+    {
       "name": "Aaulqra",
       "engines": [
         {
@@ -28026,6 +28499,134 @@
       "large explosion": "8",
       "final explode": "\"final explosion medium\"",
       "description": "The Successors have a relatively small population and therefore are not in great need of large transport vessels. However, transporting passengers entirely by shuttle lacks a degree of comfort and security, so for longer journeys, the Successors use this dedicated transport ship. While unarmed by default, it is fast enough to escape most ships that might mean it harm."
+    },
+    {
+      "name": "Ejniisde-Khora",
+      "engines": [
+        {
+          "x": 25,
+          "y": 67
+        },
+        {
+          "x": -25,
+          "y": 67
+        }
+      ],
+      "reverseEngines": [
+        {
+          "x": 26,
+          "y": -22,
+          "position": "zoom .8"
+        },
+        {
+          "x": -26,
+          "y": -22,
+          "position": "zoom .8"
+        }
+      ],
+      "steeringEngines": [
+        {
+          "x": 7,
+          "y": -83,
+          "position": "angle 270"
+        },
+        {
+          "x": -7,
+          "y": -83,
+          "position": "angle 90"
+        },
+        {
+          "x": -6,
+          "y": 99,
+          "position": "angle 90"
+        },
+        {
+          "x": 6,
+          "y": 99,
+          "position": "angle 270"
+        }
+      ],
+      "guns": [
+        {
+          "x": 0,
+          "y": -106,
+          "gun": ""
+        },
+        {
+          "x": 18,
+          "y": -35,
+          "gun": ""
+        },
+        {
+          "x": -18,
+          "y": -35,
+          "gun": ""
+        },
+        {
+          "x": 22,
+          "y": -30,
+          "gun": ""
+        },
+        {
+          "x": -18,
+          "y": -35,
+          "gun": ""
+        }
+      ],
+      "turrets": [
+        {
+          "x": 0,
+          "y": 24,
+          "turret": ""
+        },
+        {
+          "x": 22,
+          "y": 10,
+          "turret": ""
+        },
+        {
+          "x": -22,
+          "y": 10,
+          "turret": ""
+        }
+      ],
+      "bays": [],
+      "Ejniisden-Khora": true,
+      "sprite": "ship/ejniisde-khora",
+      "thumbnail": "thumbnail/ejniisde-khora",
+      "attributes": {
+        "licenses": {
+          "description": "\"Successor\""
+        },
+        "category": "Medium Warship",
+        "cost": 4100000,
+        "shields": 4240,
+        "hull": 28650,
+        "required crew": 29,
+        "bunks": 44,
+        "mass": 612,
+        "drag": 4.9,
+        "heat dissipation": 0.6,
+        "fuel capacity": 700,
+        "cargo space": 40,
+        "outfit space": 355,
+        "weapon capacity": 146,
+        "engine capacity": 100,
+        "weapon": {
+          "blast radius": 100,
+          "shield damage": 1000,
+          "hull damage": 500,
+          "hit force": 1500
+        }
+      },
+      "leak": "50 50",
+      "flame": "30 80",
+      "tiny explosion": "18",
+      "small explosion": "36",
+      "medium explosion": "24",
+      "large explosion": "8",
+      "final explode": "\"final explosion medium\"",
+      "description": "Only very few figures within the largely destitute People's Houses have the resources to assemble such an extensively-modified vessel. The comfortable passenger quarters of the stock Ejniisde have been replaced with barracks and the star liner's lightweight hull has been laid over with heavy, multi-layered armor that shields a substantially expanded weapons suite. \tThe construction of illegal warships such as these by the People's Houses has been a noted concern in many recent councils between the High Houses, prompting an increase in the size and prominence of their own military fleets."
     },
     {
       "name": "Kaskhorade",
@@ -29239,6 +29840,120 @@
       "large explosion": "8",
       "final explode": "\"final explosion medium\"",
       "description": "Navigating the stars with the grace of a flitting bird, the compact Vujlet is a mass-produced High Houses warship flexible enough to serve in a variety of light-duty roles. Large enough to operate as a self-sufficient unit, these vessels serve as a useful bridge between short-ranged and relatively vulnerable interceptors, and larger, more resource-intensive warships that can be much more expensive to build and operate. \tThe design was originally employed by House Kaatrij as a stealth reconnaissance vessel that made use of their then-recently-developed cloaking technology. As the alliance between the New Houses strengthened, the plans for the Vujlet were distributed among them, and the light warship rapidly became a mainstay of their fleets. Unfortunately, without the materials present in their Predecessors' domain, House Kaatrij has been unable to manufacture stealth equipment for the Vujlet in the modern era."
+    },
+    {
+      "name": "Vujlet-Usaqri",
+      "engines": [
+        {
+          "x": -16,
+          "y": 49
+        },
+        {
+          "x": 16,
+          "y": 49
+        }
+      ],
+      "reverseEngines": [
+        {
+          "x": -16,
+          "y": -6,
+          "position": "over"
+        },
+        {
+          "x": 16,
+          "y": -5,
+          "position": "over"
+        }
+      ],
+      "steeringEngines": [
+        {
+          "x": -4,
+          "y": -53,
+          "position": "over"
+        },
+        {
+          "x": 4,
+          "y": -53,
+          "position": "over"
+        },
+        {
+          "x": -28,
+          "y": 34,
+          "position": "over"
+        },
+        {
+          "x": 28,
+          "y": 34,
+          "position": "over"
+        }
+      ],
+      "guns": [
+        {
+          "x": -6,
+          "y": -46,
+          "gun": ""
+        },
+        {
+          "x": 6,
+          "y": -46,
+          "gun": ""
+        },
+        {
+          "x": -9,
+          "y": -30,
+          "gun": ""
+        },
+        {
+          "x": 9,
+          "y": -30,
+          "gun": ""
+        }
+      ],
+      "turrets": [],
+      "bays": [],
+      "Vujleten-Usaqri": true,
+      "sprite": "ship/vujlet modified",
+      "thumbnail": "thumbnail/vujlet modified",
+      "attributes": {
+        "licenses": {
+          "description": "\"High Houses\""
+        },
+        "category": "Light Warship",
+        "cost": 10350000,
+        "shields": 4200,
+        "hull": 16300,
+        "required crew": 4,
+        "bunks": 6,
+        "mass": 245,
+        "drag": 3.8,
+        "heat dissipation": 0.65,
+        "fuel capacity": 600,
+        "cargo space": 10,
+        "outfit space": 280,
+        "weapon capacity": 105,
+        "engine capacity": 85,
+        "multimodal armor": 1,
+        "hull repair rate": 0.815,
+        "hull energy": 1.18,
+        "hull heat": 1.18,
+        "cloak": 0.02,
+        "cloaking fuel": 0.04,
+        "cloaking shields": 4,
+        "weapon": {
+          "blast radius": 100,
+          "shield damage": 1000,
+          "hull damage": 500,
+          "hit force": 1500
+        }
+      },
+      "leak": "50 50",
+      "flame": "30 80",
+      "tiny explosion": "18",
+      "small explosion": "36",
+      "medium explosion": "24",
+      "large explosion": "8",
+      "final explode": "\"final explosion medium\"",
+      "description": "The first prototype cloaks produced by the old House Kaatrij nearly eighteen hundred years ago were far from the adaptable and reliable technology they are today, each one consuming the power output of a large fusion reactor. Only once the House's engineers started to incorporate a ship's shielding into the cloak's operation was it made truly practical; hence, even today, the efficient cloak of the Vujlet-Usaqri relies on a steady stream of shield energy to operate. As a result, this modified variant of the Vujlet features a higher-capacity shield grid and more crew to maintain it. \tThe Vujlet-Usaqri's cloaking technology is integrated with its hull and cannot be removed. Optimized for general use, it draws a moderate amount of fuel and shields while active."
     },
     {
       "name": "Vyrmeid",
@@ -40991,6 +41706,174 @@
       "baseShip": "Ra'at Ik 621"
     },
     {
+      "name": "Kestrel (Kestrel (MZ))",
+      "engines": [
+        {
+          "x": -14,
+          "y": 177
+        },
+        {
+          "x": 14,
+          "y": 177
+        }
+      ],
+      "reverseEngines": [],
+      "steeringEngines": [],
+      "guns": [
+        {
+          "x": -75,
+          "y": 57,
+          "gun": ""
+        },
+        {
+          "x": 75,
+          "y": 57,
+          "gun": ""
+        },
+        {
+          "x": -75,
+          "y": 57,
+          "gun": ""
+        },
+        {
+          "x": 75,
+          "y": 57,
+          "gun": ""
+        },
+        {
+          "x": -53,
+          "y": 61,
+          "gun": ""
+        },
+        {
+          "x": 53,
+          "y": 61,
+          "gun": ""
+        },
+        {
+          "x": -53,
+          "y": 61,
+          "gun": ""
+        },
+        {
+          "x": 53,
+          "y": 61,
+          "gun": ""
+        },
+        {
+          "x": -31,
+          "y": 66,
+          "gun": ""
+        },
+        {
+          "x": 31,
+          "y": 66,
+          "gun": ""
+        },
+        {
+          "x": -31,
+          "y": 66,
+          "gun": ""
+        },
+        {
+          "x": 31,
+          "y": 66,
+          "gun": ""
+        }
+      ],
+      "turrets": [
+        {
+          "x": -7,
+          "y": -4,
+          "turret": ""
+        },
+        {
+          "x": 7,
+          "y": -4,
+          "turret": ""
+        },
+        {
+          "x": -7,
+          "y": -4,
+          "turret": ""
+        },
+        {
+          "x": 7,
+          "y": -4,
+          "turret": ""
+        },
+        {
+          "x": -23,
+          "y": 14,
+          "turret": ""
+        },
+        {
+          "x": 23,
+          "y": 14,
+          "turret": ""
+        },
+        {
+          "x": -23,
+          "y": 14,
+          "turret": ""
+        },
+        {
+          "x": 23,
+          "y": 14,
+          "turret": ""
+        }
+      ],
+      "bays": [
+        {
+          "type": "Fighter",
+          "x": -46,
+          "y": 106,
+          "position": "under",
+          "launch effect": "human internal"
+        },
+        {
+          "type": "Fighter",
+          "x": 46,
+          "y": 106,
+          "position": "under",
+          "launch effect": "human internal"
+        }
+      ],
+      "sprite": "ship/kestreloriginal",
+      "thumbnail": "thumbnail/kestreloriginal",
+      "administrative cost": "7",
+      "attributes": {
+        "category": "Heavy Warship",
+        "cost": 14700000,
+        "shields": 19400,
+        "hull": 7200,
+        "required crew": 64,
+        "bunks": 128,
+        "mass": 2135,
+        "drag": 20.9,
+        "heat dissipation": 0.32,
+        "fuel capacity": 500,
+        "cargo space": 120,
+        "outfit space": 810,
+        "weapon capacity": 390,
+        "engine capacity": 210,
+        "weapon": {
+          "blast radius": 260,
+          "shield damage": 2600,
+          "hull damage": 1300,
+          "hit force": 3900
+        }
+      },
+      "small explosion": "25",
+      "medium explosion": "35",
+      "large explosion": "45",
+      "huge explosion": "30",
+      "final explode": "\"final explosion large\"",
+      "description": "Several years ago, while visiting a sweat lodge in search of spiritual renewal, Tarazed's chief ship designer fell into a trance and journeyed to a reality separate from our own. There he saw visions of a strange and elegant starship. Returning to his work with renewed purpose, he spent the next seven years making the Kestrel a reality.",
+      "variant": "Kestrel (MZ)",
+      "baseShip": "Kestrel"
+    },
+    {
       "name": "Finch (Finch (MZ))",
       "engines": [
         {
@@ -41053,6 +41936,148 @@
       "description": "When the Free Worlds started requesting a Carrier solution from its local shipyards, Tarazed Shipyards quickly saw that a few modifications could make their entry level interceptor into a top tier fighter. Over 85% of the parts that make up the Finch are shared with the Sparrow assembly line, so it's no surprise that even trimmed down to (barely) fit into a fighter bay, the blindingly fast Finch bears strong resemblance to its hyperspace-faring cousin. \tFighters do not come equipped with a hyperdrive. You cannot carry a fighter unless you have a ship in your fleet with a fighter bay.",
       "variant": "Finch (MZ)",
       "baseShip": "Finch"
+    },
+    {
+      "name": "Vanguard (Vanguard (Pointedstick))",
+      "engines": [
+        {
+          "x": -31.5,
+          "y": 130.5,
+          "zoom": 0.7
+        },
+        {
+          "x": 31.5,
+          "y": 130.5,
+          "zoom": 0.7
+        },
+        {
+          "x": 0,
+          "y": 130.5,
+          "zoom": 0.7
+        }
+      ],
+      "reverseEngines": [],
+      "steeringEngines": [],
+      "guns": [
+        {
+          "x": 0,
+          "y": -130.5,
+          "gun": ""
+        },
+        {
+          "x": 0,
+          "y": -130.5,
+          "gun": ""
+        },
+        {
+          "x": 0,
+          "y": -130.5,
+          "gun": ""
+        },
+        {
+          "x": -24,
+          "y": -122,
+          "gun": ""
+        },
+        {
+          "x": -24,
+          "y": -122,
+          "gun": ""
+        },
+        {
+          "x": 24,
+          "y": -122,
+          "gun": ""
+        },
+        {
+          "x": 24,
+          "y": -122,
+          "gun": ""
+        },
+        {
+          "x": -40,
+          "y": -46,
+          "gun": ""
+        },
+        {
+          "x": -40,
+          "y": -46,
+          "gun": ""
+        },
+        {
+          "x": 40,
+          "y": -46,
+          "gun": ""
+        },
+        {
+          "x": 40,
+          "y": -46,
+          "gun": ""
+        },
+        {
+          "x": -34.5,
+          "y": -43,
+          "gun": ""
+        },
+        {
+          "x": -34.5,
+          "y": -43,
+          "gun": ""
+        },
+        {
+          "x": 34.5,
+          "y": -43,
+          "gun": ""
+        },
+        {
+          "x": 34.5,
+          "y": -43,
+          "gun": ""
+        }
+      ],
+      "turrets": [
+        {
+          "x": 0,
+          "y": 42,
+          "turret": ""
+        }
+      ],
+      "bays": [],
+      "sprite": "ship/pointedstick vanguard",
+      "thumbnail": "thumbnail/vanguard",
+      "administrative cost": "4",
+      "attributes": {
+        "category": "Heavy Warship",
+        "cost": 7200000,
+        "shields": 9800,
+        "hull": 6000,
+        "required crew": 23,
+        "bunks": 45,
+        "mass": 1030,
+        "drag": 12,
+        "heat dissipation": 0.4,
+        "fuel capacity": 400,
+        "cargo space": 50,
+        "outfit space": 560,
+        "weapon capacity": 220,
+        "engine capacity": 120,
+        "weapon": {
+          "blast radius": 160,
+          "shield damage": 1600,
+          "hull damage": 800,
+          "hit force": 2400
+        }
+      },
+      "leak": "60 50",
+      "flame": "30 80",
+      "tiny explosion": "18",
+      "small explosion": "36",
+      "medium explosion": "24",
+      "large explosion": "8",
+      "final explode": "\"final explosion medium\"",
+      "description": "The Vanguard is Syndicated Systems' newest warship intended for the heavy anti-pirate defense market. Vanguards offer an unusual feature set, focusing on powerful fixed guns and featuring Syndicated Systems' latest automation technologies, resulting in an atypically low crew complement for a ship its size. Few capital ships will endure for long under the withering fusillade of gunfire that it can unleash against those in front of it.",
+      "variant": "Vanguard (Pointedstick)",
+      "baseShip": "Vanguard"
     },
     {
       "name": "Modified Dromedary (Modified Dromedary Ghost)",
@@ -41717,6 +42742,140 @@
       "description": "The Peregrine is the first capital warship designed by Taely using fresh insights garnered from recent experimentation as well as renewed studies of the void sprites. Encompassing over a century of development since the last generation of warships was built, it is the forerunner of a new breed of Remnant ships. \tThe Peregrine was designed along the lines of old-earth's fast-attack cruisers. Drawing on inspiration from its namesake, famed for being the fastest self-propelled lifeform on Earth, it is designed to strike hard and fast. It closes quickly with enemies to unleash devastating barrages in the opening seconds of combat. \tThe cloaking technology is built into the Peregrine's hull; it cannot be removed or transferred to another ship.",
       "variant": "Peregrine (II)",
       "baseShip": "Peregrine"
+    },
+    {
+      "name": "Ejniisde-Khora (Ejniisde-Khora (Bombed))",
+      "engines": [
+        {
+          "x": 25,
+          "y": 67
+        },
+        {
+          "x": -25,
+          "y": 67
+        }
+      ],
+      "reverseEngines": [
+        {
+          "x": 26,
+          "y": -22,
+          "position": "zoom .8"
+        },
+        {
+          "x": -26,
+          "y": -22,
+          "position": "zoom .8"
+        }
+      ],
+      "steeringEngines": [
+        {
+          "x": 7,
+          "y": -83,
+          "position": "angle 270"
+        },
+        {
+          "x": -7,
+          "y": -83,
+          "position": "angle 90"
+        },
+        {
+          "x": -6,
+          "y": 99,
+          "position": "angle 90"
+        },
+        {
+          "x": 6,
+          "y": 99,
+          "position": "angle 270"
+        }
+      ],
+      "guns": [
+        {
+          "x": 0,
+          "y": -106,
+          "gun": ""
+        },
+        {
+          "x": 18,
+          "y": -35,
+          "gun": ""
+        },
+        {
+          "x": -18,
+          "y": -35,
+          "gun": ""
+        },
+        {
+          "x": 22,
+          "y": -30,
+          "gun": ""
+        },
+        {
+          "x": -18,
+          "y": -35,
+          "gun": ""
+        }
+      ],
+      "turrets": [
+        {
+          "x": 0,
+          "y": 24,
+          "turret": ""
+        },
+        {
+          "x": 22,
+          "y": 10,
+          "turret": ""
+        },
+        {
+          "x": -22,
+          "y": 10,
+          "turret": ""
+        }
+      ],
+      "bays": [],
+      "Ejniisden-Khora": true,
+      "sprite": "ship/ejniisde-khora",
+      "thumbnail": "thumbnail/ejniisde-khora",
+      "attributes": {
+        "licenses": {
+          "description": "\"Successor\""
+        },
+        "category": "Medium Warship",
+        "cost": 4100000,
+        "shields": 4240,
+        "hull": 28650,
+        "required crew": 29,
+        "bunks": 44,
+        "mass": 612,
+        "drag": 4.9,
+        "heat dissipation": 0.6,
+        "fuel capacity": 700,
+        "cargo space": 40,
+        "outfit space": 355,
+        "weapon capacity": 146,
+        "engine capacity": 100,
+        "weapon": {
+          "blast radius": 100,
+          "shield damage": 1000,
+          "hull damage": 500,
+          "hit force": 1500
+        },
+        "blast radius": 150,
+        "shield damage": 3000,
+        "hull damage": 1500,
+        "hit force": 3000
+      },
+      "leak": "50 50",
+      "flame": "30 80",
+      "tiny explosion": "18",
+      "small explosion": "36",
+      "medium explosion": "24",
+      "large explosion": "8",
+      "final explode": "\"final explosion medium\"",
+      "description": "Only very few figures within the largely destitute People's Houses have the resources to assemble such an extensively-modified vessel. The comfortable passenger quarters of the stock Ejniisde have been replaced with barracks and the star liner's lightweight hull has been laid over with heavy, multi-layered armor that shields a substantially expanded weapons suite. \tThe construction of illegal warships such as these by the People's Houses has been a noted concern in many recent councils between the High Houses, prompting an increase in the size and prominence of their own military fleets.",
+      "variant": "Ejniisde-Khora (Bombed)",
+      "baseShip": "Ejniisde-Khora"
     },
     {
       "name": "Vyrmeid (Vyrmeid (B))",
@@ -42628,7 +43787,7 @@
       "large explosion": "40",
       "huge explosion": "10",
       "final explode": "\"final explosion large\"",
-      "description": "The Carrier is more than just a warship: it is practically a mobile space station, with docking bays for an entire squadron of drones and fighters and enough crew to fill a small village. Although designed primarily for engaging enemies from a distance, a Carrier can also do significant damage in close combat.",
+      "description": "The Carrier is more than just a warship: it is practically a mobile space station, with docking bays for an entire squadron of drones and fighters, and enough crew to fill a small village. It is designed to hang back during engagements, relying on its carried drones and fighters to directly engage enemies while providing fire support with its long-ranged weaponry.",
       "variant": "Carrier (Alpha)",
       "baseShip": "Carrier",
       "displayName": "Modified Carrier"
@@ -43200,6 +44359,7 @@
       "capture attack": 1.6,
       "capture defense": 2.4,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "This rifle is commonplace among the Korath, predating the creation of the Repeater by at least two centuries. As it uses superheated plasma instead of lasers, the rifle is slow to fire and can sometimes burn its user's hands if they aren't careful. It makes up for these setbacks by guaranteeing that those hit won't live long enough to fire back."
     },
     {
@@ -43231,6 +44391,7 @@
       "thumbnail": "outfit/quarg countermeasures",
       "capture defense": 24,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Quarg ships are outfitted with special systems for repelling boarders. Because no one wants to be caught by the Quarg with stolen technology, these systems are pretty much worthless on the open market."
     },
     {
@@ -43915,6 +45076,7 @@
       "capture attack": 0.9,
       "capture defense": 1.8,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "\tBoth the aiming scope and laser aperture share the same focusing mirror, eliminating scope parallax and allowing auto-focusing optics to easily aim the beam at anything the user can see in the scope."
     },
     {
@@ -43928,6 +45090,7 @@
       "capture defense": 0.9,
       "unique": 1,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "\tYou suppose the dense wood would make an adequate blunt weapon in a pinch, though it would be a shame to damage such a fine piece in something so crass as melee combat."
     },
     {
@@ -43936,6 +45099,7 @@
       "capture attack": 30,
       "capture defense": 60,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "This mysterious radioactive tumor, while benign, has grown unnaturally in the center of your chest, creating a glowing dragonfly-shaped patch in the middle of your sternum. Enemies panic and flee at the sight of it, but only when possession of a disabled starship is contested. Also, you really shouldn't be able to see this 'outfit.'"
     },
     {
@@ -43948,6 +45112,7 @@
       "capture attack": 3,
       "capture defense": 6,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "A purely ceremonial weapon, this sleek shortspear is made from a continuous piece of adamantine, or nanodiamond. While not particularly useful in the realities of modern ranged combat, it certainly looks impressive."
     },
     {
@@ -44689,6 +45854,7 @@
       "capture attack": 1.1,
       "capture defense": 2.8,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "During their wars with the Korath, it was not uncommon for Bunrodean vessels to be boarded by Korath raiders looking for technology and supplies to steal. As such, effective small arms weapons became an essential part of every Bunrodean crew that may need to fight off any boarding parties."
     },
     {
@@ -45539,6 +46705,7 @@
       "capture attack": 3.1,
       "capture defense": 4.9,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "The peak of Heliarch combat engineering, this weapon uses condensed blasts of energy to dispatch any who dare threaten the safety of the Coalition."
     },
     {
@@ -45554,6 +46721,7 @@
       "capture attack": 2,
       "capture defense": 3.5,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Made to deal with the occasional dissidents that pop up around Coalition space in a non-lethal manner, these weapons see minimal use in shipbound combat, but are carried anyway in the event a dissident gets aboard."
     },
     {
@@ -45582,6 +46750,7 @@
       "capture attack": 3.4,
       "capture defense": 1.9,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Easy to use and relatively cheap to manufacture, these weapons were born by refurbishing the Heliarchs' favored arms, with the new barrel shaping the energy into deadly blasts that make short work of even the toughest body armor."
     },
     {
@@ -47134,6 +48303,7 @@
       "capture attack": 0.9,
       "capture defense": 0.9,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "This is a ceremonial spear-like weapon presented to Vi warriors when they officially become part of the military. On the forward end are several long, sharp pikes that can easily pierce enemies, and on the rear end is a built-in cannon that can fire up to two explosive rounds. The cannon rounds are rarely used by the Vi unless they deem it absolutely necessary to defeat their foe or deal with unanticipated outside factors."
     },
     {
@@ -47165,6 +48335,7 @@
       "capture attack": 0.7,
       "capture defense": 0.6,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Plasmasickles are weapons specialized for close-quarters combat. Incorporating the Scin's recently developed plasma technology, the blade is heated to high temperatures, enabling it to slice through tough targets. Only select groups of Scin crew are equipped with these, but they are trained well enough to use them effectively."
     },
     {
@@ -47181,6 +48352,7 @@
       "capture attack": 1.9,
       "capture defense": 1.2,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "With development of more plasma-based weaponry, the Scin invented their own type of grenades using plasma to create powerful explosions. They are effective at clearing out large groups of enemies and are less of a hazard than unpredictable fragmentation grenades, allowing them to be a bit more reliable for defensive use. These grenades are kept in odd magnetic storage devices that prevent them from accidentally detonating - except on rare occasions."
     },
     {
@@ -48063,6 +49235,7 @@
       "capture attack": 0.7,
       "capture defense": 1,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "The Pulse Rifle was first developed by the Hai to help protect their ships from boarders during the Korath raids. While it has since been adapted to more effectively incapacitate its target, if several bolts land in quick succession, the accumulated charge has a lethal effect on most species' nervous systems."
     },
     {
@@ -49321,6 +50494,7 @@
       "capture attack": 0.6,
       "capture defense": 0.8,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "A laser rifle is a step up from the sidearms that crew members typically carry for defense against pirates: more powerful, and more accurate as well. For each of these rifles that one of your crew is wielding, your odds of capturing another ship or defending your own ship from boarders are increased substantially."
     },
     {
@@ -49334,6 +50508,7 @@
       "capture attack": 1.3,
       "capture defense": 0.3,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Fragmentation grenades are an only marginally legal weapon for hand-to-hand combat when boarding a ship, useful for flushing out defenders who are hunkered down in defensible choke points inside their own ship. They are much less useful as a defensive weapon, but still better than nothing."
     },
     {
@@ -49362,6 +50537,7 @@
       "scan brightness": 1,
       "illegal": 1000000,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "This is a highly illegal weapon for hand-to-hand combat when boarding an enemy ship. Because chemical weapons are banned by interstellar law, you can be severely fined for getting caught in possession of nerve gas canisters. But, they do clear out an enemy ship quicker than just about anything else..."
     },
     {
@@ -49374,6 +50550,7 @@
       "capture attack": 0.1,
       "unique": 1,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "You can throw it in a pinch, you guess."
     },
     {
@@ -49387,6 +50564,7 @@
       "capture attack": 0.2,
       "unique": 1,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "\tThe miniature repulsor installed on the bottom makes this glass a bit heavier than other cups, so if the time ever comes that you need to knock someone else out with a drinking vessel, you suspect this one will be marginally more effective than anything else you've got."
     },
     {
@@ -49400,6 +50578,7 @@
       "capture defense": 1,
       "unplunderable": 1,
       "unique": 1,
+      "can jettison": 1,
       "description": "While swords are seen today as being old curios and commemorative objects, rendered useless when gunpowder became dominant on the battlefield thousands of years ago, this sword is unlike any you have seen before. Despite how heavy it looks, it is remarkably light, and there are inscriptions on the blade itself that don't appear to be in any human language."
     },
     {
@@ -49410,6 +50589,7 @@
       "display name": "\"Puny\"",
       "thumbnail": "outfit/collar",
       "unique": 1,
+      "can jettison": 1,
       "description": "\tHer history matches with Pookie's, but Pookie's owner claimed that Puny was not hers. Puny is also vastly less urine-prone; you suspect that the race organizers may have toilet-trained her."
     },
     {
@@ -49420,6 +50600,7 @@
       "thumbnail": "outfit/skadetear",
       "cooling": 4,
       "unique": 1,
+      "can jettison": 1,
       "description": "A strange glowing stone gifted to you by the Skadenga. It lacks any power source, yet is quite cold."
     },
     {
@@ -49431,6 +50612,7 @@
       "energy generation": 2,
       "heat generation": 4,
       "unique": 1,
+      "can jettison": 1,
       "description": "A strange glowing stone gifted to you by Ildico Drifa. It hums with energy and heat."
     },
     {
@@ -51693,6 +52875,7 @@
       "capture attack": 0.55,
       "capture defense": 1.5,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "When it comes to close combat, the Incipias are formidable opponents. This brutal weapon may not be the best to invade another ship with, but when it comes to defending, it quite literally shreds enemies."
     },
     {
@@ -52470,6 +53653,21 @@
       "description": "This tiny battery was developed for use by the Ka'mar drones as an emergency energy storage, in case their generators can't quite suffice for the high power demand of most Builder systems."
     },
     {
+      "name": "Ka'het Ion Trap",
+      "category": "Power",
+      "series": "Generators",
+      "index": 5010,
+      "cost": 376000,
+      "thumbnail": "outfit/ka'het ion trap",
+      "mass": 2,
+      "outfit space": -3,
+      "ion resistance": 0.05,
+      "ion resistance energy": -3,
+      "heat generation": 0.8,
+      "energy capacity": 600,
+      "description": "The unique function of this generator is that of deflecting and slowing incoming ions, creating a significant amount of energy in the process. A powerful, correctly shaped magnetic field appears to be the key, as long as a powerful enough ion storm (or an equivalent phenomenon) is nearby. The practical result is that it converts hazardous storms into useful power."
+    },
+    {
       "name": "Maeri Engine Nacelles",
       "plural": "Maeri Engine Nacelles",
       "category": "Engines",
@@ -52592,6 +53790,7 @@
       "capture attack": 1.3,
       "capture defense": 8.5,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "A weapon of curious design, clearly not built with human hands in mind. Its short range makes it effective only for defending against enemy boarders, using the knowledge of your ship's architecture to your advantage."
     },
     {
@@ -53400,6 +54599,7 @@
       "capture attack": 1.6,
       "capture defense": 2.4,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "This rifle is commonplace among the Korath, predating the creation of the ship-scale Thermal Repeater by at least two centuries. As it uses superheated plasma instead of lasers, the rifle is slow to fire and can sometimes burn its user's hands if they aren't careful. It makes up for these setbacks by guaranteeing that those hit won't live long enough to fire back."
     },
     {
@@ -54787,6 +55987,7 @@
       "thumbnail": "outfit/pug biodefenses",
       "capture defense": 100,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "This semi-organic defense system is designed to release a highly lethal bioengineered virus capable of rapidly infecting any foreign entities present on the ship that it is installed on while leaving the crew of the ship unharmed. The virus, when combined with the defense system itself, is highly accurate at automatically determining friend from foe."
     },
     {
@@ -54800,6 +56001,7 @@
       "capture attack": 2.3,
       "capture defense": 2.3,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Though designed for planetary population control, the peacekeeping staff also works exceptionally well for ship defense. The staff emits a short-ranged beam that incapacitates anyone it touches by causing them to enter a euphoric and hallucinogenic state, wandering off to somewhere where they won't cause any trouble. Coming down from the state of euphoria is never pleasant."
     },
     {
@@ -55273,6 +56475,7 @@
       "thumbnail": "outfit/quarg countermeasures",
       "capture defense": 36,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "With an abundance of caution regarding the potential theft and misuse of their technology, Quarg ships are outfitted with special systems for repelling boarders in a manner that could be considered overkill. Because no one wants to be caught by the Quarg with stolen technology, these systems are pretty much worthless on the open market."
     },
     {
@@ -56061,6 +57264,7 @@
       "capture attack": 1.2,
       "capture defense": 1.8,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "The Tuning Rifle uses sound waves to destabilize the weaker internal tissue of many races and liquefies them."
     },
     {
@@ -56078,6 +57282,7 @@
       "energy consumption": 0.017,
       "unique": 1,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "\tWhen fired, the Void Rifle emits a beam that has a strong paralyzing effect on the nervous system. With an area of effect that penetrates walls and other solid objects, it is an incredibly effective weapon."
     },
     {
@@ -56530,6 +57735,291 @@
       "description": "The main weapon of the Sheragi fighters is a particle accelerator not unlike the ones used by the Republic Navy and the Syndicate. However, this one produces a dense stream of heavy metal ions instead of bursts of lighter ones, resulting in high damage with intense recoil. Because the particle accelerator itself can be mounted elsewhere, it saves on weapon space."
     },
     {
+      "name": "\"Iasa,\" Lethal Word",
+      "category": "Guns",
+      "series": "Guns",
+      "index": 11050,
+      "cost": 4200000,
+      "thumbnail": "outfit/bimodal coilgun",
+      "mass": 17,
+      "outfit space": -17,
+      "weapon capacity": -17,
+      "gun ports": -1,
+      "unique": 1,
+      "weapon": {
+        "sprite": "projectile/iasa",
+        "spriteData": {
+          "frame time": 3,
+          "description": "\"no repeat\""
+        },
+        "sound": "bimodal",
+        "hit effect": "bimodal impact",
+        "fire effect": "iasa fire",
+        "inaccuracy": 3,
+        "velocity": 30,
+        "lifetime": 16,
+        "reload": 9,
+        "firing energy": 15,
+        "firing heat": 21,
+        "shield damage": 36.6,
+        "hull damage": 53.4,
+        "hit force": 18,
+        "piercing": 0.33,
+        "firing shields": 11
+      },
+      "description": "Resja's chosen implement of death, Iasa was a drone ship's perfect coilgun, a fearsome, hungry weapon with respect for the shields of neither friend nor foe. It remains remarkably efficient, even after fifteen hundred years of waiting."
+    },
+    {
+      "name": "\"Kis,\" Lethal Wish",
+      "Kis,": "Lethal Wishes",
+      "category": "Guns",
+      "series": "Guns",
+      "index": 11060,
+      "cost": 7500000,
+      "thumbnail": "outfit/bimodal coilgun",
+      "mass": 24,
+      "outfit space": -24,
+      "weapon capacity": -24,
+      "gun ports": -1,
+      "unique": 1,
+      "weapon": {
+        "sound": "drag cannon",
+        "hit effect": "kis impact",
+        "fire effect": "moonbeam fleck",
+        "range override": 1350,
+        "velocity override": 10,
+        "reload": 90,
+        "firing energy": 400,
+        "firing heat": 600,
+        "firing shields": 120,
+        "submunition": "kis short range"
+      },
+      "description": "Like a cold and ravenous beast, the frightful Kis tears through the defenses of anything that dares stride close enough to its jaws. At long range this weapon loses its high shield penetration but continues to output respectable damage, encouraging enemies to retreat while they still can."
+    },
+    {
+      "name": "\"Torji,\" Lethal Sight",
+      "category": "Guns",
+      "series": "Guns",
+      "index": 11060,
+      "cost": 7500000,
+      "thumbnail": "outfit/bimodal coilgun",
+      "mass": 106,
+      "outfit space": -106,
+      "weapon capacity": -106,
+      "gun ports": -1,
+      "weapon": {
+        "sprite": "projectile/sjeja kinetic lance",
+        "sound": "sjeja lance",
+        "fire effect": "moonbeam fleck",
+        "hit effect": [
+          "dragonflame debris",
+          "dragonflame plasma"
+        ],
+        "inaccuracy": 3,
+        "velocity": 40,
+        "lifetime": 45,
+        "reload": 24,
+        "firing energy": 520,
+        "firing heat": 1360,
+        "firing shields": 310,
+        "firing force": 400,
+        "shield damage": 520,
+        "hull damage": 720,
+        "hit force": 400
+      },
+      "description": "Resja designed a complex loading system to enable this weapon to fire as quickly as it does. The drone ship Queru was built around it, a paired ship and weapon to surpass at range all prior designs of the Myiara."
+    },
+    {
+      "name": "Crimson Halo",
+      "category": "Systems",
+      "series": "Shields",
+      "index": 11050,
+      "cost": 8550000,
+      "thumbnail": "outfit/unknown",
+      "mass": 31,
+      "outfit space": -31,
+      "shield generation": 6.6,
+      "shield energy": 6.6,
+      "shield protection": -0.5,
+      "shield connection point": 1,
+      "description": "Resja's ships didn't need shields for defense - only as fuel for powering their various aggressive technologies. Their favored shield cortex is unusually powerful for its size, though it proves much less useful for intercepting damage than for its intended purpose, feeding energy back into a starship's systems."
+    },
+    {
+      "name": "Visions of Rime",
+      "category": "Systems",
+      "series": "Cooling",
+      "index": 11020,
+      "cost": 5000000,
+      "thumbnail": "outfit/unknown",
+      "mass": 10,
+      "outfit space": -10,
+      "cooling": 28,
+      "shield generation": -0.6,
+      "unique": 1,
+      "description": "Radiating excess heat through a starship's shield matrix, this compact, ancient cooling system is strikingly efficient. On Resja's furious drone ships, the shield strength that this saps is all but insignificant, but on lesser craft it may come with a cost to endurance."
+    },
+    {
+      "name": "\"Sarija\" Heirloom Coilgun",
+      "category": "Guns",
+      "series": "Guns",
+      "index": 11011,
+      "cost": 25250000,
+      "thumbnail": "outfit/unknown",
+      "mass": 22,
+      "outfit space": -22,
+      "weapon capacity": -22,
+      "gun ports": -1,
+      "weapon": {
+        "sprite": "projectile/bimodal",
+        "spriteData": {
+          "frame rate": 5,
+          "start frame": 0,
+          "description": "\"no repeat\""
+        },
+        "sound": "bimodal",
+        "hit effect": "bimodal impact",
+        "fire effect": "moonbeam fleck",
+        "inaccuracy": 1,
+        "velocity": 45,
+        "lifetime": 10,
+        "range override": 900,
+        "burst count": 12,
+        "burst reload": 6,
+        "reload": 22,
+        "firing energy": 60,
+        "firing heat": 80,
+        "firing force": 25,
+        "shield damage": -94,
+        "#": [
+          70,
+          185
+        ],
+        "hull damage": 75,
+        "hit force": 120,
+        "submunition": "Bimodal Switch",
+        "description": "\"cluster\""
+      },
+      "description": "Secretly stashed away by the High Houses since the collapse of the old empire, this lovingly-maintained coilgun is far more powerful than any of the Successors' modern technology."
+    },
+    {
+      "name": "\"Tijra\" Heirloom Lance",
+      "category": "Secondary Weapons",
+      "series": "Secondary Weapons",
+      "index": 11011,
+      "cost": 1370000,
+      "thumbnail": "outfit/unknown",
+      "mass": 70,
+      "outfit space": -70,
+      "weapon capacity": -70,
+      "gun ports": -1,
+      "spike capacity": 30,
+      "spinal mount": -1,
+      "unplunderable": 1,
+      "weapon": {
+        "sprite": "projectile/sjeja kinetic lance",
+        "spriteData": {
+          "frame rate": 4,
+          "description": "\"random start frame\""
+        },
+        "sound": "sjeja lance",
+        "ammo": "High-Velocity Spike",
+        "icon": "icon/hv spike",
+        "fire effect": "moonbeam fleck",
+        "hit effect": [
+          "dragonflame debris",
+          "dragonflame plasma"
+        ],
+        "inaccuracy": 0.3,
+        "velocity": 320,
+        "lifetime": 8,
+        "reload": 120,
+        "firing energy": 2000,
+        "firing ion": 2.2,
+        "firing heat": 4000,
+        "shield damage": 1400,
+        "hull damage": 2000,
+        "piercing": 0.15,
+        "firing force": 800,
+        "hit force": 800,
+        "ion damage": 20,
+        "penetration count": 5
+      },
+      "description": "Among the largest and most powerful of the Predecessors' weapons, this massive coilgun propels its magnetic projectiles to a sizable fraction of the speed of light, delivering enough kinetic energy on impact to destroy a small city or, alternatively, a large warship."
+    },
+    {
+      "name": "\"Ija\" Heirloom Reactor",
+      "category": "Power",
+      "series": "Generators",
+      "index": 11051,
+      "cost": 65500000,
+      "thumbnail": "outfit/unknown",
+      "mass": 58,
+      "outfit space": -58,
+      "energy generation": 10.7,
+      "heat generation": 15,
+      "shield energy multiplier": -0.15,
+      "hull energy multiplier": -0.15,
+      "description": "The Myiaran Predecessors viewed the mastery of technology as an art rather than a science, and this reactor is a perfect example of that: a graceful, elegant machine easily mistaken for a sculpture. It is also, of course, an extremely efficient and powerful fusion reactor that far outstrips their Successors' attempts at replicating it."
+    },
+    {
+      "name": "Heirloom Power Reserve",
+      "category": "Power",
+      "series": "Batteries",
+      "index": 11030,
+      "cost": 320000,
+      "thumbnail": "outfit/unknown",
+      "mass": 26,
+      "outfit space": -26,
+      "energy capacity": 26000,
+      "hull energy": -1,
+      "description": "This Predecessor battery stores energy in the almost innumerable voids of a stellar metal foam, a technology now unfortunately lost to time."
+    },
+    {
+      "name": "Heirloom Cooling",
+      "category": "Systems",
+      "series": "Cooling",
+      "index": 11020,
+      "cost": 220000,
+      "thumbnail": "outfit/unknown",
+      "mass": 30,
+      "outfit space": -30,
+      "cooling": 24,
+      "active cooling": 60,
+      "cooling energy": 4.4,
+      "description": "The Successors' modern equipment does not produce nearly enough heat to necessitate the large and powerful cooling units their Predecessors used in the past."
+    },
+    {
+      "name": "\"Jiita\" Heirloom Shielding",
+      "category": "Systems",
+      "series": "Shields",
+      "index": 11031,
+      "cost": 32500000,
+      "thumbnail": "outfit/unknown",
+      "mass": 32,
+      "outfit space": -32,
+      "shield generation": 5.4,
+      "shield protection": -0.33,
+      "shield energy": 8,
+      "shield connection point": 1,
+      "description": "Polished to gleaming for over a thousand years, this ancient shield generator yearns to see combat once again."
+    },
+    {
+      "name": "Stolen Cloak (Deactivated)",
+      "category": "Unique",
+      "series": "Functional Unique",
+      "index": 11,
+      "thumbnail": "outfit/unknown",
+      "cost": 1200000,
+      "mass": 15,
+      "outfit space": -15,
+      "cloak": 0.05,
+      "cloaking fuel": 0.04,
+      "cloaking shields": 3.2,
+      "unique": 1,
+      "unplunderable": 1,
+      "description": "An ancient cloaking device stolen from House Kaatrij. It has been temporarily deactivated by a detector device."
+    },
+    {
       "name": "Successor License",
       "category": "Licenses",
       "series": "Licenses",
@@ -56542,8 +58032,24 @@
       "category": "Licenses",
       "series": "Licenses",
       "index": 11020,
-      "thumbnail": "outfit/successor license",
-      "description": "The High Houses produce most of the advanced technology present in Successor space, and restrict its purchase to only those individuals and groups who support their interests. By aligning yourself with one of the houses, you have earned the right to purchase this exclusive technology."
+      "thumbnail": "outfit/high houses license",
+      "description": "\tThis glittering pin of the Successors' much-beloved red gold is connected to a vast web of thoroughly-argued treaties and complex inter-House laws - some dating back thousands of years. These all serve to ensure that, at least in times of peace and stability, alien vassals such as yourself can expect each of the Houses to furnish them with the equipment that this enables them to buy - not just the House that offered it to them. After all, the security considerations involved in selling weapons to a single vassal of another House are outweighed by the rampant profits that dealing in these very expensive ships and outfits are sure to bring."
+    },
+    {
+      "name": "Harmonic Keystone",
+      "category": "Systems",
+      "series": "Drives",
+      "index": 70,
+      "cost": 500000,
+      "thumbnail": "outfit/harmonic keystone",
+      "licenses": {
+        "description": "\"High Houses\""
+      },
+      "mass": 1,
+      "outfit space": -3,
+      "quantum keystone": 1,
+      "jump sound": "harmonic jump",
+      "description": "The harmonic elements of this device pinch and twist at unfamiliar parts of the fabric of space. When a jump drive is equipped in tandem, it is made to sing in tune."
     },
     {
       "name": "\"Byiaa\" Shield Cortex",
@@ -57165,7 +58671,24 @@
       "capture attack": 1.9,
       "capture defense": 3.2,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "While projectile weapons of this scale are considered obsolete in human space, having been superseded by laser weaponry, the Successors' generations of experience with high-power kinetic weapons have allowed them to produce this particularly terrifying railgun rifle, firing projectiles capable of piercing body armor and even intervening bulkheads. Particularly effective at repelling boarders, it is capable of interfacing with a Successor ship's computer and surveillance systems, routing target information to a built-in display."
+    },
+    {
+      "name": "Radiant Shield Shunt",
+      "category": "Unique",
+      "series": "Functional Unique",
+      "index": 11010,
+      "cost": 16000000,
+      "thumbnail": "outfit/radiant shield shunt",
+      "mass": 16,
+      "outfit space": -16,
+      "heat protection": 5,
+      "shield generation multiplier": -0.5,
+      "starlining": 1,
+      "unique": 1,
+      "installable": -1,
+      "description": "\tWith wires and connectors that snake through the entire interior of a ship, this outfit cannot be installed by non-specialists."
     },
     {
       "name": "\"Ojet\" Bimodal Coilgun",
@@ -58167,5 +59690,5 @@
       "description": "The history of the Wanderers is not without hardship and failure. Immortalized in a bronze mold, this withered branch recalls the time the Wanderers could not save a world, for skilled as they may be, they cannot stop destruction when it is actively sought after by others mightier than them. The fall of the Noble Watchwood, their cherished emblem, now stands as a solemn vow: when peace fails, they too must prepare to fight. To stand and fight with the Wanderers, this license grants access to their greatest warships."
     }
   ],
-  "parsedAt": "2026-09-01T02:52:43.946Z"
+  "parsedAt": "2026-10-01T03:23:08.148Z"
 }

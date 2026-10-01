@@ -13081,7 +13081,7 @@
     "large explosion": "40",
     "huge explosion": "10",
     "final explode": "\"final explosion large\"",
-    "description": "The Carrier is more than just a warship: it is practically a mobile space station, with docking bays for an entire squadron of drones and fighters and enough crew to fill a small village. Although designed primarily for engaging enemies from a distance, a Carrier can also do significant damage in close combat."
+    "description": "The Carrier is more than just a warship: it is practically a mobile space station, with docking bays for an entire squadron of drones and fighters, and enough crew to fill a small village. It is designed to hang back during engagements, relying on its carried drones and fighters to directly engage enemies while providing fire support with its long-ranged weaponry."
   },
   {
     "name": "Class C Freighter",
@@ -23917,6 +23917,7 @@
     "bays": [],
     "sprite": "ship/wardragon",
     "thumbnail": "thumbnail/wardragon",
+    "never disabled": true,
     "administrative cost": "11",
     "attributes": {
       "category": "Heavy Warship",
@@ -24246,6 +24247,7 @@
     "bays": [],
     "sprite": "ship/modified boxwing",
     "thumbnail": "thumbnail/modified boxwing",
+    "never disabled": true,
     "administrative cost": "2",
     "attributes": {
       "category": "Interceptor",
@@ -24394,6 +24396,7 @@
     "bays": [],
     "sprite": "ship/battleship",
     "thumbnail": "thumbnail/battleship",
+    "never disabled": true,
     "administrative cost": "8",
     "attributes": {
       "category": "Heavy Warship",
@@ -24552,6 +24555,7 @@
     "bays": [],
     "sprite": "ship/modified ladybug",
     "thumbnail": "ship/modified ladybug",
+    "never disabled": true,
     "administrative cost": "6",
     "attributes": {
       "category": "Medium Warship",
@@ -24636,6 +24640,7 @@
     "turrets": [],
     "bays": [],
     "sprite": "ship/waverider",
+    "never disabled": true,
     "administrative cost": "2",
     "attributes": {
       "category": "Light Warship",
@@ -24746,6 +24751,7 @@
     "bays": [],
     "sprite": "ship/hauler vi",
     "thumbnail": "thumbnail/hauler vi",
+    "never disabled": true,
     "administrative cost": "5",
     "attributes": {
       "category": "Heavy Freighter",
@@ -27322,7 +27328,7 @@
     "large explosion": "50",
     "huge explosion": "15",
     "final explode": "\"final explosion large\" 1",
-    "description": "With the advent of more powerful ramscoops, the need for extensive propellant logistics networks all but disappeared. The Swan had the misfortune of being born as a tanker; as such, it had to survive as nothing more than a set of detailed drawings inside some dusty folders. Eventually, decades after its conception, the need for such a vehicle became apparent and production could finally begin. \tOn top of its fuel-storage capabilities, the Swan makes for an interesting warship in its own right. Four drone bays have been added below its fuel-bearing wings, each a fair bit larger than the Terns they tend to carry. On top of this, despite not being nearly as well-shielded, its weapons complement nears that of the Albatross: in essence, the largest support ship the Remnant have built."
+    "description": "With the advent of more powerful ramscoops, the need for extensive propellant logistics networks all but disappeared. The Swan had the misfortune of being born as a tanker; as such, it had to survive as nothing more than a set of detailed drawings inside some dusty folders. Eventually, decades after its conception, the need for such a vehicle became apparent and production could finally begin. \tOn top of its fuel-storage capabilities, the Swan makes for an interesting warship in its own right. Four drone bays have been added below its fuel-bearing wings, each a fair bit larger than the Terns they tend to carry. On top of this, despite not being nearly as well-shielded, its weapons complement nears that of the Albatross: in essence, it is the largest support ship the Remnant have built."
   },
   {
     "name": "Tern",
@@ -27784,6 +27790,473 @@
     "description": "The Sheragi, being too large to effectively pilot ships this small, invested heavily in the development of autonomous fighters. The hardware that controls this isn't much more complex than the combat drones in human space, but it is bigger, and the lack of life support systems and amenities for a pilot allows it to carry extra outfitting space. \tThe fighter also comes equipped with a powerful hull repair system to aid in its survival. This system doesn't work while the fighter is under fire, though, requiring the fighter to have not taken damage for a short while before activating. \tFighters do not come equipped with a hyperdrive. You cannot carry a fighter unless you have a ship in your fleet with a fighter bay."
   },
   {
+    "name": "Resja, of the Nine Eyes",
+    "engines": [
+      {
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "reverseEngines": [],
+    "steeringEngines": [],
+    "guns": [
+      {
+        "x": 4,
+        "y": -73,
+        "gun": ""
+      },
+      {
+        "x": -4,
+        "y": -73,
+        "gun": ""
+      },
+      {
+        "x": 0,
+        "y": -72,
+        "gun": ""
+      },
+      {
+        "x": 7,
+        "y": -72,
+        "gun": ""
+      },
+      {
+        "x": -7,
+        "y": -72,
+        "gun": ""
+      },
+      {
+        "x": 34,
+        "y": -20,
+        "gun": ""
+      },
+      {
+        "x": -34,
+        "y": -20,
+        "gun": ""
+      },
+      {
+        "x": 32,
+        "y": -19,
+        "gun": ""
+      },
+      {
+        "x": -32,
+        "y": -19,
+        "gun": ""
+      }
+    ],
+    "turrets": [],
+    "bays": [],
+    "Resjan, of the Nine Eyes": true,
+    "sprite": "ship/resja of the nine eyes",
+    "thumbnail": "thumbnail/resja of the nine eyes",
+    "never disabled": true,
+    "attributes": {
+      "category": "Medium Warship",
+      "cost": 55000000,
+      "shields": 4000,
+      "hull": 62500,
+      "automaton": 1,
+      "bunks": 18,
+      "mass": 440,
+      "drag": 4.2,
+      "heat dissipation": 0.5,
+      "fuel capacity": 400,
+      "cargo space": 10,
+      "outfit space": 382,
+      "weapon capacity": 153,
+      "hull repair rate": 1.25,
+      "hull energy": 1.75,
+      "hull heat": 1.75,
+      "multimodal armor": 1,
+      "#": [
+        "Resja uses their shields for attack, not defense.",
+        "Their permeable shields won't stop special damage, so this makes these ships less vulnerable to it.",
+        "For protection against missiles",
+        "Engines"
+      ],
+      "shield generation multiplier": 1,
+      "high shield permeability": 1,
+      "low shield permeability": 1,
+      "heat protection": 1,
+      "ion protection": 1,
+      "scramble protection": 1,
+      "slowing protection": 1,
+      "corrosion protection": 1,
+      "discharge protection": 1,
+      "burn protection": 1,
+      "radar jamming": 80,
+      "optical jamming": 80,
+      "thrust": 82,
+      "thrusting shields": 1.4,
+      "thrusting heat": 3.15,
+      "flare sprite": "effect/predecessor flare",
+      "flare sound": "ion large",
+      "turn": 1850,
+      "turning shields": 0.95,
+      "turning energy": 3.15,
+      "turning heat": 2.54,
+      "steering flare sound": "ion large",
+      "afterburner thrust": 123,
+      "afterburner shields": 12.2,
+      "afterburner heat": 8.3,
+      "afterburner energy": 4.8,
+      "afterburner effect": "resja afterburner",
+      "weapon": {
+        "blast radius": 100,
+        "shield damage": 1000,
+        "hull damage": 500,
+        "hit force": 1500
+      }
+    },
+    "tiny explosion": "18",
+    "small explosion": "36",
+    "medium explosion": "24",
+    "large explosion": "8",
+    "final explode": "\"final explosion medium\"",
+    "description": "Resja engraved the hull of each of the ships that bore their name personally, carving into the squirming metal a poem that they came to know by heart: Four eyes for Houses who're no longer there, Three for the cursed stars' shimmering flare, Two for the bitter rings, blinking with light, And a final one missing, lost to the night."
+  },
+  {
+    "name": "Hasur, Vowsworn",
+    "engines": [
+      {
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "reverseEngines": [],
+    "steeringEngines": [],
+    "guns": [
+      {
+        "x": -12,
+        "y": -64,
+        "gun": ""
+      },
+      {
+        "x": -7,
+        "y": -60,
+        "gun": ""
+      },
+      {
+        "x": 7,
+        "y": -60,
+        "gun": ""
+      },
+      {
+        "x": 12,
+        "y": -64,
+        "gun": ""
+      }
+    ],
+    "turrets": [],
+    "bays": [],
+    "Hasuran, Vowsworn": true,
+    "sprite": "ship/hasur vowsworn",
+    "thumbnail": "thumbnail/hasur vowsworn",
+    "never disabled": true,
+    "attributes": {
+      "category": "Light Warship",
+      "cost": 55000000,
+      "shields": 2500,
+      "hull": 39200,
+      "automaton": 1,
+      "bunks": 10,
+      "mass": 280,
+      "drag": 3.2,
+      "heat dissipation": 0.6,
+      "fuel capacity": 400,
+      "cargo space": 10,
+      "outfit space": 310,
+      "weapon capacity": 96,
+      "hull repair rate": 1.25,
+      "hull energy": 1.75,
+      "hull heat": 1.75,
+      "multimodal armor": 1,
+      "#": [
+        "Hasur uses their shields for attack, not defense.",
+        "Their permeable shields won't stop special damage, so this makes these ships less vulnerable to it.",
+        "For protection against missiles",
+        "Engines"
+      ],
+      "shield generation multiplier": 1,
+      "high shield permeability": 1,
+      "low shield permeability": 1,
+      "heat protection": 1,
+      "ion protection": 1,
+      "scramble protection": 1,
+      "slowing protection": 1,
+      "corrosion protection": 1,
+      "discharge protection": 1,
+      "burn protection": 1,
+      "radar jamming": 80,
+      "optical jamming": 80,
+      "thrust": 49,
+      "thrusting shields": 0.84,
+      "thrusting heat": 1.9,
+      "flare sprite": "effect/predecessor flare",
+      "flare sound": "ion large",
+      "turn": 1110,
+      "turning shields": 0.55,
+      "turning energy": 1.9,
+      "turning heat": 1.5,
+      "steering flare sound": "ion large",
+      "afterburner thrust": 74,
+      "afterburner shields": 7.3,
+      "afterburner heat": 5,
+      "afterburner energy": 2.9,
+      "afterburner effect": "hasur afterburner",
+      "weapon": {
+        "blast radius": 100,
+        "shield damage": 1000,
+        "hull damage": 500,
+        "hit force": 1500
+      }
+    },
+    "tiny explosion": "18",
+    "small explosion": "36",
+    "medium explosion": "24",
+    "large explosion": "8",
+    "final explode": "\"final explosion medium\"",
+    "description": "One would think that, immured deep within those hostile, rotting abscesses of the stars, the constructs of the foolish Myiara would prove themselves inadequate; that their artificial minds would splinter and falter and crumble like their so-false flesh, festering on the bone. And yet they remain, eternally dying but never dead, consumed by programmed rage and unknowable perception. The constructs will keep their promises, interloper: \tThey'll kill you. They'll do it quick."
+  },
+  {
+    "name": "Queru, Luminous Gaze",
+    "engines": [
+      {
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "reverseEngines": [],
+    "steeringEngines": [],
+    "guns": [
+      {
+        "x": 0,
+        "y": -70,
+        "gun": ""
+      }
+    ],
+    "turrets": [
+      {
+        "x": 32,
+        "y": -21,
+        "turret": ""
+      },
+      {
+        "x": -32,
+        "y": -21,
+        "turret": ""
+      }
+    ],
+    "bays": [],
+    "Querun, Luminous Gazes": true,
+    "sprite": "ship/queru luminous gaze",
+    "thumbnail": "thumbnail/queru luminous gaze",
+    "never disabled": true,
+    "attributes": {
+      "category": "Light Warship",
+      "cost": 55000000,
+      "shields": 4200,
+      "hull": 32500,
+      "automaton": 1,
+      "bunks": 14,
+      "mass": 260,
+      "drag": 3.2,
+      "heat dissipation": 0.65,
+      "fuel capacity": 400,
+      "cargo space": 10,
+      "outfit space": 320,
+      "weapon capacity": 116,
+      "hull repair rate": 1.25,
+      "hull energy": 1.75,
+      "hull heat": 1.75,
+      "multimodal armor": 1,
+      "#": [
+        "Hasur uses their shields for attack, not defense.",
+        "Their permeable shields won't stop special damage, so this makes these ships less vulnerable to it.",
+        "For protection against missiles",
+        "Engines"
+      ],
+      "shield generation multiplier": 1,
+      "high shield permeability": 1,
+      "low shield permeability": 1,
+      "heat protection": 1,
+      "ion protection": 1,
+      "scramble protection": 1,
+      "slowing protection": 1,
+      "corrosion protection": 1,
+      "discharge protection": 1,
+      "burn protection": 1,
+      "radar jamming": 80,
+      "optical jamming": 80,
+      "thrust": 49,
+      "thrusting shields": 0.84,
+      "thrusting heat": 1.9,
+      "flare sprite": "effect/predecessor flare",
+      "flare sound": "ion large",
+      "turn": 1110,
+      "turning shields": 0.55,
+      "turning energy": 1.9,
+      "turning heat": 1.5,
+      "steering flare sound": "ion large",
+      "afterburner thrust": 74,
+      "afterburner shields": 7.3,
+      "afterburner heat": 5,
+      "afterburner energy": 2.9,
+      "afterburner effect": "queru afterburner",
+      "weapon": {
+        "blast radius": 100,
+        "shield damage": 1000,
+        "hull damage": 500,
+        "hit force": 1500
+      }
+    },
+    "tiny explosion": "18",
+    "small explosion": "36",
+    "medium explosion": "24",
+    "large explosion": "8",
+    "final explode": "\"final explosion medium\"",
+    "description": "Queru came last, and was the most inspired of the three, eviscerating at a distance before it could even be seen. For their part, Resja hated it - but by then, Resja's fate had long been sealed."
+  },
+  {
+    "name": "Valkkyiara-Khorasaqra",
+    "engines": [
+      {
+        "x": -5,
+        "y": 69
+      },
+      {
+        "x": 5,
+        "y": 69
+      }
+    ],
+    "reverseEngines": [
+      {
+        "x": -28,
+        "y": 0,
+        "position": "over"
+      },
+      {
+        "x": 28,
+        "y": 0,
+        "position": "over"
+      }
+    ],
+    "steeringEngines": [
+      {
+        "x": -10,
+        "y": -65,
+        "position": "right"
+      },
+      {
+        "x": 10,
+        "y": -65,
+        "position": "left"
+      },
+      {
+        "x": -28,
+        "y": 0,
+        "position": "over"
+      },
+      {
+        "x": 28,
+        "y": 0,
+        "position": "over"
+      }
+    ],
+    "guns": [
+      {
+        "x": -31,
+        "y": -22,
+        "gun": ""
+      },
+      {
+        "x": -27,
+        "y": -28,
+        "gun": ""
+      },
+      {
+        "x": -22,
+        "y": -36,
+        "gun": ""
+      },
+      {
+        "x": 31,
+        "y": -22,
+        "gun": ""
+      },
+      {
+        "x": 27,
+        "y": -28,
+        "gun": ""
+      },
+      {
+        "x": 21,
+        "y": -36,
+        "gun": ""
+      },
+      {
+        "x": 0,
+        "y": -110,
+        "gun": ""
+      }
+    ],
+    "turrets": [
+      {
+        "x": 0,
+        "y": 36,
+        "turret": ""
+      },
+      {
+        "x": 0,
+        "y": -26,
+        "turret": ""
+      }
+    ],
+    "bays": [],
+    "sprite": "ship/valkkyiara-khorasaqra",
+    "thumbnail": "thumbnail/valkkyiara-khorasaqra",
+    "plural": "\"Valkkyiara-Khorasaqran\"",
+    "never disabled": true,
+    "attributes": {
+      "category": "Medium Warship",
+      "cost": 400000000,
+      "shields": 12500,
+      "hull": 95000,
+      "hull repair rate": 4.75,
+      "hull energy": 4.75,
+      "hull heat": 4.75,
+      "required crew": 22,
+      "bunks": 30,
+      "mass": 775,
+      "drag": 8,
+      "heat dissipation": 0.5,
+      "fuel capacity": 1200,
+      "cargo space": 25,
+      "outfit space": 606,
+      "weapon capacity": 285,
+      "engine capacity": 120,
+      "spinal mount": 1,
+      "ramscoop": 6,
+      "multimodal armor": 1,
+      "weapon": {
+        "blast radius": 100,
+        "shield damage": 1000,
+        "hull damage": 500,
+        "hit force": 1500
+      }
+    },
+    "leak": "50 50",
+    "flame": "30 80",
+    "tiny explosion": "18",
+    "small explosion": "36",
+    "medium explosion": "24",
+    "large explosion": "8",
+    "final explode": "\"final explosion medium\"",
+    "description": "During the collapse of their Predecessors' empire, the High Houses of the Myiara stored away as much of their wealth and property as they could manage. Included in this were their private fleets of warships, by now passed down for over a thousand years as priceless family heirlooms. Despite being far more powerful than anything else in Successor space, these vessels almost never leave the ground, since the High Houses have no desire to risk these irreplaceable ships that are so deeply intertwined with their family history. \tBy the time of the collapse, the Valkkyiara-Khorasaqra was already a time-proven design; a clean and elegant expression of Myiaran martial artistry. Clad in dense mirrored armor, these mostly saw action in conflicts between the Houses, using their high speed and long-ranged weapons to menace colonies and outmaneuver more lumbering warships."
+  },
+  {
     "name": "Aaulqra",
     "engines": [
       {
@@ -28023,6 +28496,134 @@
     "large explosion": "8",
     "final explode": "\"final explosion medium\"",
     "description": "The Successors have a relatively small population and therefore are not in great need of large transport vessels. However, transporting passengers entirely by shuttle lacks a degree of comfort and security, so for longer journeys, the Successors use this dedicated transport ship. While unarmed by default, it is fast enough to escape most ships that might mean it harm."
+  },
+  {
+    "name": "Ejniisde-Khora",
+    "engines": [
+      {
+        "x": 25,
+        "y": 67
+      },
+      {
+        "x": -25,
+        "y": 67
+      }
+    ],
+    "reverseEngines": [
+      {
+        "x": 26,
+        "y": -22,
+        "position": "zoom .8"
+      },
+      {
+        "x": -26,
+        "y": -22,
+        "position": "zoom .8"
+      }
+    ],
+    "steeringEngines": [
+      {
+        "x": 7,
+        "y": -83,
+        "position": "angle 270"
+      },
+      {
+        "x": -7,
+        "y": -83,
+        "position": "angle 90"
+      },
+      {
+        "x": -6,
+        "y": 99,
+        "position": "angle 90"
+      },
+      {
+        "x": 6,
+        "y": 99,
+        "position": "angle 270"
+      }
+    ],
+    "guns": [
+      {
+        "x": 0,
+        "y": -106,
+        "gun": ""
+      },
+      {
+        "x": 18,
+        "y": -35,
+        "gun": ""
+      },
+      {
+        "x": -18,
+        "y": -35,
+        "gun": ""
+      },
+      {
+        "x": 22,
+        "y": -30,
+        "gun": ""
+      },
+      {
+        "x": -18,
+        "y": -35,
+        "gun": ""
+      }
+    ],
+    "turrets": [
+      {
+        "x": 0,
+        "y": 24,
+        "turret": ""
+      },
+      {
+        "x": 22,
+        "y": 10,
+        "turret": ""
+      },
+      {
+        "x": -22,
+        "y": 10,
+        "turret": ""
+      }
+    ],
+    "bays": [],
+    "Ejniisden-Khora": true,
+    "sprite": "ship/ejniisde-khora",
+    "thumbnail": "thumbnail/ejniisde-khora",
+    "attributes": {
+      "licenses": {
+        "description": "\"Successor\""
+      },
+      "category": "Medium Warship",
+      "cost": 4100000,
+      "shields": 4240,
+      "hull": 28650,
+      "required crew": 29,
+      "bunks": 44,
+      "mass": 612,
+      "drag": 4.9,
+      "heat dissipation": 0.6,
+      "fuel capacity": 700,
+      "cargo space": 40,
+      "outfit space": 355,
+      "weapon capacity": 146,
+      "engine capacity": 100,
+      "weapon": {
+        "blast radius": 100,
+        "shield damage": 1000,
+        "hull damage": 500,
+        "hit force": 1500
+      }
+    },
+    "leak": "50 50",
+    "flame": "30 80",
+    "tiny explosion": "18",
+    "small explosion": "36",
+    "medium explosion": "24",
+    "large explosion": "8",
+    "final explode": "\"final explosion medium\"",
+    "description": "Only very few figures within the largely destitute People's Houses have the resources to assemble such an extensively-modified vessel. The comfortable passenger quarters of the stock Ejniisde have been replaced with barracks and the star liner's lightweight hull has been laid over with heavy, multi-layered armor that shields a substantially expanded weapons suite. \tThe construction of illegal warships such as these by the People's Houses has been a noted concern in many recent councils between the High Houses, prompting an increase in the size and prominence of their own military fleets."
   },
   {
     "name": "Kaskhorade",
@@ -29236,6 +29837,120 @@
     "large explosion": "8",
     "final explode": "\"final explosion medium\"",
     "description": "Navigating the stars with the grace of a flitting bird, the compact Vujlet is a mass-produced High Houses warship flexible enough to serve in a variety of light-duty roles. Large enough to operate as a self-sufficient unit, these vessels serve as a useful bridge between short-ranged and relatively vulnerable interceptors, and larger, more resource-intensive warships that can be much more expensive to build and operate. \tThe design was originally employed by House Kaatrij as a stealth reconnaissance vessel that made use of their then-recently-developed cloaking technology. As the alliance between the New Houses strengthened, the plans for the Vujlet were distributed among them, and the light warship rapidly became a mainstay of their fleets. Unfortunately, without the materials present in their Predecessors' domain, House Kaatrij has been unable to manufacture stealth equipment for the Vujlet in the modern era."
+  },
+  {
+    "name": "Vujlet-Usaqri",
+    "engines": [
+      {
+        "x": -16,
+        "y": 49
+      },
+      {
+        "x": 16,
+        "y": 49
+      }
+    ],
+    "reverseEngines": [
+      {
+        "x": -16,
+        "y": -6,
+        "position": "over"
+      },
+      {
+        "x": 16,
+        "y": -5,
+        "position": "over"
+      }
+    ],
+    "steeringEngines": [
+      {
+        "x": -4,
+        "y": -53,
+        "position": "over"
+      },
+      {
+        "x": 4,
+        "y": -53,
+        "position": "over"
+      },
+      {
+        "x": -28,
+        "y": 34,
+        "position": "over"
+      },
+      {
+        "x": 28,
+        "y": 34,
+        "position": "over"
+      }
+    ],
+    "guns": [
+      {
+        "x": -6,
+        "y": -46,
+        "gun": ""
+      },
+      {
+        "x": 6,
+        "y": -46,
+        "gun": ""
+      },
+      {
+        "x": -9,
+        "y": -30,
+        "gun": ""
+      },
+      {
+        "x": 9,
+        "y": -30,
+        "gun": ""
+      }
+    ],
+    "turrets": [],
+    "bays": [],
+    "Vujleten-Usaqri": true,
+    "sprite": "ship/vujlet modified",
+    "thumbnail": "thumbnail/vujlet modified",
+    "attributes": {
+      "licenses": {
+        "description": "\"High Houses\""
+      },
+      "category": "Light Warship",
+      "cost": 10350000,
+      "shields": 4200,
+      "hull": 16300,
+      "required crew": 4,
+      "bunks": 6,
+      "mass": 245,
+      "drag": 3.8,
+      "heat dissipation": 0.65,
+      "fuel capacity": 600,
+      "cargo space": 10,
+      "outfit space": 280,
+      "weapon capacity": 105,
+      "engine capacity": 85,
+      "multimodal armor": 1,
+      "hull repair rate": 0.815,
+      "hull energy": 1.18,
+      "hull heat": 1.18,
+      "cloak": 0.02,
+      "cloaking fuel": 0.04,
+      "cloaking shields": 4,
+      "weapon": {
+        "blast radius": 100,
+        "shield damage": 1000,
+        "hull damage": 500,
+        "hit force": 1500
+      }
+    },
+    "leak": "50 50",
+    "flame": "30 80",
+    "tiny explosion": "18",
+    "small explosion": "36",
+    "medium explosion": "24",
+    "large explosion": "8",
+    "final explode": "\"final explosion medium\"",
+    "description": "The first prototype cloaks produced by the old House Kaatrij nearly eighteen hundred years ago were far from the adaptable and reliable technology they are today, each one consuming the power output of a large fusion reactor. Only once the House's engineers started to incorporate a ship's shielding into the cloak's operation was it made truly practical; hence, even today, the efficient cloak of the Vujlet-Usaqri relies on a steady stream of shield energy to operate. As a result, this modified variant of the Vujlet features a higher-capacity shield grid and more crew to maintain it. \tThe Vujlet-Usaqri's cloaking technology is integrated with its hull and cannot be removed. Optimized for general use, it draws a moderate amount of fuel and shields while active."
   },
   {
     "name": "Vyrmeid",

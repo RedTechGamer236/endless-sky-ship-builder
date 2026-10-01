@@ -37,6 +37,7 @@
       "bays": [],
       "sprite": "ship/buttle",
       "thumbnail": "thumbnail/buttle",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 460500,
@@ -121,6 +122,7 @@
       "bays": [],
       "sprite": "ship/cleaver",
       "thumbnail": "thumbnail/cleaver",
+      "administrative cost": "1",
       "attributes": {
         "category": "Utility",
         "cost": 6890000,
@@ -212,6 +214,7 @@
       "Cutlasses": true,
       "sprite": "ship/pirate cutlass",
       "thumbnail": "thumbnail/pirate cutlass",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 3500000,
@@ -288,6 +291,7 @@
       "bays": [],
       "sprite": "ship/dragonfly",
       "thumbnail": "thumbnail/dragonfly",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 1200000,
@@ -375,6 +379,7 @@
       "bays": [],
       "sprite": "ship/hailmaker",
       "thumbnail": "thumbnail/hailmaker",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "licenses": {
@@ -440,6 +445,7 @@
       "bays": [],
       "sprite": "ship/marauder boxwing",
       "thumbnail": "thumbnail/marauder boxwing",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "cost": 369000,
@@ -494,6 +500,7 @@
       "bays": [],
       "sprite": "ship/marauder combat drone",
       "thumbnail": "thumbnail/marauder combat drone",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "cost": 94000,
@@ -610,6 +617,7 @@
       ],
       "sprite": "ship/mining barge",
       "thumbnail": "thumbnail/mining barge",
+      "administrative cost": "10",
       "attributes": {
         "category": "Utility",
         "cost": 13400000,
@@ -673,6 +681,7 @@
       "bays": [],
       "sprite": "ship/recruiter",
       "thumbnail": "thumbnail/recruiter",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 4560000,
@@ -776,6 +785,7 @@
       "sprite": "ship/rumskibdestroyer",
       "thumbnail": "thumbnail/rumskibdestroyer",
       "display name": "\"Destroyer\"",
+      "administrative cost": "9",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -886,6 +896,7 @@
       "sprite": "ship/mbehemoth",
       "thumbnail": "thumbnail/mbehemoth",
       "display name": "\"Marauder Behemoth\"",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 10800000,
@@ -948,6 +959,7 @@
       "bays": [],
       "sprite": "ship/tanager",
       "thumbnail": "thumbnail/tanager",
+      "administrative cost": "1",
       "attributes": {
         "category": "Transport",
         "cost": 625000,
@@ -1007,6 +1019,7 @@
       "bays": [],
       "sprite": "ship/hailstone",
       "thumbnail": "thumbnail/hailstone",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "licenses": {
@@ -1084,6 +1097,7 @@
       "bays": [],
       "sprite": "ship/squall",
       "thumbnail": "thumbnail/squall",
+      "administrative cost": "9",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -1307,6 +1321,7 @@
       },
       "thumbnail": "thumbnail/swan",
       "display name": "\"Swan\"",
+      "administrative cost": "15",
       "attributes": {
         "category": "Utility",
         "licenses": {
@@ -1411,6 +1426,7 @@
       ],
       "sprite": "ship/za'lek sting",
       "never disabled": true,
+      "administrative cost": "7",
       "attributes": {
         "category": "Medium Warship",
         "cost": 2100000,
@@ -1531,6 +1547,7 @@
       "bays": [],
       "sprite": "ship/buttle",
       "thumbnail": "thumbnail/buttle",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 460500,
@@ -1618,6 +1635,7 @@
       "bays": [],
       "sprite": "ship/cleaver",
       "thumbnail": "thumbnail/cleaver",
+      "administrative cost": "1",
       "attributes": {
         "category": "Utility",
         "cost": 6890000,
@@ -1712,6 +1730,7 @@
       "Cutlasses": true,
       "sprite": "ship/pirate cutlass",
       "thumbnail": "thumbnail/pirate cutlass",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 3500000,
@@ -1791,6 +1810,7 @@
       "bays": [],
       "sprite": "ship/dragonfly",
       "thumbnail": "thumbnail/dragonfly",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 1200000,
@@ -1854,6 +1874,7 @@
       "bays": [],
       "sprite": "ship/recruiter",
       "thumbnail": "thumbnail/recruiter",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 4560000,
@@ -1962,6 +1983,7 @@
       "sprite": "ship/mbehemoth",
       "thumbnail": "thumbnail/mbehemoth",
       "display name": "\"Marauder Behemoth\"",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 10800000,
@@ -2027,6 +2049,7 @@
       "bays": [],
       "sprite": "ship/tanager",
       "thumbnail": "thumbnail/tanager",
+      "administrative cost": "1",
       "attributes": {
         "category": "Transport",
         "cost": 625000,
@@ -2131,6 +2154,7 @@
       "sprite": "ship/rumskibdestroyer",
       "thumbnail": "thumbnail/rumskibdestroyer",
       "display name": "\"Destroyer\"",
+      "administrative cost": "9",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -2466,5 +2490,5 @@
       "description": "\tAmmunition for this weapon can be restocked at any outfitter."
     }
   ],
-  "parsedAt": "2026-09-01T02:58:27.345Z"
+  "parsedAt": "2026-10-01T03:29:04.975Z"
 }

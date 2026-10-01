@@ -4744,8 +4744,8 @@
       "mass": 45,
       "drag": 0.8,
       "heat dissipation": 1.05,
-      "outfit space": 38,
-      "weapon capacity": 18,
+      "outfit space": 19,
+      "weapon capacity": 15,
       "weapon": {
         "blast radius": 12,
         "shield damage": 120,
@@ -4755,7 +4755,7 @@
     },
     "tiny explosion": "15",
     "small explosion": "5",
-    "description": "A Modified Blaster Turret bolted onto an asteroid. The automated firing system isn't very accurate."
+    "description": "A Blaster Turret bolted onto an asteroid. The automated firing system isn't very accurate."
   },
   {
     "name": "Battle Barge",
@@ -15501,7 +15501,7 @@
     "large explosion": "60",
     "huge explosion": "15",
     "final explode": "\"final explosion large\"",
-    "description": "The Castillanus heavy warship expands upon the design principles exhibited by the Nimbus. While it cannot match the raw offensive power of the Venta, the turret mounts make it a more versatile weapons platform."
+    "description": "The Castellanus heavy warship expands upon the design principles exhibited by the Nimbus. While it cannot match the raw offensive power of the Venta, the turret mounts make it a more versatile weapons platform."
   },
   {
     "name": "Nimbo Cumulus",
