@@ -164,6 +164,7 @@
     ],
     "sprite": "ship/grakerat 572",
     "thumbnail": "thumbnail/grakerat 572-thumb",
+    "administrative cost": "9",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 21480000,
@@ -417,6 +418,7 @@
     "display name": "\"Devar'ur\"",
     "sprite": "ship/korath devourer/korath devourer",
     "thumbnail": "thumbnail/korath devourer-thumb",
+    "administrative cost": "10",
     "attributes": {
       "category": "Utility",
       "cost": 39062100,
@@ -476,6 +478,7 @@
     "bays": [],
     "sprite": "ship/grakerat scar",
     "thumbnail": "thumbnail/grakerat 572-thumb",
+    "administrative cost": "9",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 21480000,
@@ -594,6 +597,7 @@
     ],
     "sprite": "ship/kor scrapper s",
     "thumbnail": "thumbnail/kor scrapper s-thumb",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 16570000,
@@ -722,6 +726,7 @@
     ],
     "sprite": "ship/kor scrapper w",
     "thumbnail": "thumbnail/kor scrapper w-thumb",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 16570000,
@@ -840,6 +845,7 @@
     ],
     "sprite": "ship/kor scrapper e",
     "thumbnail": "thumbnail/kor scrapper e-thumb",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 16570000,
@@ -968,6 +974,7 @@
     ],
     "sprite": "ship/kor scrapper c",
     "thumbnail": "thumbnail/kor scrapper c-thumb",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 16570000,
@@ -1024,6 +1031,7 @@
     "thumbnail": "outfit/korath mine",
     "never disabled": true,
     "swizzle": "0",
+    "administrative cost": "0",
     "attributes": {
       "category": "Fighter",
       "cost": 837000,
@@ -1124,6 +1132,7 @@
       "frame rate": 8,
       "description": "\"rewind\""
     },
+    "administrative cost": "11",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 51260000,

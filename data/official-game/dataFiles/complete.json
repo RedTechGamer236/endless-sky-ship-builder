@@ -12526,12 +12526,12 @@
       "attributes": {
         "category": "Interceptor",
         "cost": 520000,
-        "shields": 2200,
-        "hull": 500,
+        "shields": 2400,
+        "hull": 900,
         "required crew": 1,
         "bunks": 2,
-        "mass": 130,
-        "drag": 2.5,
+        "mass": 200,
+        "drag": 2.8,
         "heat dissipation": 0.74,
         "fuel capacity": 400,
         "cargo space": 10,
@@ -27855,6 +27855,7 @@
       "sprite": "ship/resja of the nine eyes",
       "thumbnail": "thumbnail/resja of the nine eyes",
       "never disabled": true,
+      "administrative cost": "5",
       "attributes": {
         "category": "Medium Warship",
         "cost": 55000000,
@@ -27958,6 +27959,7 @@
       "sprite": "ship/hasur vowsworn",
       "thumbnail": "thumbnail/hasur vowsworn",
       "never disabled": true,
+      "administrative cost": "4",
       "attributes": {
         "category": "Light Warship",
         "cost": 55000000,
@@ -28057,6 +28059,7 @@
       "sprite": "ship/queru luminous gaze",
       "thumbnail": "thumbnail/queru luminous gaze",
       "never disabled": true,
+      "administrative cost": "3",
       "attributes": {
         "category": "Light Warship",
         "cost": 55000000,
@@ -28222,6 +28225,7 @@
       "thumbnail": "thumbnail/valkkyiara-khorasaqra",
       "plural": "\"Valkkyiara-Khorasaqran\"",
       "never disabled": true,
+      "administrative cost": "8",
       "attributes": {
         "category": "Medium Warship",
         "cost": 400000000,
@@ -28594,6 +28598,7 @@
       "Ejniisden-Khora": true,
       "sprite": "ship/ejniisde-khora",
       "thumbnail": "thumbnail/ejniisde-khora",
+      "administrative cost": "5",
       "attributes": {
         "licenses": {
           "description": "\"Successor\""
@@ -29914,6 +29919,7 @@
       "Vujleten-Usaqri": true,
       "sprite": "ship/vujlet modified",
       "thumbnail": "thumbnail/vujlet modified",
+      "administrative cost": "3",
       "attributes": {
         "licenses": {
           "description": "\"High Houses\""
@@ -33687,12 +33693,12 @@
       "attributes": {
         "category": "Interceptor",
         "cost": 520000,
-        "shields": 2200,
-        "hull": 500,
+        "shields": 2400,
+        "hull": 900,
         "required crew": 0,
         "bunks": 0,
-        "mass": 130,
-        "drag": 2.5,
+        "mass": 200,
+        "drag": 2.8,
         "heat dissipation": 0.74,
         "fuel capacity": 400,
         "cargo space": 10,
@@ -37983,12 +37989,12 @@
       "attributes": {
         "category": "Interceptor",
         "cost": 520000,
-        "shields": 2200,
-        "hull": 500,
+        "shields": 2400,
+        "hull": 900,
         "required crew": 1,
         "bunks": 2,
-        "mass": 130,
-        "drag": 2.5,
+        "mass": 200,
+        "drag": 2.8,
         "heat dissipation": 0.74,
         "fuel capacity": 400,
         "cargo space": 10,
@@ -42837,6 +42843,7 @@
       "Ejniisden-Khora": true,
       "sprite": "ship/ejniisde-khora",
       "thumbnail": "thumbnail/ejniisde-khora",
+      "administrative cost": "5",
       "attributes": {
         "licenses": {
           "description": "\"Successor\""
@@ -51627,7 +51634,7 @@
         "hit force": 45,
         "shield damage": 63,
         "hull damage": 25,
-        "heat damage": 340
+        "heat damage": 425
       },
       "description": "The Plasma Cannon fires bursts of superheated plasma. In addition to damaging your target, these plasma bursts impart a significant amount of heat, especially to a target whose shields are down."
     },
@@ -51662,7 +51669,7 @@
         "hit force": 45,
         "shield damage": 63,
         "hull damage": 25,
-        "heat damage": 340
+        "heat damage": 425
       },
       "description": "The Plasma Turret is a pair of Plasma Cannons mounted on a turret so that they can fire in any direction. It is a fearsome weapon, but only the largest of ships have the space and the energy that it requires."
     },
@@ -51692,7 +51699,7 @@
         "firing heat": 100,
         "shield damage": 33,
         "hull damage": 13,
-        "heat damage": 144,
+        "heat damage": 180,
         "hit force": 28.5
       },
       "description": "\tDerived from the original Plasma Cannon, this heavier version trades off its larger bursts for a much faster rate of fire. Although the smaller bursts of superheated plasma deal far less damage than its predecessor, the volume of fire results in more damage to the target overall."
@@ -59690,5 +59697,5 @@
       "description": "The history of the Wanderers is not without hardship and failure. Immortalized in a bronze mold, this withered branch recalls the time the Wanderers could not save a world, for skilled as they may be, they cannot stop destruction when it is actively sought after by others mightier than them. The fall of the Noble Watchwood, their cherished emblem, now stands as a solemn vow: when peace fails, they too must prepare to fight. To stand and fight with the Wanderers, this license grants access to their greatest warships."
     }
   ],
-  "parsedAt": "2026-10-01T03:23:08.148Z"
+  "parsedAt": "2026-11-01T03:35:10.230Z"
 }

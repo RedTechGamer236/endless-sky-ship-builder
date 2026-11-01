@@ -107,6 +107,7 @@
       "Akousnikis": true,
       "sprite": "ship/avgi akousnikis",
       "thumbnail": "thumbnail/avgi akousnikis-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 360000,
@@ -309,6 +310,7 @@
         "frame rate": 30
       },
       "thumbnail": "thumbnail/avgi avlakinos-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 580000,
@@ -395,6 +397,7 @@
       "bays": [],
       "sprite": "ship/avgi modified frequentia",
       "thumbnail": "thumbnail/avgi modified frequentia-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "licenses": {
@@ -541,6 +544,7 @@
       "Phonikos": true,
       "sprite": "ship/avgi phonikos",
       "thumbnail": "thumbnail/avgi phonikos-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 240000,
@@ -632,6 +636,7 @@
       "Sonikikis": true,
       "sprite": "ship/avgi sonikikis",
       "thumbnail": "thumbnail/avgi sonikikis-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "licenses": {
@@ -790,6 +795,7 @@
       "Tremoferos": true,
       "sprite": "ship/avgi tremoferos",
       "thumbnail": "thumbnail/avgi tremoferos-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 2100000,
@@ -961,6 +967,7 @@
       "Interlaris": true,
       "sprite": "ship/avgi interlari",
       "thumbnail": "thumbnail/avgi interlari-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 3300000,
@@ -1102,6 +1109,7 @@
       ],
       "sprite": "ship/avgi poloptikon",
       "thumbnail": "thumbnail/avgi poloptikon-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 1910000,
@@ -1279,6 +1287,7 @@
       ],
       "sprite": "ship/avgi polipolari",
       "thumbnail": "thumbnail/avgi polipolari-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 2400000,
@@ -1381,6 +1390,7 @@
       "bays": [],
       "sprite": "ship/kimek bramble",
       "thumbnail": "thumbnail/kimek bramble-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Freighter",
         "licenses": {
@@ -1496,6 +1506,7 @@
       "bays": [],
       "sprite": "ship/saryd trailblazer",
       "thumbnail": "thumbnail/trailblazer-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -1568,6 +1579,7 @@
       "bays": [],
       "sprite": "ship/fulgur",
       "uncapturable": true,
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 1900000,
@@ -1705,6 +1717,7 @@
         }
       ],
       "sprite": "ship/judgement",
+      "administrative cost": "5",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -1758,6 +1771,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/witness drone",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "licenses": {
@@ -1807,6 +1821,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/bailiff drone",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "licenses": {
@@ -3492,7 +3507,7 @@
         "jump out sound": "hyperdrive in",
         "fuel generation": 0.01
       },
-      "explode": "\"purple spark\" 60",
+      "purple spark": "60",
       "description": "These wormholes are too small for anything larger than a drone to fly through. The aperture is unstable and may shift locations, or collapse entirely, at any moment. The few drones that do make it through seem to have their programming scrambled, perhaps a result of the strange bolts of energy surrounding the phenomenon."
     },
     {
@@ -3520,7 +3535,7 @@
         "jump range": 2000,
         "fuel generation": 0.01
       },
-      "explode": "\"jump drive\" 30",
+      "jump drive": "30",
       "description": "A phenomenon consisting of small tears in the fabric of reality briefly connecting normal space with hyperspace. The existence of these anomalies may provide some hint regarding the nature of wormholes and their creation."
     },
     {
@@ -3573,6 +3588,7 @@
       ],
       "bays": [],
       "sprite": "ship/genesis spacecraft",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Freighter",
         "cost": 1560000,
@@ -3661,6 +3677,7 @@
       "bays": [],
       "Genesis Logistics": true,
       "sprite": "ship/genesis logistic",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 4400000,
@@ -3699,6 +3716,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/genesis probe",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "cost": 50000,
@@ -3759,6 +3777,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/genesis transport",
+      "administrative cost": "2",
       "attributes": {
         "category": "Transport",
         "cost": 2230000,
@@ -3860,6 +3879,7 @@
       ],
       "bays": [],
       "sprite": "ship/genesis cryoship",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 9400000,
@@ -3976,6 +3996,7 @@
       "bays": [],
       "sprite": "ship/hai armor beetle",
       "thumbnail": "thumbnail/hai armor beetle-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -4053,6 +4074,7 @@
       "bays": [],
       "sprite": "ship/hai horseshoe crab",
       "thumbnail": "thumbnail/hai horseshoe crab-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 3500000,
@@ -4166,6 +4188,7 @@
       "bays": [],
       "sprite": "ship/hai millipede b",
       "thumbnail": "thumbnail/hai millipede b-thumb",
+      "administrative cost": "8",
       "attributes": {
         "category": "Transport",
         "licenses": {
@@ -4291,6 +4314,7 @@
       "Megalocoleuses": true,
       "sprite": "ship/hai megalocoleus",
       "thumbnail": "thumbnail/hai megalocoleus-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -4358,6 +4382,7 @@
       "bays": [],
       "sprite": "ship/hai modified aphid",
       "thumbnail": "thumbnail/hai modified aphid-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 627000,
@@ -4417,6 +4442,7 @@
       "bays": [],
       "sprite": "ship/hai questing tick",
       "thumbnail": "thumbnail/hai questing tick-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 648000,
@@ -4575,6 +4601,7 @@
       "sprite": "ship/hai scorpion black",
       "thumbnail": "thumbnail/scorpion (black)-thumb",
       "crew": "104",
+      "administrative cost": "8",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -4689,6 +4716,7 @@
       ],
       "sprite": "ship/hai titan beetle",
       "thumbnail": "thumbnail/hai titan beetle-thumb",
+      "administrative cost": "6",
       "attributes": {
         "category": "Utility",
         "cost": 26300000,
@@ -4854,6 +4882,7 @@
         "delay": 2
       },
       "thumbnail": "thumbnail/battle barge-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 13400000,
@@ -4908,6 +4937,7 @@
       "bays": [],
       "sprite": "ship/beacon drone",
       "thumbnail": "thumbnail/beacon drone-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "licenses": {
@@ -4994,6 +5024,7 @@
       ],
       "sprite": "ship/broadsword",
       "thumbnail": "thumbnail/broadsword-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 3300000,
@@ -5054,6 +5085,7 @@
       "bays": [],
       "sprite": "ship/buckler",
       "thumbnail": "thumbnail/buckler-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 258000,
@@ -5104,6 +5136,7 @@
       "bays": [],
       "sprite": "ship/cannikin",
       "thumbnail": "thumbnail/cannikin-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Utility",
         "cost": 190000,
@@ -5190,6 +5223,7 @@
       "bays": [],
       "sprite": "ship/deuterium tanker",
       "thumbnail": "thumbnail/deuterium tanker-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Utility",
         "cost": 11100000,
@@ -5276,6 +5310,7 @@
       "bays": [],
       "sprite": "ship/gremlin",
       "thumbnail": "thumbnail/gremlin-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 1080000,
@@ -5358,6 +5393,7 @@
       "display name": "\"Hauler VI\"",
       "sprite": "ship/midnight hauler vi",
       "thumbnail": "thumbnail/midnight hauler vi-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 6080000,
@@ -5440,6 +5476,7 @@
       "bays": [],
       "sprite": "ship/heavy enforcer",
       "thumbnail": "thumbnail/heavy enforcer-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 530000,
@@ -5509,6 +5546,7 @@
       "bays": [],
       "sprite": "ship/heavy freighter",
       "thumbnail": "thumbnail/heavy freighter-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 1460000,
@@ -5569,6 +5607,7 @@
       "bays": [],
       "sprite": "ship/light freighter",
       "thumbnail": "thumbnail/light freighter-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 400000,
@@ -5654,6 +5693,7 @@
       "bays": [],
       "sprite": "ship/longsword",
       "thumbnail": "thumbnail/longsword-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Medium Warship",
         "cost": 2420000,
@@ -5750,6 +5790,7 @@
       "bays": [],
       "sprite": "ship/mega freighter",
       "thumbnail": "thumbnail/mega freighter-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 13800000,
@@ -5780,7 +5821,7 @@
       "large explosion": "35",
       "huge explosion": "20",
       "final explode": "\"final explosion large\"",
-      "description": "The Syndicate's Mega Freighter is being marketed as a symbol for a new era of peace and prosperity in the post-war galaxy. Despite having double the cargo capacity of a Container Transport, the empty hull isn't much heavier unless it's carrying a full cargo load. In addition to the extra cargo space, this ship offers more flexibility for installing engines, weapons, and other outfits."
+      "description": "The Syndicate's Mega Freighter is being marketed as a symbol for a new era of peace and prosperity in the post-war galaxy. Despite having double the cargo capacity of a Container Transport, the empty hull isn't much heavier unless it's carrying a full cargo load. In addition to the extra cargo space, the internal wiring offers more flexibility for installing engines, weapons, and other outfits."
     },
     {
       "name": "Missileboat",
@@ -5832,6 +5873,7 @@
       "bays": [],
       "sprite": "ship/missileboat",
       "thumbnail": "thumbnail/missileboat-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 1580000,
@@ -5901,6 +5943,7 @@
       "bays": [],
       "sprite": "ship/outrider",
       "thumbnail": "thumbnail/outrider-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 102000,
@@ -5958,6 +6001,7 @@
       "bays": [],
       "sprite": "ship/palisade",
       "thumbnail": "thumbnail/palisade-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Transport",
         "cost": 1900000,
@@ -6011,6 +6055,7 @@
       "bays": [],
       "sprite": "ship/parapet",
       "thumbnail": "thumbnail/parapet-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Transport",
         "cost": 950000,
@@ -6082,6 +6127,7 @@
       "bays": [],
       "sprite": "ship/patrolboat",
       "thumbnail": "thumbnail/patrolboat-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 3200000,
@@ -6138,6 +6184,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/pirate drone",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "cost": 50000,
@@ -6186,6 +6233,7 @@
       "bays": [],
       "sprite": "ship/rampart",
       "thumbnail": "thumbnail/rampart-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Transport",
         "cost": 1425000,
@@ -6266,6 +6314,7 @@
       "bays": [],
       "sprite": "ship/rancor",
       "thumbnail": "thumbnail/rancor-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 510000,
@@ -6318,6 +6367,7 @@
       "bays": [],
       "sprite": "ship/pirate scrounger",
       "thumbnail": "thumbnail/pirate scrounger-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 64000,
@@ -6370,6 +6420,7 @@
       "bays": [],
       "sprite": "ship/shard",
       "thumbnail": "thumbnail/shard-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Yacht",
         "cost": 836000,
@@ -6423,6 +6474,7 @@
       "bays": [],
       "sprite": "ship/shuttle pod",
       "thumbnail": "thumbnail/shuttle pod-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "cost": 80000,
@@ -6512,6 +6564,7 @@
       ],
       "sprite": "ship/sliver",
       "thumbnail": "thumbnail/sliver-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Space Liner",
         "cost": 3100000,
@@ -6607,6 +6660,7 @@
       "bays": [],
       "sprite": "ship/star king",
       "thumbnail": "thumbnail/star king-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Space Liner",
         "cost": 8400000,
@@ -6680,6 +6734,7 @@
       "Starbusses": true,
       "sprite": "ship/starbus",
       "thumbnail": "thumbnail/starbus-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Transport",
         "cost": 1100000,
@@ -6806,6 +6861,7 @@
       ],
       "sprite": "ship/volary",
       "thumbnail": "thumbnail/volary-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -6876,6 +6932,7 @@
       "bays": [],
       "sprite": "ship/stingray",
       "thumbnail": "thumbnail/stingray-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 650000,
@@ -6929,6 +6986,7 @@
       "bays": [],
       "sprite": "ship/striker drone",
       "thumbnail": "thumbnail/striker drone-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "licenses": {
@@ -6984,6 +7042,7 @@
       "bays": [],
       "sprite": "ship/sunracer",
       "thumbnail": "thumbnail/sunracer-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "licenses": {
@@ -7066,6 +7125,7 @@
         "description": "\"rewind\""
       },
       "thumbnail": "thumbnail/amalgam-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Light Warship",
         "cost": 1200000,
@@ -7137,6 +7197,7 @@
       ],
       "sprite": "ship/antique sunder",
       "thumbnail": "thumbnail/antique sunder-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Utility",
         "cost": 1100000,
@@ -7275,6 +7336,7 @@
       ],
       "sprite": "ship/carabao",
       "thumbnail": "thumbnail/carabao-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Utility",
         "cost": 18000000,
@@ -7447,7 +7509,7 @@
         "frame rate": 7,
         "delay": 7
       },
-      "crew": "53",
+      "administrative cost": "8",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 12700000,
@@ -7557,6 +7619,7 @@
       ],
       "sprite": "ship/hipparion",
       "thumbnail": "thumbnail/hipparion-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Utility",
         "cost": 6120000,
@@ -7628,6 +7691,7 @@
         "description": "\"rewind\""
       },
       "thumbnail": "thumbnail/infiltrator-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Transport",
         "cost": 1700000,
@@ -7706,6 +7770,7 @@
       "bays": [],
       "sprite": "ship/ironbird",
       "thumbnail": "thumbnail/ironbird-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 2970000,
@@ -7829,6 +7894,7 @@
       },
       "thumbnail": "thumbnail/modified kestrel-thumb",
       "crew": "128",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 14700000,
@@ -7943,6 +8009,7 @@
         "delay": 2
       },
       "thumbnail": "thumbnail/liberator-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -8107,6 +8174,7 @@
       ],
       "sprite": "ship/mastodon",
       "crew": "460",
+      "administrative cost": "9",
       "attributes": {
         "category": "Utility",
         "cost": 27030000,
@@ -8153,6 +8221,7 @@
       "sprite": "ship/float subsidurial",
       "thumbnail": "thumbnail/float subsidurial",
       "swizzle": "0",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 1960000,
@@ -8257,6 +8326,7 @@
         "delay": 2
       },
       "thumbnail": "thumbnail/plexus-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Utility",
         "licenses": {
@@ -8352,6 +8422,7 @@
       ],
       "sprite": "ship/pirate plunder",
       "thumbnail": "thumbnail/pirate plunder-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Utility",
         "licenses": {
@@ -8400,6 +8471,7 @@
       "bays": [],
       "display name": "\"Science Drone\"",
       "sprite": "ship/science drone",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "cost": 50000,
@@ -8574,6 +8646,7 @@
       "sprite": "ship/shield fortress",
       "thumbnail": "thumbnail/shield fortress-thumb",
       "crew": "120",
+      "administrative cost": "9",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 21700000,
@@ -8712,6 +8785,7 @@
         "delay": 4
       },
       "thumbnail": "thumbnail/star explorer-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Utility",
         "cost": 11000000,
@@ -8969,6 +9043,7 @@
       },
       "thumbnail": "thumbnail/strategos-thumb",
       "crew": "250",
+      "administrative cost": "9",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -9035,6 +9110,7 @@
       "bays": [],
       "sprite": "ship/enforcer drone",
       "thumbnail": "thumbnail/enforcer drone-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "licenses": {
@@ -9130,6 +9206,7 @@
       "bays": [],
       "Subsidurii": true,
       "sprite": "ship/subsidurius",
+      "administrative cost": "3",
       "attributes": {
         "category": "Light Warship",
         "cost": 1230000,
@@ -9270,6 +9347,7 @@
       "bays": [],
       "sprite": "ship/war hauler",
       "thumbnail": "thumbnail/war hauler-thumb",
+      "administrative cost": "3",
       "attributes": {
         "licenses": {
           "description": "Navy"
@@ -9438,6 +9516,7 @@
         "delay": 2
       },
       "thumbnail": "thumbnail/metropolis-thumb",
+      "administrative cost": "9",
       "attributes": {
         "category": "Utility",
         "cost": 27060000,
@@ -9522,6 +9601,7 @@
         }
       ],
       "sprite": "ship/metro district",
+      "administrative cost": "4",
       "attributes": {
         "category": "Utility",
         "cost": 14520000,
@@ -9607,6 +9687,7 @@
         }
       ],
       "sprite": "ship/metro prefecture",
+      "administrative cost": "4",
       "attributes": {
         "category": "Utility",
         "cost": 13860000,
@@ -9699,6 +9780,7 @@
         }
       ],
       "sprite": "ship/metro municipality",
+      "administrative cost": "4",
       "attributes": {
         "category": "Utility",
         "cost": 13200000,
@@ -9852,6 +9934,7 @@
       "bays": [],
       "sprite": "ship/starcadia",
       "thumbnail": "thumbnail/starcadia-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -9967,6 +10050,7 @@
       "Marauder Argosies": true,
       "sprite": "ship/marauder argosy",
       "thumbnail": "thumbnail/marauder argosy-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Medium Warship",
         "cost": 2150000,
@@ -10045,6 +10129,7 @@
       "bays": [],
       "sprite": "ship/marauder barb",
       "thumbnail": "thumbnail/marauder barb-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 150000,
@@ -10136,6 +10221,7 @@
       ],
       "sprite": "ship/marauder bastion",
       "thumbnail": "thumbnail/marauder bastion",
+      "administrative cost": "4",
       "attributes": {
         "category": "Medium Warship",
         "cost": 4246000,
@@ -10253,6 +10339,7 @@
       ],
       "sprite": "ship/marauder behemoth",
       "thumbnail": "thumbnail/marauder behemoth-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 11880000,
@@ -10428,6 +10515,7 @@
       ],
       "sprite": "ship/marauder carrier",
       "thumbnail": "thumbnail/marauder carrier-thumb",
+      "administrative cost": "8",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 16720000,
@@ -10546,6 +10634,7 @@
       ],
       "sprite": "ship/marauder cruiser",
       "thumbnail": "thumbnail/marauder cruiser-thumb",
+      "administrative cost": "6",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -10644,6 +10733,7 @@
       "bays": [],
       "sprite": "ship/marauder frigate",
       "thumbnail": "thumbnail/marauder frigate-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -10731,6 +10821,7 @@
       "bays": [],
       "sprite": "ship/marauder osprey",
       "thumbnail": "thumbnail/marauder osprey",
+      "administrative cost": "3",
       "attributes": {
         "category": "Medium Warship",
         "cost": 4620000,
@@ -10815,6 +10906,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler a",
       "thumbnail": "thumbnail/marauder hauler A-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 975000,
@@ -10919,6 +11011,7 @@
       "bays": [],
       "sprite": "ship/marauder protector",
       "thumbnail": "thumbnail/marauder protector",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 6000000,
@@ -10997,6 +11090,7 @@
       "bays": [],
       "sprite": "ship/marauder sparrow",
       "thumbnail": "thumbnail/marauder sparrow-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 450000,
@@ -11086,6 +11180,7 @@
       "bays": [],
       "sprite": "ship/marauder vanguard",
       "thumbnail": "thumbnail/marauder vanguard",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 7920000,
@@ -11153,6 +11248,7 @@
       "bays": [],
       "sprite": "ship/marauder wasp",
       "thumbnail": "thumbnail/marauder wasp-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 440000,
@@ -11242,6 +11338,7 @@
       "bays": [],
       "sprite": "ship/modified aerie",
       "thumbnail": "thumbnail/modified aerie-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Medium Warship",
         "cost": 3500000,
@@ -11299,6 +11396,7 @@
       "bays": [],
       "sprite": "ship/barbp",
       "thumbnail": "thumbnail/barbp",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "cost": 50000,
@@ -11359,6 +11457,7 @@
       "bays": [],
       "sprite": "ship/modified berserker",
       "thumbnail": "thumbnail/modified berserker-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 520000,
@@ -11418,6 +11517,7 @@
       "bays": [],
       "sprite": "ship/modified buckler",
       "thumbnail": "thumbnail/modified buckler-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 284000,
@@ -11484,6 +11584,7 @@
       "bays": [],
       "sprite": "ship/modified clipper",
       "thumbnail": "thumbnail/modified clipper-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 900000,
@@ -11550,6 +11651,7 @@
       "bays": [],
       "sprite": "ship/modified enforcer",
       "thumbnail": "thumbnail/modified enforcer-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 441000,
@@ -11625,6 +11727,7 @@
       "bays": [],
       "sprite": "ship/modified firebird",
       "thumbnail": "thumbnail/modified firebird-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 2700000,
@@ -11713,6 +11816,7 @@
       ],
       "sprite": "ship/modified hauler i",
       "thumbnail": "thumbnail/modified hauler i-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Utility",
         "cost": 1965000,
@@ -11968,6 +12072,7 @@
       "bays": [],
       "sprite": "ship/modified hawk",
       "thumbnail": "thumbnail/modified hawk-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 660000,
@@ -12047,6 +12152,7 @@
       "bays": [],
       "sprite": "ship/modified hogshead",
       "thumbnail": "thumbnail/modified hogshead-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Transport",
         "cost": 3460000,
@@ -12158,6 +12264,7 @@
       ],
       "sprite": "ship/modified nest",
       "thumbnail": "thumbnail/modified nest-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 2500000,
@@ -12221,6 +12328,7 @@
       "bays": [],
       "sprite": "ship/modified shard",
       "thumbnail": "thumbnail/modified shard-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Yacht",
         "cost": 919000,
@@ -12317,6 +12425,7 @@
       ],
       "sprite": "ship/modified sliver",
       "thumbnail": "thumbnail/modified sliver-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Space Liner",
         "cost": 3400000,
@@ -12388,6 +12497,7 @@
       "bays": [],
       "sprite": "ship/modified quicksilver",
       "thumbnail": "thumbnail/modified quicksilver-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 836000,
@@ -12524,6 +12634,7 @@
       ],
       "sprite": "ship/modified roost",
       "thumbnail": "thumbnail/modified roost-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 3000000,
@@ -12611,6 +12722,7 @@
       "bays": [],
       "sprite": "ship/modified saber",
       "thumbnail": "thumbnail/modified saber-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Medium Warship",
         "cost": 2420000,
@@ -12779,6 +12891,7 @@
       ],
       "sprite": "ship/modified skein",
       "thumbnail": "thumbnail/modified skein-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Utility",
         "licenses": {
@@ -15382,6 +15495,7 @@
       "plural": "\"Arcuses\"",
       "thumbnail": "\"thumbnail/arcus-thumb\"",
       "swizzle": "0",
+      "administrative cost": "3",
       "attributes": {
         "category": "Utility",
         "cost": 1315000,
@@ -15474,6 +15588,7 @@
       "plural": "\"Castellani\"",
       "thumbnail": "\"thumbnail/castellanus-thumb\"",
       "swizzle": "0",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -15550,6 +15665,7 @@
       "plural": "\"Nimbo Strati\"",
       "thumbnail": "\"thumbnail/nimbo cumulus-thumb\"",
       "swizzle": "0",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 690000,
@@ -15576,7 +15692,7 @@
       "medium explosion": "10",
       "large explosion": "20",
       "final explode": "\"final explosion medium\"",
-      "description": "A recently developed upgrade to the Nimbo Stratus. With it's extra gun port and weapon capacity, some regard the Cumulus as a light warship. The Hicemus are closely monitoring how the ship performs to determine whether or not it needs to be placed under their licensing restrictions."
+      "description": "A recently developed upgrade to the Nimbo Stratus. With its extra gun port and weapon capacity, some regard the Cumulus as a light warship. The Hicemus are closely monitoring how the ship performs to determine whether or not it should be placed under their licensing restrictions."
     },
     {
       "name": "Veliante'ixis",
@@ -15725,6 +15841,7 @@
       ],
       "Veliante'ixises": true,
       "sprite": "ship/veliante'ixis/veliante'ixis",
+      "administrative cost": "10",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 676000000,
@@ -15787,6 +15904,7 @@
       "Kai'xerises": true,
       "sprite": "ship/kai'xeris",
       "thumbnail": "thumbnail/kai'xeris-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Freighter",
         "cost": 1055000,
@@ -15841,6 +15959,7 @@
       "Kai'terises": true,
       "sprite": "ship/kai'teris",
       "thumbnail": "thumbnail/kai'teris-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Transport",
         "cost": 1290000,
@@ -15920,6 +16039,7 @@
       "bays": [],
       "Rao'xerises": true,
       "sprite": "ship/rao'xeris",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 11900000,
@@ -15973,6 +16093,7 @@
       "bays": [],
       "sprite": "ship/ool'mar",
       "thumbnail": "thumbnail/ool'mar-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "cost": 1270000,
@@ -16240,6 +16361,7 @@
       ],
       "sprite": "ship/raider ancient",
       "thumbnail": "thumbnail/raider ancient-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 16570000,
@@ -16367,6 +16489,7 @@
       ],
       "sprite": "ship/world-ship scrapyard",
       "thumbnail": "thumbnail/world-ship scrapyard-thumb",
+      "administrative cost": "11",
       "attributes": {
         "category": "Utility",
         "cost": 27690000,
@@ -16438,6 +16561,7 @@
       "bays": [],
       "sprite": "ship/faritar",
       "thumbnail": "thumbnail/faritar-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Freighter",
         "cost": 3560000,
@@ -16556,6 +16680,7 @@
       ],
       "sprite": "ship/kariyar",
       "thumbnail": "thumbnail/kariyar-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Utility",
         "cost": 10000000,
@@ -16658,6 +16783,7 @@
       "display name": "\"Ecks Pel'ore\"",
       "sprite": "ship/kor explorer",
       "thumbnail": "thumbnail/kor explorer-thumb",
+      "administrative cost": "6",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 6922500,
@@ -16798,11 +16924,13 @@
       ],
       "sprite": "ship/saifar",
       "thumbnail": "thumbnail/saifar-thumb",
+      "administrative cost": "10",
       "attributes": {
         "category": "Utility",
         "cost": 21200000,
         "shields": 28400,
         "hull": 17800,
+        "optical size": 7265,
         "required crew": 345,
         "bunks": 472,
         "mass": 2680,
@@ -16854,6 +16982,7 @@
       "bays": [],
       "sprite": "ship/tchesar",
       "thumbnail": "thumbnail/tchesar-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 4142000,
@@ -16907,6 +17036,7 @@
       "bays": [],
       "sprite": "ship/pug karota",
       "thumbnail": "thumbnail/pug karota-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "cost": 1900000,
@@ -16976,6 +17106,7 @@
       "bays": [],
       "sprite": "ship/pug paragon zibruka",
       "thumbnail": "thumbnail/pug paragon zibruka-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 2000000,
@@ -17061,6 +17192,7 @@
       "bays": [],
       "sprite": "ship/pug paragon enfolta",
       "thumbnail": "thumbnail/pug paragon enfolta-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Medium Warship",
         "cost": 6900000,
@@ -17172,6 +17304,7 @@
       ],
       "sprite": "ship/pug paragon maboro",
       "thumbnail": "thumbnail/pug paragon maboro-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 10400000,
@@ -17241,6 +17374,7 @@
       "bays": [],
       "sprite": "ship/pug savage zibruka",
       "thumbnail": "thumbnail/pug savage zibruka-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 2000000,
@@ -17329,6 +17463,7 @@
       "bays": [],
       "sprite": "ship/pug savage enfolta",
       "thumbnail": "thumbnail/pug savage enfolta-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Medium Warship",
         "cost": 6900000,
@@ -17427,6 +17562,7 @@
       "bays": [],
       "sprite": "ship/pug savage maboro",
       "thumbnail": "thumbnail/pug savage maboro-thumb",
+      "administrative cost": "6",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 10400000,
@@ -17494,6 +17630,7 @@
       "bays": [],
       "sprite": "ship/pug zibruka",
       "thumbnail": "thumbnail/pug zibruka",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 2000000,
@@ -17576,6 +17713,7 @@
       "bays": [],
       "sprite": "ship/pug enfolta",
       "thumbnail": "thumbnail/pug enfolta",
+      "administrative cost": "4",
       "attributes": {
         "category": "Medium Warship",
         "cost": 6900000,
@@ -17668,6 +17806,7 @@
       "bays": [],
       "sprite": "ship/pug maboro",
       "thumbnail": "thumbnail/pug maboro",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 10400000,
@@ -17943,6 +18082,7 @@
       "Quarg Ouroboroses": true,
       "sprite": "ship/quarg ouroboros",
       "thumbnail": "thumbnail/quarg ouroboros-thumb",
+      "administrative cost": "10",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 40000000,
@@ -18028,6 +18168,7 @@
       ],
       "sprite": "ship/quarg tiamat",
       "thumbnail": "thumbnail/quarg tiamat-thumb",
+      "administrative cost": "9",
       "attributes": {
         "category": "Utility",
         "cost": 27000000,
@@ -18087,6 +18228,7 @@
       "bays": [],
       "sprite": "ship/quarg basilisk",
       "thumbnail": "thumbnail/quarg basilisk-thumb",
+      "administrative cost": "8",
       "attributes": {
         "category": "Transport",
         "cost": 12000000,
@@ -18150,6 +18292,7 @@
       "bays": [],
       "sprite": "ship/quarg zilant",
       "thumbnail": "thumbnail/quarg zilant-thumb",
+      "administrative cost": "8",
       "attributes": {
         "category": "Light Warship",
         "cost": 15000000,
@@ -18250,6 +18393,7 @@
       "bays": [],
       "sprite": "ship/quarg orochi",
       "thumbnail": "thumbnail/quarg orochi-thumb",
+      "administrative cost": "16",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 65000000,
@@ -18300,6 +18444,7 @@
       "bays": [],
       "sprite": "ship/skyshrew",
       "thumbnail": "thumbnail/skyshrew-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "cost": 6000000,
@@ -18366,6 +18511,7 @@
       "bays": [],
       "sprite": "ship/skylark",
       "thumbnail": "thumbnail/skylark",
+      "administrative cost": "8",
       "attributes": {
         "category": "Utility",
         "cost": 15000000,
@@ -18436,6 +18582,7 @@
       "bays": [],
       "sprite": "ship/Midnight quarg skyswift",
       "thumbnail": "thumbnail/Midnight quarg skyswift",
+      "administrative cost": "8",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 18000000,
@@ -18527,6 +18674,7 @@
       ],
       "sprite": "ship/skycrane",
       "thumbnail": "thumbnail/skycrane-thumb",
+      "administrative cost": "9",
       "attributes": {
         "category": "Utility",
         "cost": 25000000,
@@ -18591,6 +18739,7 @@
       "bays": [],
       "sprite": "ship/skythrush",
       "thumbnail": "thumbnail/skythrush-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Light Freighter",
         "cost": 9900000,
@@ -19314,6 +19463,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/nightingale",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "licenses": {
@@ -19451,6 +19601,7 @@
       "sprite": "ship/prefect's albatross",
       "thumbnail": "thumbnail/albatross",
       "crew": "75",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -19491,7 +19642,7 @@
       "large explosion": "40",
       "huge explosion": "10",
       "final explode": "\"final explosion large\" 1",
-      "description": "Once they left human space, it became apparent to the Remnant that they would need to build their own shipyards in order to defend themselves if they were discovered by the Alphas or any other unfriendly faction. Using new composite materials that they discovered, they built ships very different from anything seen in human space. The wings of this Albatross sweep back, giving it a sleek appearance. This marks it as a Prefect's Albatross, used on the rare occasion when a Prefect isn't riding on a cloaked ship."
+      "description": "Once they left human space, it became apparent to the Remnant that they would need to build their own shipyards in order to defend themselves if they were discovered by the Alphas or any other unfriendly faction. Using new composite materials that they discovered, they built ships very different from anything seen in human space. \tThe wings of this Albatross sweep back, giving it a sleek appearance. This marks it as a Prefect's Albatross, used on the rare occasion when a Prefect isn't riding on a cloaked ship."
     },
     {
       "name": "Raptor Prototype",
@@ -19538,8 +19689,9 @@
       ],
       "bays": [],
       "sprite": "ship/raptor prototype",
+      "administrative cost": "4",
       "attributes": {
-        "category": "Light Warship",
+        "category": "Medium Warship",
         "licenses": {
           "description": "\"Remnant\""
         },
@@ -19644,6 +19796,7 @@
       "bays": [],
       "sprite": "ship/shrike",
       "thumbnail": "thumbnail/shrike-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -19723,6 +19876,7 @@
       "bays": [],
       "sprite": "ship/wren",
       "thumbnail": "thumbnail/wren-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Transport",
         "licenses": {
@@ -19828,6 +19982,7 @@
       "bays": [],
       "sprite": "ship/remnant falcon",
       "thumbnail": "thumbnail/remnant falcon-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 10900000,
@@ -19894,6 +20049,7 @@
       "bays": [],
       "sprite": "ship/remnant hawk",
       "thumbnail": "thumbnail/remnant hawk-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 670000,
@@ -19989,6 +20145,7 @@
       "bays": [],
       "sprite": "ship/remnant osprey",
       "thumbnail": "thumbnail/remnant osprey-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Medium Warship",
         "cost": 4200000,
@@ -20065,6 +20222,7 @@
       "bays": [],
       "sprite": "ship/remnant raven",
       "thumbnail": "thumbnail/remnant raven-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Warship",
         "cost": 2200000,
@@ -20190,6 +20348,7 @@
       "bays": [],
       "sprite": "ship/sapphire shield",
       "crew": "224",
+      "administrative cost": "8",
       "attributes": {
         "category": "Medium Warship",
         "cost": 80000000,
@@ -20310,6 +20469,7 @@
       "bays": [],
       "sprite": "ship/ruby dagger",
       "crew": "224",
+      "administrative cost": "8",
       "attributes": {
         "category": "Light Warship",
         "cost": 80000000,
@@ -20384,6 +20544,7 @@
         "delay": 12,
         "description": "\"rewind\""
       },
+      "administrative cost": "2",
       "attributes": {
         "category": "Interceptor",
         "cost": 1000000,
@@ -20485,6 +20646,7 @@
       "Kvelqde-Sosruen": true,
       "sprite": "ship/kvelqde-sosrue",
       "thumbnail": "thumbnail/kvelqde-sosrue-thumb",
+      "administrative cost": "1",
       "attributes": {
         "licenses": {
           "description": "\"Shadow House\""
@@ -20594,6 +20756,7 @@
       "Myaede-Sosruen": true,
       "sprite": "ship/myaede-sosrue",
       "thumbnail": "thumbnail/myaede-sosrue-thumb",
+      "administrative cost": "3",
       "attributes": {
         "licenses": {
           "description": "\"Shadow House\""
@@ -20722,6 +20885,7 @@
       "Ojden-Sado": true,
       "sprite": "ship/ojde-sado",
       "thumbnail": "thumbnail/ojde-sado-thumb",
+      "administrative cost": "6",
       "attributes": {
         "licenses": {
           "description": "\"Shadow House\""
@@ -20821,6 +20985,7 @@
       "Kvelqden": true,
       "sprite": "ship/kvelqde-kiitaa",
       "thumbnail": "thumbnail/kvelqde-kiitaa-thumb",
+      "administrative cost": "0",
       "attributes": {
         "licenses": {
           "description": "\"Shadow House\""
@@ -20935,6 +21100,7 @@
       ],
       "sprite": "ship/deep river",
       "thumbnail": "thumbnail/deep river",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Freighter",
         "licenses": {
@@ -21023,6 +21189,7 @@
       "bays": [],
       "sprite": "ship/storm seeker",
       "thumbnail": "thumbnail/storm seeker-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -21088,6 +21255,7 @@
       ],
       "sprite": "ship/shallow pond",
       "thumbnail": "thumbnail/shallow pond-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Interceptor",
         "cost": 690000,
@@ -21143,6 +21311,7 @@
       "Spring Leaves": true,
       "sprite": "ship/spring leaf",
       "thumbnail": "thumbnail/spring leaf-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Light Warship",
         "licenses": {
@@ -21216,6 +21385,7 @@
       "Winter Leaves": true,
       "sprite": "ship/winter leaf",
       "thumbnail": "thumbnail/winter leaf-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Light Warship",
         "licenses": {
@@ -21308,6 +21478,7 @@
       "bays": [],
       "sprite": "ship/tornado",
       "thumbnail": "thumbnail/tornado-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -21426,6 +21597,7 @@
       ],
       "sprite": "ship/tsunami",
       "thumbnail": "thumbnail/tsunami-thumb",
+      "administrative cost": "11",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -21546,6 +21718,7 @@
       "Deep River Rapids": true,
       "sprite": "ship/deep river rapids",
       "thumbnail": "thumbnail/deep river rapids-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -21678,6 +21851,7 @@
       "bays": [],
       "sprite": "ship/thunder maker",
       "thumbnail": "thumbnail/thunder maker-thumb",
+      "administrative cost": "12",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -21815,6 +21989,7 @@
       "bays": [],
       "sprite": "ship/modified clipper",
       "thumbnail": "thumbnail/modified clipper-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 900000,
@@ -21987,6 +22162,7 @@
       "bays": [],
       "sprite": "ship/saryd trailblazer",
       "thumbnail": "thumbnail/trailblazer-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -23143,7 +23319,7 @@
         "jump out sound": "hyperdrive in",
         "fuel generation": 0.01
       },
-      "explode": "\"purple spark\" 60",
+      "purple spark": "60",
       "description": "These wormholes are too small for anything larger than a drone to fly through. The aperture is unstable and may shift locations, or collapse entirely, at any moment. The few drones that do make it through seem to have their programming scrambled, perhaps a result of the strange bolts of energy surrounding the phenomenon.",
       "variant": "Unstable Wormhole (?)",
       "baseShip": "Unstable Wormhole"
@@ -23209,6 +23385,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler weapons",
       "thumbnail": "thumbnail/marauder hauler W-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 1544920,
@@ -23270,6 +23447,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/pirate drone",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "cost": 50000,
@@ -23325,6 +23503,7 @@
       "turrets": [],
       "bays": [],
       "sprite": "ship/pirate drone",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "cost": 50000,
@@ -23379,6 +23558,7 @@
       "bays": [],
       "sprite": "ship/beacon drone",
       "thumbnail": "thumbnail/beacon drone-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Drone",
         "licenses": {
@@ -23494,6 +23674,7 @@
         "delay": 2
       },
       "thumbnail": "thumbnail/liberator-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -23619,6 +23800,7 @@
         "delay": 2
       },
       "thumbnail": "thumbnail/liberator-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -23723,6 +23905,7 @@
       "bays": [],
       "sprite": "ship/mega freighter",
       "thumbnail": "thumbnail/mega freighter-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 13800000,
@@ -23755,7 +23938,7 @@
       "large explosion": "35",
       "huge explosion": "20",
       "final explode": "\"final explosion large\"",
-      "description": "The Syndicate's Mega Freighter is being marketed as a symbol for a new era of peace and prosperity in the post-war galaxy. Despite having double the cargo capacity of a Container Transport, the empty hull isn't much heavier unless it's carrying a full cargo load. In addition to the extra cargo space, this ship offers more flexibility for installing engines, weapons, and other outfits.",
+      "description": "The Syndicate's Mega Freighter is being marketed as a symbol for a new era of peace and prosperity in the post-war galaxy. Despite having double the cargo capacity of a Container Transport, the empty hull isn't much heavier unless it's carrying a full cargo load. In addition to the extra cargo space, the internal wiring offers more flexibility for installing engines, weapons, and other outfits.",
       "variant": "Mega Freighter (Prototype)",
       "baseShip": "Mega Freighter"
     },
@@ -23789,6 +23972,7 @@
       "bays": [],
       "sprite": "ship/modified flivver",
       "thumbnail": "thumbnail/modified flivver-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "licenses": {
@@ -23905,6 +24089,7 @@
         "delay": 2
       },
       "thumbnail": "thumbnail/liberator-thumb",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -24049,6 +24234,7 @@
       ],
       "sprite": "ship/marauder behemothw",
       "thumbnail": "thumbnail/marauder behemothw-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 11880000,
@@ -24234,6 +24420,7 @@
       ],
       "sprite": "ship/marauder behemothe",
       "thumbnail": "thumbnail/marauder behemothe-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 11880000,
@@ -24353,6 +24540,7 @@
       ],
       "sprite": "ship/marauder behemoth",
       "thumbnail": "thumbnail/marauder behemoth-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 11880000,
@@ -24524,6 +24712,7 @@
       ],
       "sprite": "ship/marauder carrierw",
       "thumbnail": "thumbnail/marauder carrierw-thumb",
+      "administrative cost": "8",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 16720000,
@@ -24664,6 +24853,7 @@
       ],
       "sprite": "ship/marauder cruiserw",
       "thumbnail": "thumbnail/marauder cruiserw-thumb",
+      "administrative cost": "6",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -24764,6 +24954,7 @@
       "bays": [],
       "sprite": "ship/marauder frigate",
       "thumbnail": "thumbnail/marauder frigate-thumb",
+      "administrative cost": "3",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -24853,6 +25044,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler b",
       "thumbnail": "thumbnail/marauder hauler B-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 945000,
@@ -24939,6 +25131,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler c",
       "thumbnail": "thumbnail/marauder hauler C-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 1005000,
@@ -25025,6 +25218,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler engines",
       "thumbnail": "thumbnail/marauder hauler E-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 1390480,
@@ -25121,6 +25315,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler weapons",
       "thumbnail": "thumbnail/marauder hauler W-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 1544920,
@@ -25227,6 +25422,7 @@
       "bays": [],
       "sprite": "ship/marauder protector",
       "thumbnail": "thumbnail/marauder protector",
+      "administrative cost": "5",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 6000000,
@@ -25322,6 +25518,7 @@
       "bays": [],
       "sprite": "ship/marauder vanguard",
       "thumbnail": "thumbnail/marauder vanguard",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 7920000,
@@ -25417,6 +25614,7 @@
       "bays": [],
       "sprite": "ship/marauder vanguard",
       "thumbnail": "thumbnail/marauder vanguard",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 7920000,
@@ -25504,6 +25702,7 @@
       ],
       "sprite": "ship/basket-hilt",
       "thumbnail": "thumbnail/basket-hilt-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 3300000,
@@ -25594,6 +25793,7 @@
       ],
       "sprite": "ship/basket-hilt",
       "thumbnail": "thumbnail/basket-hilt-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 3300000,
@@ -25684,6 +25884,7 @@
       ],
       "sprite": "ship/basket-hilt b",
       "thumbnail": "thumbnail/basket-hilt-thumb b",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 3300000,
@@ -25774,6 +25975,7 @@
       ],
       "sprite": "ship/basket-hilt b",
       "thumbnail": "thumbnail/basket-hilt-thumb b",
+      "administrative cost": "2",
       "attributes": {
         "category": "Utility",
         "cost": 3300000,
@@ -25914,6 +26116,7 @@
         "delay": 4
       },
       "thumbnail": "thumbnail/star explorer-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Utility",
         "cost": 11000000,
@@ -25979,6 +26182,7 @@
       "bays": [],
       "sprite": "ship/sunracer",
       "thumbnail": "thumbnail/sunracer-thumb",
+      "administrative cost": "0",
       "attributes": {
         "category": "Fighter",
         "licenses": {
@@ -26063,6 +26267,7 @@
       "display name": "\"Hauler VI\"",
       "sprite": "ship/midnight hauler vi",
       "thumbnail": "thumbnail/midnight hauler vi-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Freighter",
         "cost": 6080000,
@@ -26149,6 +26354,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler b",
       "thumbnail": "thumbnail/marauder hauler B-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 945000,
@@ -26235,6 +26441,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler c",
       "thumbnail": "thumbnail/marauder hauler C-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 1005000,
@@ -26321,6 +26528,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler engines",
       "thumbnail": "thumbnail/marauder hauler E-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 1390480,
@@ -26417,6 +26625,7 @@
       "bays": [],
       "sprite": "ship/marauder hauler weapons",
       "thumbnail": "thumbnail/marauder hauler W-thumb",
+      "administrative cost": "1",
       "attributes": {
         "category": "Light Warship",
         "cost": 1544920,
@@ -26476,6 +26685,7 @@
       "plural": "\"Arcuses\"",
       "thumbnail": "\"thumbnail/arcus-thumb\"",
       "swizzle": "0",
+      "administrative cost": "3",
       "attributes": {
         "category": "Utility",
         "cost": 1315000,
@@ -26546,6 +26756,7 @@
       "bays": [],
       "sprite": "ship/faritar b",
       "thumbnail": "thumbnail/faritar-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Freighter",
         "cost": 3560000,
@@ -26618,6 +26829,7 @@
       "bays": [],
       "sprite": "ship/faritar b",
       "thumbnail": "thumbnail/faritar-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Freighter",
         "cost": 3560000,
@@ -26690,6 +26902,7 @@
       "bays": [],
       "sprite": "ship/faritar b",
       "thumbnail": "thumbnail/faritar-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Light Freighter",
         "cost": 3560000,
@@ -26980,6 +27193,7 @@
       "bays": [],
       "sprite": "ship/shrike",
       "thumbnail": "thumbnail/shrike-thumb",
+      "administrative cost": "4",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -27062,6 +27276,7 @@
       "bays": [],
       "sprite": "ship/wren",
       "thumbnail": "thumbnail/wren-thumb",
+      "administrative cost": "2",
       "attributes": {
         "category": "Transport",
         "licenses": {
@@ -27170,6 +27385,7 @@
       "bays": [],
       "sprite": "ship/marauder vanguardw",
       "thumbnail": "thumbnail/marauder vanguard",
+      "administrative cost": "4",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 7920000,
@@ -27250,6 +27466,7 @@
         "delay": 12,
         "description": "\"rewind\""
       },
+      "administrative cost": "2",
       "attributes": {
         "category": "Interceptor",
         "cost": 1000000,
@@ -27409,6 +27626,7 @@
       ],
       "sprite": "ship/deep river 0",
       "thumbnail": "thumbnail/deep river",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Freighter",
         "licenses": {
@@ -27548,6 +27766,7 @@
       ],
       "sprite": "ship/deep river carrier",
       "thumbnail": "thumbnail/deep river",
+      "administrative cost": "7",
       "attributes": {
         "category": "Heavy Freighter",
         "licenses": {
@@ -27682,6 +27901,7 @@
       "bays": [],
       "sprite": "ship/thunder maker",
       "thumbnail": "thumbnail/thunder maker-thumb",
+      "administrative cost": "12",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -27817,6 +28037,7 @@
       "bays": [],
       "sprite": "ship/thunder maker",
       "thumbnail": "thumbnail/thunder maker-thumb",
+      "administrative cost": "12",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -27952,6 +28173,7 @@
       "bays": [],
       "sprite": "ship/thunder maker modern",
       "thumbnail": "thumbnail/thunder maker modern-thumb",
+      "administrative cost": "12",
       "attributes": {
         "category": "Heavy Warship",
         "licenses": {
@@ -28043,6 +28265,7 @@
       "bays": [],
       "sprite": "ship/storm seeker reborn",
       "thumbnail": "thumbnail/storm seeker reborn-thumb",
+      "administrative cost": "5",
       "attributes": {
         "category": "Medium Warship",
         "licenses": {
@@ -28707,6 +28930,19 @@
       "description": "\tThe tiny Voidfish dangling from the chain looks remarkably life-like. Shaking it back and forth makes it appear as if it's trying to slip off a fishing hook."
     },
     {
+      "name": "Damselflyman License",
+      "displayName": "Damselflyman",
+      "plural": "Damselflymen",
+      "category": "Licenses",
+      "series": "Conditions",
+      "index": 7000,
+      "cost": 0,
+      "thumbnail": "outfit/damselflyman",
+      "capture-attack": 30,
+      "capture-defense": 60,
+      "description": "This mysterious radioactive tumor, while benign, has grown unnaturally in the center of your chest, creating a glowing dragonfly-shaped patch in the middle of your sternum. Enemies panic and flee at the sight of it, but only when possession of a disabled starship is contested."
+    },
+    {
       "name": "Bunrodean Artifact License",
       "plural": "Bunrodean Artifact Licenses",
       "category": "Licenses",
@@ -28795,6 +29031,8 @@
       "capture attack": 2.6,
       "capture defense": 1.4,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "Unlike modern Lasher Pistols, this weapon utilizes brutally savage design principles more suitable for attack than defense. It is a testament to a less civilized era in Bunrodean antiquity."
     },
@@ -29213,6 +29451,7 @@
       "capture attack": 3,
       "capture defense": 2.5,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "\tThe tip of this spear charges and holds an energy bolt that can be used to enhance the wielder's strikes in melee or be flung at an enemy from a distance."
     },
     {
@@ -31534,7 +31773,10 @@
         "hardpoint offset": 4,
         "sound": "tractor beam",
         "hit effect": "scavenger tractor beam",
-        "tractor beam": 8,
+        "tractor beam": [
+          8,
+          1.6
+        ],
         "velocity": 350,
         "lifetime": 1,
         "reload": 1,
@@ -31962,6 +32204,7 @@
       "capture attack": 2,
       "capture defense": 1.4,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "A pair of modified heavy pulse pistols favored by some Unfettered and the occasional pirate captain. Dual wielding them adds another gun during short raids against a ship's defenders. Individually, they lose their energy charge more quickly than a pulse rifle, making them a poor choice for holding a defensive position during a long siege."
     },
     {
@@ -31974,6 +32217,7 @@
       "capture attack": 0.3,
       "capture defense": 1.3,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Ion Flash Bangs are defensive weapons used by the Hai to create a disruptive ion burst that drains energy weapons of their charge while causing mechanical weapons to jam."
     },
     {
@@ -31986,6 +32230,8 @@
       "capture attack": 3.5,
       "capture defense": 5,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "A weapon stolen from Farpoint's evidence vault, this appears to be a heavily modified Hai Pulse Rifle. Twin barrels fire a pair of ion pulse blasts that collide as they rush towards the target, bursting into a spread that affects a wide area. Mechanical weapons caught in the blast temporarily become inoperable. Ironically, due to the intensity of the recoil, smaller species such as the Hai may find this weapon difficult to wield."
     },
@@ -32000,6 +32246,8 @@
       "capture defense": 8,
       "energy consumption": 0.04,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "scan brightness": 1,
       "quantum keyblade": 1
@@ -32015,6 +32263,8 @@
       "capture defense": 8,
       "energy consumption": 0.04,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "scan brightness": 1,
       "quantum keyblade": 1
@@ -32030,6 +32280,8 @@
       "capture defense": 12,
       "energy consumption": 0.02,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "illegal (Hai)": 2500000,
       "scan brightness": 1,
@@ -32046,6 +32298,8 @@
       "capture defense": 10,
       "energy consumption": 0.03,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "illegal (Hai)": 2500000,
       "scan brightness": 1,
@@ -32062,6 +32316,8 @@
       "capture defense": 7.5,
       "energy consumption": 0.05,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "illegal (Hai)": 2500000,
       "scan brightness": 1,
@@ -32078,6 +32334,8 @@
       "capture defense": 12.5,
       "energy consumption": 0.01,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "illegal (Hai)": 2500000,
       "scan brightness": 1,
@@ -33258,6 +33516,7 @@
       "capture attack": 0.7,
       "capture defense": 0.7,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "This rifle was in use prior to the Alpha War. While not significantly better or worse than modern rifles, collectors will pay a premium for it."
     },
     {
@@ -33270,6 +33529,7 @@
       "capture attack": 0.4,
       "capture defense": 0.3,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Blaster Pistols rose to prominence as side-arms during the Alpha wars, but use charger packs instead of bullet magazines. Most manufacturers stopped producing them after the war due to increased production costs for the charger packs."
     },
     {
@@ -33283,6 +33543,8 @@
       "capture defense": 2.8,
       "energy consumption": 0.01,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tDespite this, some captains commissioned these directly from their inventor. This defense android does little to assist with shipboard operations. Instead, it was programmed to protect the ship from hostile boarders. Unfortunately, it quickly becomes disoriented when forced to fight in unfamiliar territory, preventing it from being effective outside of your ship."
     },
@@ -33297,6 +33559,7 @@
       "capture attack": 2.1,
       "capture defense": 0.7,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "A pair of rare Modified Blaster Pistols. A person could burn through a lot of charger packs with these."
     },
     {
@@ -33323,6 +33586,7 @@
       "capture attack": 0.3,
       "capture defense": 0.4,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "An old relic from the early turf wars, the Guncraft is considered by many to be the pinnacle of handgun design. This particular one is starting to show small traces of rust on it, which could impact its performance and collectability. The basic model has a well balanced grip and precision sigting, but there are rumors of Guncrafts that have been transformed into terrifying weapons by skilled gunsmiths."
     },
     {
@@ -33335,6 +33599,7 @@
       "capture attack": 0.7,
       "capture defense": 0.9,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "\tThis miniaturized rifle version has a significantly extended battery life over other laser rifles. It also runs cooler, making it unlikely to overheat from prolonged use."
     },
     {
@@ -33363,6 +33628,7 @@
       "capture attack": 1.4,
       "capture defense": 0.3,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "A complex modification allows this rare version of the Blaster Pistol to fire a more powerful energy blast, but doing so will burn out the charger pack. This has created an insatiable demand for functioning charger packs."
     },
     {
@@ -33375,6 +33641,7 @@
       "capture attack": 2.5,
       "capture defense": 2.1,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Purger Rifles are sometimes used as part of clandestine biohazard containment protocols. They fire Euthanasia rounds which ensure a quick and painless death for anyone unfortunate enough to be infected with experimental pathogens. Each rifle comes with four additional magazines to ensure an uninterrupted dispersal of mercy. A hollow point injector attachment holds additional inoculations for virulent infestations that enter melee range."
     },
     {
@@ -33387,6 +33654,7 @@
       "capture attack": 0.8,
       "capture defense": 0.6,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "A single armor piercing bullet can change the course of history. A good scope helps too."
     },
     {
@@ -33413,6 +33681,7 @@
       "capture attack": 0.7,
       "capture defense": 0.8,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "The Tactical Laser Rifle adds a spare battery pack, allowing for longer combat engagements. Its sturdier frame also requires less regular maintenance and protects the internal components if the wielder opts to use this as a bludgeoning weapon. For the additional cost, these benefits are widely considered to be negligible for non-military use."
     },
     {
@@ -33445,6 +33714,7 @@
       "illegal": 100000,
       "flotsam chance": 1,
       "cargo space": -1,
+      "can jettison": 1,
       "description": "Illegal merchandise found in a smuggler's cargo bay. You might be able to sell it for a profit if the authorities haven't caught you with it first."
     },
     {
@@ -33494,6 +33764,7 @@
       "category": "Special",
       "cost": 20,
       "thumbnail": "outfit/spirit board",
+      "can jettison": 1,
       "description": "A simple wooden plank with letters and numbers etched onto its surface, this ancient item is associated with the occult. Supposedly, it can attract the attention of entities who exist outside our mortal realm..."
     },
     {
@@ -33532,6 +33803,8 @@
       "illegal": 700000,
       "scan brightness": 1,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "A machine assembled from scavenged parts that appear to be alien in origin. It creates a burst of energy that causes extreme pain. While not harmful enough to kill its victims, this device can be used to torture captured defenders until they reveal the codes for bypassing a ship's internal security locks."
     },
@@ -33548,6 +33821,8 @@
       "illegal": 900000,
       "scan brightness": 1,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "A jar of writhing alien worms. After one is inserted into the victim's ear, there are several moments of agonizing pain and suffering before the victim dies. While not a practical combat weapon, the threat of being tortured to death by these creatures is often enough to persuade a captured crew member to give up the security codes for bypassing the ship's internal door locks."
     },
@@ -33575,6 +33850,8 @@
       "scan brightness": 1,
       "atrocity": 1,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "This illegal weapon designed for hand-to-hand combat seems to have been developed through experiments using the gas produced by Pug Biodefenses on unwilling human test subjects."
     },
@@ -33660,6 +33937,8 @@
       "capture attack": 0.4,
       "capture defense": 0.3,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "An old relic from the early turf wars, the Guncraft is considered by many to be the pinnacle of handgun design. This particular one has been kept in perfect condition. The basic model has a well balanced grip and precision sigting, but you've heard rumors of gunsmiths who possess the knowledge and skill to make parts modifications that could transform it into a terrifying weapon."
     },
@@ -33673,6 +33952,8 @@
       "capture attack": 1.4,
       "capture defense": 0.8,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tThis upgraded version of the Guncraft features an improved rifled barrel, increasing the weapon's range."
     },
@@ -33686,6 +33967,8 @@
       "capture attack": 2.4,
       "capture defense": 1.2,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tThis upgraded version of the Guncraft features a larger magazine for more ammo."
     },
@@ -33699,6 +33982,8 @@
       "capture attack": 3.4,
       "capture defense": 1.7,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tThis upgraded version of the Guncraft features a laser guided tactical aim assist system, displaying range data while also marking the target."
     },
@@ -33714,6 +33999,8 @@
       "operating costs": 200,
       "energy consumption": 0.01,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tMag-rail Slugs aren't sold in shops, requiring you to modify regular bullets instead. This adds a small operating cost to the Guncraft to ensure you have a steady supply of ammunition."
     },
@@ -33729,6 +34016,8 @@
       "operating costs": 400,
       "energy consumption": 0.01,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tDetonator Rounds aren't sold in shops, requiring you to modify regular bullets instead. This adds a small operating cost to the Guncraft to ensure you have a steady supply of ammunition."
     },
@@ -33744,6 +34033,8 @@
       "operating costs": 800,
       "energy consumption": 0.01,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tIonic Rounds aren't sold in shops, requiring you to modify regular bullets instead. This adds a small operating cost to the Guncraft to ensure you have a steady supply of ammunition."
     },
@@ -33758,9 +34049,11 @@
       "capture defense": 3.7,
       "operating costs": 1600,
       "energy consumption": 0.01,
-      "illegal": 750000,
+      "illegal": 1000000,
       "scan brightness": 1,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tAtomic Bullets aren't sold in shops, requiring you to modify regular bullets instead. This adds a small operating cost to the Guncraft to ensure you have a steady supply of ammunition."
     },
@@ -33822,6 +34115,8 @@
       "illegal": 250000,
       "scan brightness": 1,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "Papa Grudge's custom weapon. It emits a cone of blistering heat, making it difficult for the enemy to maintain a defensive position. While not immediately lethal, prolonged exposure can cause blindness, disfigurement, and ultimately leads to a slow and agonizing death. This sort of weapons modification violates several consumer safety laws and regulations, so don't expect to find one of these for sale at any legitimate outfitter."
     },
@@ -33924,24 +34219,27 @@
     },
     {
       "name": "Solus Champion License",
+      "displayName": "Solus Champion",
       "category": "Licenses",
-      "series": "Licenses",
+      "series": "Conditions",
       "index": 1080,
       "thumbnail": "outfit/license solus",
       "description": "\tGeminae League races require a ship to have no crew other than the pilot and weigh less than 200 tons."
     },
     {
       "name": "Geminae Champion License",
+      "displayName": "Geminae Champion",
       "category": "Licenses",
-      "series": "Licenses",
+      "series": "Conditions",
       "index": 1080,
       "thumbnail": "outfit/license geminae",
       "description": "\tTertio League races require a ship to have no crew other than the pilot and weigh less than 150 tons."
     },
     {
       "name": "Tertio Champion License",
+      "displayName": "Tertio Champion",
       "category": "Licenses",
-      "series": "Licenses",
+      "series": "Conditions",
       "index": 1080,
       "thumbnail": "outfit/license tertio",
       "description": "\tTertio Champions are sometimes offered jobs and opportunities not available to other racing pilots."
@@ -34143,7 +34441,10 @@
         "hardpoint offset": 4,
         "sound": "tractor beam",
         "hit effect": "junk tractor",
-        "tractor beam": 6,
+        "tractor beam": [
+          6,
+          1.2
+        ],
         "velocity": 250,
         "lifetime": 1,
         "reload": 1,
@@ -34404,7 +34705,10 @@
         "hardpoint offset": 4,
         "sound": "tractor beam",
         "hit effect": "plunder beam",
-        "tractor beam": 8,
+        "tractor beam": [
+          8,
+          1.6
+        ],
         "velocity": 250,
         "lifetime": 1,
         "reload": 1,
@@ -37477,14 +37781,17 @@
         "hardpoint offset": 6,
         "sound": "tractor beam",
         "hit effect": "scavenger tractor beam",
-        "tractor beam": 9,
+        "tractor beam": [
+          9,
+          1.8
+        ],
         "velocity": 350,
         "lifetime": 1,
         "reload": 1,
         "firing energy": 1.2,
         "firing heat": 2.1
       },
-      "description": "Some Korath Exiles still use these antiquated devices in their efforts to scavenge for raw materials. An early implementation of Korath grav-ray technology, the power of the beam is greater than human equivalents, but is still not strong enough to move anything larger than cargo crates or similar flotsam."
+      "description": "Some Korath Exiles still use these antiquated devices in their efforts to scavenge for raw materials. An early implementation of Korath grav-ray technology, the power and range of the beam is superior to human equivalents, but is still not strong enough to move anything larger than cargo crates or similar flotsam."
     },
     {
       "name": "Shock-Strike Turret",
@@ -37960,6 +38267,8 @@
       "capture attack": 8,
       "capture defense": 12,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1
     },
     {
@@ -38497,6 +38806,7 @@
       "illegal": 5000000,
       "scan brightness": 1,
       "unplunderable": 1,
+      "can jettison": 1,
       "description": "Pirates have found a variety of uses for these Crystals. Some use them to control slaves while others sell them as mind altering stimulators. Due to a brief delay in the time it takes to activate, it can be tossed like a grenade as well."
     },
     {
@@ -38529,6 +38839,7 @@
       "gun ports": -1,
       "outfit space": -90,
       "weapon capacity": -90,
+      "atrocity (Quarg)": 1,
       "weapon": {
         "sound": "elysian trident",
         "fire effect": "elysian trident",
@@ -38560,6 +38871,7 @@
       "outfit space": -55,
       "weapon capacity": -55,
       "gun ports": -1,
+      "atrocity (Quarg)": 1,
       "weapon": {
         "sprite": "projectile/photonic",
         "spriteData": {
@@ -38593,6 +38905,7 @@
       "outfit space": -10,
       "ramscoop": 5,
       "fuel generation": 0.1,
+      "atrocity (Quarg)": 1,
       "description": "This powerful ramscoop can accumulate fuel reserves even in deep space. The Quarg rarely utilize this device unless embarking on excursions far beyond the jump range of their ring worlds."
     },
     {
@@ -38629,6 +38942,7 @@
       "tactical scan power": 40,
       "strategic scan power": 40,
       "atmosphere scan": 100,
+      "atrocity (Quarg)": 1,
       "description": "The Quarg consider their authority over the galaxy second only to the Drak. This device can be used to quickly assess suspicious ships for potential threats to the galactic order."
     },
     {
@@ -38644,6 +38958,7 @@
       "shield energy": 1,
       "disruption protection": 0.1,
       "piercing protection": 0.2,
+      "atrocity (Quarg)": 1,
       "description": "Even the smallest example of Quarg shield generation displays defensive powers greater than what humans would normally consider to be sufficient."
     },
     {
@@ -38657,6 +38972,7 @@
       "outfit space": -30,
       "energy generation": 6,
       "heat generation": 5,
+      "atrocity (Quarg)": 1,
       "description": "This antimatter device releases extreme amounts of energy in a simple, elegant package, all while producing surprisingly little waste heat."
     },
     {
@@ -38672,6 +38988,7 @@
       "energy capacity": 40000,
       "active cooling": 12.5,
       "cooling energy": 0.625,
+      "atrocity (Quarg)": 1,
       "description": "\tSomehow, the battery chills itself as energy is drained from it, seemingly in defiance of the human understanding of thermodynamics."
     },
     {
@@ -38693,6 +39010,7 @@
       "force protection": 0.05,
       "inertia reduction": 0.05,
       "flare sprite": "effect/graviton flare/graviton flare",
+      "atrocity (Quarg)": 1,
       "description": "\tThese engines also have strange capabilities which seem to violate the laws of physics as humanity understands them. Ships equipped with them accelerate faster under their own power than one would expect, while also taking less impact from external forces."
     },
     {
@@ -38710,7 +39028,22 @@
       "turning heat": 0.375,
       "force protection": 0.05,
       "inertia reduction": 0.05,
+      "atrocity (Quarg)": 1,
       "description": "\tThey also have strange capabilities which seem to violate the laws of physics as humanity understands them. Ships with these engines accelerate faster under their own power than one would expect, while also taking less impact from external forces."
+    },
+    {
+      "name": "Antimatter Core (Damaged)",
+      "category": "Special",
+      "series": "Generators",
+      "index": 91010,
+      "cost": 0,
+      "thumbnail": "outfit/damaged quarg core",
+      "mass": 50,
+      "installable": -1,
+      "unplunderable": 1,
+      "unique": 1,
+      "atrocity (Quarg)": 1,
+      "description": "Although this device is no longer functioning, it might still be worth something to the right people."
     },
     {
       "name": "Evidence of ********",
@@ -38720,7 +39053,38 @@
       "thumbnail": "outfit/attention",
       "atrocity": 1,
       "scan brightness": 1,
+      "can jettison": 1,
       "description": "\tYou're not sure how this got onto your ship, but it's probably in your best interest to get rid of it before you are accused of a horrible crime against all that is decent and good in the galaxy."
+    },
+    {
+      "name": "Nanotech Battery (Damaged)",
+      "displayName": "Quantum Vacuum Battery (Damaged)",
+      "category": "Special",
+      "series": "Batteries",
+      "index": 91011,
+      "cost": 0,
+      "thumbnail": "outfit/damaged quarg battery",
+      "mass": 50,
+      "installable": -1,
+      "unplunderable": 1,
+      "unique": 1,
+      "atrocity (Quarg)": 1,
+      "description": "Although this device is no longer functioning, it might still be worth something to the right people."
+    },
+    {
+      "name": "Quantum Shield Generator (Damaged)",
+      "displayName": "Aegis Shield Generator (Damaged)",
+      "category": "Special",
+      "series": "Shields",
+      "index": 91031,
+      "cost": 0,
+      "thumbnail": "outfit/damaged quarg shield",
+      "mass": 120,
+      "installable": -1,
+      "unplunderable": 1,
+      "unique": 1,
+      "atrocity (Quarg)": 1,
+      "description": "Although this device is no longer functioning, it might still be worth something to the right people."
     },
     {
       "name": "Ancient Earth Pictograph",
@@ -38730,19 +39094,6 @@
       "cost": 825000,
       "thumbnail": "outfit/ancient pictograph",
       "description": "\tThis photo is somewhat blurry, but still might be worth something to the right person..."
-    },
-    {
-      "name": "Antimatter Core (Damaged)",
-      "category": "Power",
-      "series": "Generators",
-      "index": 91010,
-      "cost": 0,
-      "thumbnail": "outfit/damaged quarg core",
-      "mass": 50,
-      "installable": -1,
-      "unplunderable": 1,
-      "unique": 1,
-      "description": "Although this device is no longer functioning, it might still be worth something to the right people."
     },
     {
       "name": "Celestial Compass",
@@ -38768,25 +39119,10 @@
       "required crew": 66,
       "cargo scan opacity": 1,
       "outfit scan opacity": 1,
-      "scan brightness": 1,
       "flotsam chance": 1,
       "flotsam sprite": "effect/flotsam midnight orphan",
       "unplunderable": 1,
       "unique": 1
-    },
-    {
-      "name": "Nanotech Battery (Damaged)",
-      "displayName": "Quantum Vacuum Battery (Damaged)",
-      "category": "Special",
-      "series": "Batteries",
-      "index": 91011,
-      "cost": 0,
-      "thumbnail": "outfit/damaged quarg battery",
-      "mass": 50,
-      "installable": -1,
-      "unplunderable": 1,
-      "unique": 1,
-      "description": "Although this device is no longer functioning, it might still be worth something to the right people."
     },
     {
       "name": "Obsolete Star Map",
@@ -38800,20 +39136,6 @@
       "description": "This star map is obsolete. Someone with the right knowledge may be able to use this data to extrapolate the current positions of these star systems."
     },
     {
-      "name": "Quantum Shield Generator (Damaged)",
-      "displayName": "Aegis Shield Generator (Damaged)",
-      "category": "Special",
-      "series": "Shields",
-      "index": 91031,
-      "cost": 0,
-      "thumbnail": "outfit/damaged quarg shield",
-      "mass": 120,
-      "installable": -1,
-      "unplunderable": 1,
-      "unique": 1,
-      "description": "Although this device is no longer functioning, it might still be worth something to the right people."
-    },
-    {
       "name": "Insurgent Subjugation Gear",
       "category": "Hand to Hand",
       "series": "H2H",
@@ -38823,7 +39145,10 @@
       "capture defense": 24.5,
       "scan brightness": 1,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
+      "atrocity (Quarg)": 1,
       "description": "\tThe Coalition are the youngest in the galaxy to have witnessed the mass deployment of these weapons. Their Enforcement Confrontation Gear is merely a weak replica when compared to the original."
     },
     {
@@ -38834,6 +39159,8 @@
       "capture defense": 60,
       "scan brightness": 1,
       "unplunderable": 1,
+      "can jettison": 1,
+      "atrocity (Quarg)": 1,
       "description": "Quarg ships are outfitted with special systems for repelling boarders. This is an older version of those systems which indiscriminately kills everything in the room it is installed in."
     },
     {
@@ -38844,6 +39171,8 @@
       "capture defense": 0.4,
       "scan brightness": 1,
       "unplunderable": 1,
+      "can jettison": 1,
+      "atrocity (Quarg)": 1,
       "description": "This rechargeable device is designed to be tossed at the enemy like a grenade. Instead of exploding, it sprays the enemy with bursts of laser fire until its charge runs out. It can be set as a trap to defend against boarders, but its charge doesn't last long. Although it was not made by the Quarg, stolen Quarg technology was used in its construction."
     },
     {
@@ -38858,7 +39187,10 @@
       "energy consumption": 0.07,
       "scan brightness": 1,
       "unplunderable": 1,
-      "unique": 1
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
+      "unique": 1,
+      "atrocity (Quarg)": 1
     },
     {
       "name": "Quarg Quantum Phase Pistol",
@@ -38872,7 +39204,10 @@
       "energy consumption": 0.01,
       "scan brightness": 1,
       "unplunderable": 1,
-      "unique": 1
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
+      "unique": 1,
+      "atrocity (Quarg)": 1
     },
     {
       "name": "Quarg Skytrident",
@@ -39138,7 +39473,9 @@
       "capture attack": 6,
       "capture defense": 9,
       "unplunderable": 1,
-      "unique": 1
+      "unique": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure"
     },
     {
       "name": "Void Rifle Display",
@@ -39154,7 +39491,9 @@
       "capture defense": 0.2,
       "unique": 1,
       "unplunderable": 1,
-      "description": "This Void Rifle is a museuam quality display piece dating back several centuries. While the internal components no longer function, it has been well maintained by its previous owner. However as a weapon it is nothing more than a fancy club."
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
+      "description": "This Void Rifle is a museuam quality display piece dating back several centuries. While the internal components no longer function, it has been well maintained by its previous owner. However as a weapon it is nothing more than a finely crafted stick."
     },
     {
       "name": "Inhibitor Blaster",
@@ -40019,7 +40358,7 @@
       "quantum keystone": 1,
       "multimode armor": -1,
       "unplunderable": 1,
-      "description": "\tThis material results in a configuration that allows a vessel to partially shrug off effects that would push or pull it off course. This a mere side effect of its true purpose, which allows a vessel equipped with it to safely pass through bloodstone gates."
+      "description": "\tThis material results in a configuration that allows a vessel to partially shrug off effects that would push or pull it off course. This a mere side effect of its hidden purpose, which allows a vessel equipped with it to safely pass through unstable wormholes."
     },
     {
       "name": "Multimode Armor: Graviton",
@@ -40152,8 +40491,19 @@
       "capture attack": 6.4,
       "capture defense": 3.8,
       "unplunderable": 1,
+      "can jettison": 1,
+      "flotsam sprite": "effect/flotsam treasure",
       "unique": 1,
       "description": "\tGiven enough time, this weapon can probably cut through stone. Avoid striking shiny surfaces like the Successor's liquid metal armor. The reflection of the blade could prove fatal."
+    },
+    {
+      "name": "Sado Espionage Device",
+      "category": "Special",
+      "thumbnail": "outfit/sado-orb",
+      "atrocity (Quarg)": 1,
+      "scan brightness": 1,
+      "can jettison": 1,
+      "description": "\tThe exact nature of these devices vary by mission. This could be a surveillance probe, a bomb, a hacking drone, or a simply a stasis container filled with ravenous blood sucking parasites. In any case, you should probably not keep this on your ship longer than necessary."
     },
     {
       "name": "Shadow House License",
@@ -40285,5 +40635,5 @@
       "description": "\tAfter this is acquired it can be found in the Licenses area in future visits to the outfitter."
     }
   ],
-  "parsedAt": "2026-10-01T03:25:02.924Z"
+  "parsedAt": "2026-11-01T03:37:40.810Z"
 }

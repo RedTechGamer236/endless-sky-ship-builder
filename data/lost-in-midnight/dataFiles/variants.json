@@ -101,6 +101,7 @@
     "bays": [],
     "sprite": "ship/modified clipper",
     "thumbnail": "thumbnail/modified clipper-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 900000,
@@ -273,6 +274,7 @@
     "bays": [],
     "sprite": "ship/saryd trailblazer",
     "thumbnail": "thumbnail/trailblazer-thumb",
+    "administrative cost": "5",
     "attributes": {
       "category": "Heavy Warship",
       "licenses": {
@@ -1429,7 +1431,7 @@
       "jump out sound": "hyperdrive in",
       "fuel generation": 0.01
     },
-    "explode": "\"purple spark\" 60",
+    "purple spark": "60",
     "description": "These wormholes are too small for anything larger than a drone to fly through. The aperture is unstable and may shift locations, or collapse entirely, at any moment. The few drones that do make it through seem to have their programming scrambled, perhaps a result of the strange bolts of energy surrounding the phenomenon.",
     "variant": "Unstable Wormhole (?)",
     "baseShip": "Unstable Wormhole"
@@ -1495,6 +1497,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler weapons",
     "thumbnail": "thumbnail/marauder hauler W-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 1544920,
@@ -1556,6 +1559,7 @@
     "turrets": [],
     "bays": [],
     "sprite": "ship/pirate drone",
+    "administrative cost": "0",
     "attributes": {
       "category": "Drone",
       "cost": 50000,
@@ -1611,6 +1615,7 @@
     "turrets": [],
     "bays": [],
     "sprite": "ship/pirate drone",
+    "administrative cost": "0",
     "attributes": {
       "category": "Drone",
       "cost": 50000,
@@ -1665,6 +1670,7 @@
     "bays": [],
     "sprite": "ship/beacon drone",
     "thumbnail": "thumbnail/beacon drone-thumb",
+    "administrative cost": "0",
     "attributes": {
       "category": "Drone",
       "licenses": {
@@ -1780,6 +1786,7 @@
       "delay": 2
     },
     "thumbnail": "thumbnail/liberator-thumb",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Warship",
       "licenses": {
@@ -1905,6 +1912,7 @@
       "delay": 2
     },
     "thumbnail": "thumbnail/liberator-thumb",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Warship",
       "licenses": {
@@ -2009,6 +2017,7 @@
     "bays": [],
     "sprite": "ship/mega freighter",
     "thumbnail": "thumbnail/mega freighter-thumb",
+    "administrative cost": "5",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 13800000,
@@ -2041,7 +2050,7 @@
     "large explosion": "35",
     "huge explosion": "20",
     "final explode": "\"final explosion large\"",
-    "description": "The Syndicate's Mega Freighter is being marketed as a symbol for a new era of peace and prosperity in the post-war galaxy. Despite having double the cargo capacity of a Container Transport, the empty hull isn't much heavier unless it's carrying a full cargo load. In addition to the extra cargo space, this ship offers more flexibility for installing engines, weapons, and other outfits.",
+    "description": "The Syndicate's Mega Freighter is being marketed as a symbol for a new era of peace and prosperity in the post-war galaxy. Despite having double the cargo capacity of a Container Transport, the empty hull isn't much heavier unless it's carrying a full cargo load. In addition to the extra cargo space, the internal wiring offers more flexibility for installing engines, weapons, and other outfits.",
     "variant": "Mega Freighter (Prototype)",
     "baseShip": "Mega Freighter"
   },
@@ -2075,6 +2084,7 @@
     "bays": [],
     "sprite": "ship/modified flivver",
     "thumbnail": "thumbnail/modified flivver-thumb",
+    "administrative cost": "0",
     "attributes": {
       "category": "Fighter",
       "licenses": {
@@ -2191,6 +2201,7 @@
       "delay": 2
     },
     "thumbnail": "thumbnail/liberator-thumb",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Warship",
       "licenses": {
@@ -2335,6 +2346,7 @@
     ],
     "sprite": "ship/marauder behemothw",
     "thumbnail": "thumbnail/marauder behemothw-thumb",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 11880000,
@@ -2520,6 +2532,7 @@
     ],
     "sprite": "ship/marauder behemothe",
     "thumbnail": "thumbnail/marauder behemothe-thumb",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 11880000,
@@ -2639,6 +2652,7 @@
     ],
     "sprite": "ship/marauder behemoth",
     "thumbnail": "thumbnail/marauder behemoth-thumb",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 11880000,
@@ -2810,6 +2824,7 @@
     ],
     "sprite": "ship/marauder carrierw",
     "thumbnail": "thumbnail/marauder carrierw-thumb",
+    "administrative cost": "8",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 16720000,
@@ -2950,6 +2965,7 @@
     ],
     "sprite": "ship/marauder cruiserw",
     "thumbnail": "thumbnail/marauder cruiserw-thumb",
+    "administrative cost": "6",
     "attributes": {
       "category": "Heavy Warship",
       "licenses": {
@@ -3050,6 +3066,7 @@
     "bays": [],
     "sprite": "ship/marauder frigate",
     "thumbnail": "thumbnail/marauder frigate-thumb",
+    "administrative cost": "3",
     "attributes": {
       "category": "Medium Warship",
       "licenses": {
@@ -3139,6 +3156,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler b",
     "thumbnail": "thumbnail/marauder hauler B-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 945000,
@@ -3225,6 +3243,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler c",
     "thumbnail": "thumbnail/marauder hauler C-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 1005000,
@@ -3311,6 +3330,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler engines",
     "thumbnail": "thumbnail/marauder hauler E-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 1390480,
@@ -3407,6 +3427,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler weapons",
     "thumbnail": "thumbnail/marauder hauler W-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 1544920,
@@ -3513,6 +3534,7 @@
     "bays": [],
     "sprite": "ship/marauder protector",
     "thumbnail": "thumbnail/marauder protector",
+    "administrative cost": "5",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 6000000,
@@ -3608,6 +3630,7 @@
     "bays": [],
     "sprite": "ship/marauder vanguard",
     "thumbnail": "thumbnail/marauder vanguard",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 7920000,
@@ -3703,6 +3726,7 @@
     "bays": [],
     "sprite": "ship/marauder vanguard",
     "thumbnail": "thumbnail/marauder vanguard",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 7920000,
@@ -3790,6 +3814,7 @@
     ],
     "sprite": "ship/basket-hilt",
     "thumbnail": "thumbnail/basket-hilt-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Utility",
       "cost": 3300000,
@@ -3880,6 +3905,7 @@
     ],
     "sprite": "ship/basket-hilt",
     "thumbnail": "thumbnail/basket-hilt-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Utility",
       "cost": 3300000,
@@ -3970,6 +3996,7 @@
     ],
     "sprite": "ship/basket-hilt b",
     "thumbnail": "thumbnail/basket-hilt-thumb b",
+    "administrative cost": "2",
     "attributes": {
       "category": "Utility",
       "cost": 3300000,
@@ -4060,6 +4087,7 @@
     ],
     "sprite": "ship/basket-hilt b",
     "thumbnail": "thumbnail/basket-hilt-thumb b",
+    "administrative cost": "2",
     "attributes": {
       "category": "Utility",
       "cost": 3300000,
@@ -4200,6 +4228,7 @@
       "delay": 4
     },
     "thumbnail": "thumbnail/star explorer-thumb",
+    "administrative cost": "4",
     "attributes": {
       "category": "Utility",
       "cost": 11000000,
@@ -4265,6 +4294,7 @@
     "bays": [],
     "sprite": "ship/sunracer",
     "thumbnail": "thumbnail/sunracer-thumb",
+    "administrative cost": "0",
     "attributes": {
       "category": "Fighter",
       "licenses": {
@@ -4349,6 +4379,7 @@
     "display name": "\"Hauler VI\"",
     "sprite": "ship/midnight hauler vi",
     "thumbnail": "thumbnail/midnight hauler vi-thumb",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 6080000,
@@ -4435,6 +4466,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler b",
     "thumbnail": "thumbnail/marauder hauler B-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 945000,
@@ -4521,6 +4553,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler c",
     "thumbnail": "thumbnail/marauder hauler C-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 1005000,
@@ -4607,6 +4640,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler engines",
     "thumbnail": "thumbnail/marauder hauler E-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 1390480,
@@ -4703,6 +4737,7 @@
     "bays": [],
     "sprite": "ship/marauder hauler weapons",
     "thumbnail": "thumbnail/marauder hauler W-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Light Warship",
       "cost": 1544920,
@@ -4762,6 +4797,7 @@
     "plural": "\"Arcuses\"",
     "thumbnail": "\"thumbnail/arcus-thumb\"",
     "swizzle": "0",
+    "administrative cost": "3",
     "attributes": {
       "category": "Utility",
       "cost": 1315000,
@@ -4832,6 +4868,7 @@
     "bays": [],
     "sprite": "ship/faritar b",
     "thumbnail": "thumbnail/faritar-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Light Freighter",
       "cost": 3560000,
@@ -4904,6 +4941,7 @@
     "bays": [],
     "sprite": "ship/faritar b",
     "thumbnail": "thumbnail/faritar-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Light Freighter",
       "cost": 3560000,
@@ -4976,6 +5014,7 @@
     "bays": [],
     "sprite": "ship/faritar b",
     "thumbnail": "thumbnail/faritar-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Light Freighter",
       "cost": 3560000,
@@ -5266,6 +5305,7 @@
     "bays": [],
     "sprite": "ship/shrike",
     "thumbnail": "thumbnail/shrike-thumb",
+    "administrative cost": "4",
     "attributes": {
       "category": "Medium Warship",
       "licenses": {
@@ -5348,6 +5388,7 @@
     "bays": [],
     "sprite": "ship/wren",
     "thumbnail": "thumbnail/wren-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Transport",
       "licenses": {
@@ -5456,6 +5497,7 @@
     "bays": [],
     "sprite": "ship/marauder vanguardw",
     "thumbnail": "thumbnail/marauder vanguard",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 7920000,
@@ -5536,6 +5578,7 @@
       "delay": 12,
       "description": "\"rewind\""
     },
+    "administrative cost": "2",
     "attributes": {
       "category": "Interceptor",
       "cost": 1000000,
@@ -5695,6 +5738,7 @@
     ],
     "sprite": "ship/deep river 0",
     "thumbnail": "thumbnail/deep river",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Freighter",
       "licenses": {
@@ -5834,6 +5878,7 @@
     ],
     "sprite": "ship/deep river carrier",
     "thumbnail": "thumbnail/deep river",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Freighter",
       "licenses": {
@@ -5968,6 +6013,7 @@
     "bays": [],
     "sprite": "ship/thunder maker",
     "thumbnail": "thumbnail/thunder maker-thumb",
+    "administrative cost": "12",
     "attributes": {
       "category": "Heavy Warship",
       "licenses": {
@@ -6103,6 +6149,7 @@
     "bays": [],
     "sprite": "ship/thunder maker",
     "thumbnail": "thumbnail/thunder maker-thumb",
+    "administrative cost": "12",
     "attributes": {
       "category": "Heavy Warship",
       "licenses": {
@@ -6238,6 +6285,7 @@
     "bays": [],
     "sprite": "ship/thunder maker modern",
     "thumbnail": "thumbnail/thunder maker modern-thumb",
+    "administrative cost": "12",
     "attributes": {
       "category": "Heavy Warship",
       "licenses": {
@@ -6329,6 +6377,7 @@
     "bays": [],
     "sprite": "ship/storm seeker reborn",
     "thumbnail": "thumbnail/storm seeker reborn-thumb",
+    "administrative cost": "5",
     "attributes": {
       "category": "Medium Warship",
       "licenses": {

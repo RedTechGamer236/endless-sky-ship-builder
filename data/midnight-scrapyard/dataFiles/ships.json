@@ -569,6 +569,7 @@
     ],
     "sprite": "ship/kor scrapper",
     "thumbnail": "thumbnail/kor scrapper-thumb",
+    "administrative cost": "7",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 16570000,
@@ -693,6 +694,7 @@
     ],
     "sprite": "ship/dredger scrapper",
     "thumbnail": "thumbnail/dredger scrapper-thumb",
+    "administrative cost": "9",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 32307000,
@@ -825,6 +827,7 @@
     ],
     "sprite": "ship/dredger scrapyard",
     "thumbnail": "thumbnail/dredger scrapyard-thumb",
+    "administrative cost": "9",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 29370000,
@@ -878,6 +881,7 @@
     "thumbnail": "outfit/korath mine",
     "never disabled": true,
     "swizzle": "0",
+    "administrative cost": "0",
     "attributes": {
       "category": "Fighter",
       "cost": 837000,
@@ -925,6 +929,7 @@
     "bays": [],
     "sprite": "ship/grakerat 572",
     "thumbnail": "thumbnail/grakerat 572-thumb",
+    "administrative cost": "9",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 21480000,
@@ -991,6 +996,7 @@
     "bays": [],
     "sprite": "ship/skoretak 13",
     "thumbnail": "thumbnail/skoretak 13-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Interceptor",
       "cost": 7532000,
@@ -1065,6 +1071,7 @@
     "bays": [],
     "sprite": "ship/tercheldar 150",
     "thumbnail": "thumbnail/tercheldar 150-thumb",
+    "administrative cost": "5",
     "attributes": {
       "category": "Medium Warship",
       "cost": 18290000,
@@ -1169,6 +1176,7 @@
       "frame rate": 8,
       "description": "\"rewind\""
     },
+    "administrative cost": "11",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 51260000,
@@ -1234,6 +1242,7 @@
     "bays": [],
     "sprite": "ship/modified chaser",
     "thumbnail": "thumbnail/modified chaser",
+    "administrative cost": "0",
     "attributes": {
       "category": "Fighter",
       "cost": 221000,
@@ -1301,6 +1310,7 @@
     "bays": [],
     "sprite": "ship/korath transport a",
     "thumbnail": "thumbnail/korath transport a-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 6922500,
@@ -1385,6 +1395,7 @@
     "bays": [],
     "sprite": "ship/korath transport b",
     "thumbnail": "thumbnail/korath transport b-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Medium Warship",
       "cost": 6922500,
@@ -1467,6 +1478,7 @@
     ],
     "sprite": "ship/korath transport c",
     "thumbnail": "thumbnail/korath transport c-thumb",
+    "administrative cost": "2",
     "attributes": {
       "category": "Transport",
       "cost": 6922500,
@@ -1573,6 +1585,7 @@
     "display name": "\"Threshold-Destroyer\"",
     "sprite": "ship/korath ranger",
     "thumbnail": "thumbnail/korath ranger-thumb",
+    "administrative cost": "6",
     "attributes": {
       "category": "Medium Warship",
       "cost": 8570000,
@@ -1633,6 +1646,7 @@
     "bays": [],
     "sprite": "ship/shelf-sloop",
     "thumbnail": "thumbnail/shelf-sloop-thumb",
+    "administrative cost": "1",
     "attributes": {
       "category": "Utility",
       "cost": 4142000,
@@ -1721,6 +1735,7 @@
     ],
     "bays": [],
     "sprite": "ship/mereti efret",
+    "administrative cost": "6",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 34920000,
@@ -1912,6 +1927,7 @@
     "display name": "\"Devar'ur\"",
     "sprite": "ship/korath devourer/korath devourer",
     "thumbnail": "thumbnail/korath devourer-thumb",
+    "administrative cost": "10",
     "attributes": {
       "category": "Utility",
       "cost": 39062100,

@@ -57,7 +57,7 @@
     "description": "The red lightning generated from this organ will slightly recharge the batteries of a ship struck by it. This is accompanied by a weapon jamming effect similar to, but different from, ionization."
   },
   {
-    "name": "Korath Fireswarm Access Temporary License",
+    "name": "Korath Fireswarm Access Temporary",
     "displayName": "Fireswarm Missile Tech",
     "plural": "Fireswarm Missile Techs",
     "category": "Ammunition",
@@ -97,6 +97,27 @@
     "requires Research Data (Chem)": 1,
     "requires Research Data (Phys)": 1,
     "description": "This technical manual details how to manufacture Korath Fireswarms. Having this makes it possible for any outfitter to offer Korath Fireswarms even if it is normally not stocked there."
+  },
+  {
+    "name": "Korath Fireswarm Access Temporary License",
+    "displayName": "Fireswarm Missile Tech",
+    "plural": "Fireswarm Missile Techs",
+    "category": "Ammunition",
+    "series": "Ammunition",
+    "index": 4015,
+    "licenses": {
+      "description": "Navarch"
+    },
+    "cost": 7600000,
+    "thumbnail": "outfit/tech korath fireswarm",
+    "base research rate": 0.04,
+    "requires Torpedo Tech": 1,
+    "requires Fireswarm Missile": 1,
+    "requires Ammo Basics": 1,
+    "requires Research Data": 1,
+    "requires Research Data (Chem)": 1,
+    "requires Research Data (Phys)": 1,
+    "description": "\tAfter this is acquired it can be found in the Licenses area in future visits to the outfitter."
   },
   {
     "name": "Automine Deployer",
@@ -666,6 +687,8 @@
     "capture attack": 11.9,
     "capture defense": 8.1,
     "unplunderable": 1,
+    "can jettison": 1,
+    "flotsam sprite": "effect/flotsam treasure",
     "unique": 1,
     "description": "A prototype the Remnant created using Blight Shadow eggs. This weapon drains energy from whatever it is used on. This can disrupt electronic door locks and reduces living creatures into withered husks. This effect also replenishes its own energy, making it an exceptional weapon for long sieges. Death from this weapon appears to be cruel and painful. If the governments back home knew of its existence, it would probably be banned."
   },
@@ -680,6 +703,7 @@
     "outfit space": -2,
     "capture defense": 9.6,
     "unplunderable": 1,
+    "can jettison": 1,
     "description": "A semi autonomous robot assembled with Sestor technology, these defense droids patrol high security areas on the ships of Kor scrapper crews."
   },
   {
@@ -695,6 +719,8 @@
     "energy consumption": 0.032,
     "heat generation": 0.016,
     "unplunderable": 1,
+    "can jettison": 1,
+    "flotsam sprite": "effect/flotsam treasure",
     "unique": 1,
     "description": "An improvised weapon made by a Scrapyard hermit. It easily and quickly cuts through ship bulkheads, making it an ideal tool for raiding ships. It can also be used to make emergency escape routes when one is seemingly trapped in a dead end. This weapon can get incredibly hot after prolonged use, so it may be unwise to use it for defending against extended sieges."
   },

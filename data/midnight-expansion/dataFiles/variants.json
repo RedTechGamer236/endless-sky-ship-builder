@@ -117,6 +117,7 @@
     "display name": "\"Lor'owar\"",
     "sprite": "ship/AESmisc kar_ik_vot_637",
     "thumbnail": "thumbnail/AESmisc kar_ik_vot_637",
+    "administrative cost": "11",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 63700000,
@@ -209,6 +210,7 @@
     "bays": [],
     "sprite": "ship/Midnight 1010todd green 512",
     "thumbnail": "thumbnail/Midnight 1010todd green 512",
+    "administrative cost": "10",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 45936000,
@@ -386,6 +388,7 @@
     ],
     "sprite": "ship/Midnight 1010todd gray 512",
     "thumbnail": "thumbnail/Midnight 1010todd gray 512",
+    "administrative cost": "10",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 45936000,
@@ -855,6 +858,7 @@
     "bays": [],
     "sprite": "ship/Midnight X-27 korath battleship",
     "thumbnail": "thumbnail/X-27 Korath Battleship thumbnail",
+    "administrative cost": "50",
     "attributes": {
       "category": "Superheavy",
       "cost": 276900000,
@@ -947,6 +951,7 @@
     "bays": [],
     "sprite": "ship/Becca robin",
     "thumbnail": "thumbnail/Becca robin",
+    "administrative cost": "4",
     "attributes": {
       "category": "Medium Warship",
       "licenses": {

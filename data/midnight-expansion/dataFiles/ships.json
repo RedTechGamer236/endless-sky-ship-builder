@@ -131,6 +131,7 @@
     "bays": [],
     "sprite": "ship/AESmisc caster",
     "thumbnail": "thumbnail/AESmisc caster",
+    "administrative cost": "10",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 3000000,
@@ -284,6 +285,7 @@
     "display name": "\"Lor'owar\"",
     "sprite": "ship/AESmisc kar_ik_vot_637",
     "thumbnail": "thumbnail/AESmisc kar_ik_vot_637",
+    "administrative cost": "11",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 63700000,
@@ -463,6 +465,7 @@
       "description": "rewind"
     },
     "thumbnail": "thumbnail/AESmisc kar_ik_vot_711",
+    "administrative cost": "11",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 47550000,
@@ -552,6 +555,7 @@
     "bays": [],
     "sprite": "ship/Midnight AESmisc model_1024",
     "thumbnail": "thumbnail/AESmisc model_1024",
+    "administrative cost": "10",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 45936000,
@@ -614,6 +618,7 @@
     "display name": "\"For'ajar\"",
     "sprite": "ship/AESmisc korath_stalker",
     "thumbnail": "thumbnail/AESmisc korath_stalker",
+    "administrative cost": "1",
     "attributes": {
       "category": "Interceptor",
       "cost": 1786000,
@@ -741,6 +746,7 @@
     "display name": "\"Quarg Taniwha\"",
     "sprite": "ship/Midnight AESmisc quarg seakraken",
     "thumbnail": "thumbnail/Midnight AESmisc quarg seakraken",
+    "administrative cost": "14",
     "attributes": {
       "category": "Space Liner",
       "cost": 99000000,
@@ -1072,6 +1078,7 @@
       "center": 0
     },
     "thumbnail": "thumbnail/Becca scavenger",
+    "administrative cost": "3",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 7200000,
@@ -1166,6 +1173,7 @@
       "center": 0
     },
     "thumbnail": "thumbnail/Midnight-Becca mod-scavenger",
+    "administrative cost": "3",
     "attributes": {
       "category": "Medium Warship",
       "cost": 7200000,
@@ -1265,6 +1273,7 @@
     "bays": [],
     "sprite": "ship/Becca warbird",
     "thumbnail": "thumbnail/Becca warbird",
+    "administrative cost": "3",
     "attributes": {
       "category": "Medium Warship",
       "cost": 5100000,
@@ -1363,6 +1372,7 @@
     "bays": [],
     "sprite": "ship/Midnight-Becca marauder_warbird",
     "thumbnail": "thumbnail/Midnight-Becca marauder_warbird",
+    "administrative cost": "3",
     "attributes": {
       "category": "Medium Warship",
       "cost": 5600000,
@@ -1636,6 +1646,7 @@
     "bays": [],
     "sprite": "ship/Midnight PR4987 korath haven B",
     "thumbnail": "thumbnail/PR4987 korath haven",
+    "administrative cost": "50",
     "attributes": {
       "category": "Superheavy",
       "cost": 276900000,
@@ -1907,6 +1918,7 @@
     ],
     "sprite": "ship/Midnight PR4987 korath refabricator B",
     "thumbnail": "thumbnail/PR4987 korath refabricator",
+    "administrative cost": "24",
     "attributes": {
       "category": "Superheavy",
       "cost": 120312000,
@@ -2043,6 +2055,7 @@
     ],
     "sprite": "ship/Midnight PR4987 korath refuge B",
     "thumbnail": "thumbnail/PR4987 korath refuge",
+    "administrative cost": "11",
     "attributes": {
       "category": "Utility",
       "cost": 35167000,
@@ -2714,6 +2727,7 @@
     "Avialans": true,
     "sprite": "ship/Becca swan",
     "thumbnail": "thumbnail/Becca swan",
+    "administrative cost": "8",
     "attributes": {
       "licenses": {
         "description": "\"Remnant Capital\""
@@ -2807,6 +2821,7 @@
     "bays": [],
     "sprite": "ship/Midnight-Becca-far ek tek 243",
     "thumbnail": "thumbnail/Midnight-Becca-far ek tek 243",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 16730000,
@@ -3113,6 +3128,7 @@
     "bays": [],
     "sprite": "ship/Midnight X-27 korath battleship",
     "thumbnail": "thumbnail/X-27 Korath Battleship thumbnail",
+    "administrative cost": "50",
     "attributes": {
       "category": "Superheavy",
       "cost": 276900000,
@@ -3197,6 +3213,7 @@
     "bays": [],
     "sprite": "ship/AESmisc proto_freighter",
     "thumbnail": "thumbnail/AESmisc proto_freighter",
+    "administrative cost": "4",
     "attributes": {
       "category": "Heavy Freighter",
       "cost": 5500000,
@@ -3296,6 +3313,7 @@
     "display name": "\"Sku'uta\"",
     "sprite": "ship/Midnight PR4987 ravager",
     "thumbnail": "thumbnail/PR4987 ravager",
+    "administrative cost": "2",
     "attributes": {
       "category": "Medium Warship",
       "cost": 8285000,
@@ -3381,6 +3399,7 @@
     "bays": [],
     "sprite": "ship/Becca robin",
     "thumbnail": "thumbnail/Becca robin",
+    "administrative cost": "4",
     "attributes": {
       "category": "Medium Warship",
       "licenses": {
@@ -3456,6 +3475,7 @@
     "bays": [],
     "sprite": "ship/Midnight AESmisc hornet",
     "thumbnail": "thumbnail/Midnight AESmisc hornet",
+    "administrative cost": "0",
     "attributes": {
       "category": "Drone",
       "licenses": {
@@ -3563,6 +3583,7 @@
     ],
     "sprite": "ship/AESmisc hydra",
     "thumbnail": "thumbnail/AESmisc hydra",
+    "administrative cost": "6",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 11800000,
@@ -3703,6 +3724,7 @@
     ],
     "sprite": "ship/AESmisc bulwark",
     "thumbnail": "thumbnail/AESmisc bulwark",
+    "administrative cost": "6",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 6600000,
