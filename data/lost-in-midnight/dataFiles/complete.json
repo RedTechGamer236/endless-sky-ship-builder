@@ -35767,7 +35767,8 @@
         "fire effect": "sidewinder fire",
         "hit effect": "missile hit",
         "inaccuracy": 4,
-        "velocity": 14,
+        "velocity": 0,
+        "velocity override": 14,
         "lifetime": 35,
         "reload": 60,
         "firing energy": 1,
@@ -35808,7 +35809,8 @@
         "fire effect": "sidewinder fire",
         "hit effect": "missile hit",
         "inaccuracy": 4,
-        "velocity": 14,
+        "velocity": 0,
+        "velocity override": 14,
         "lifetime": 35,
         "reload": 150,
         "burst count": 4,
@@ -40635,5 +40637,5 @@
       "description": "\tAfter this is acquired it can be found in the Licenses area in future visits to the outfitter."
     }
   ],
-  "parsedAt": "2026-11-01T03:37:40.810Z"
+  "parsedAt": "2026-12-01T13:23:29.869Z"
 }

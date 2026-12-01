@@ -6856,8 +6856,8 @@
       "energy capacity": 1,
       "inscrutable": 1,
       "gaslining": 1,
-      "hyperdrive": 1,
-      "jump speed": 0.2
+      "jump speed": 0.2,
+      "description": "\"hyperdrive\""
     },
     "blood": "45",
     "final explode": "\"subsidurial death\"",
@@ -6992,7 +6992,7 @@
       "gaslining": 1,
       "jump speed": 0.3,
       "jump fuel": 10,
-      "jump drive": 1
+      "description": "\"jump drive\""
     },
     "blood": "40",
     "description": "This unusual creature, first spotted in Postverta, seems to have an affinity for void sprites and is usually found close to them. This 'Ember Waste Node,' as it is being called, bears a superficial resemblance to void sprites but is clearly a different species. The Node demonstrates an ability to manipulate energy fields to create shield-like structures around itself. Most remarkably, it has been seen appearing and disappearing with an energy signature reminiscent of jump drives. Although the Node's cloaking power is believed to be connected to its other energy manipulation abilities, the exact method is unknown."
@@ -7041,12 +7041,12 @@
       "cloak": 0.02,
       "cloaked firing": 0.02,
       "cloaking energy": 5,
-      "hyperdrive": 1,
       "jump speed": 0.1,
       "ramscoop": 0.05,
       "gaslining": 1,
       "inscrutable": 1,
-      "atmosphere scan": 1000
+      "atmosphere scan": 1000,
+      "description": "\"hyperdrive\""
     },
     "blood": "40",
     "description": "Long regarded as mere ghost stories, the ray-like Embershades have finally been proven to exist thanks to recent generations of ion storm resistant sensor suites. Shy by nature, these creatures generate a natural cloaking field and prefer to move unseen."
@@ -7093,12 +7093,12 @@
       "shield generation": 2,
       "scram drive": 0.4,
       "jump fuel": 100,
-      "hyperdrive": 1,
       "ramscoop": 1.5,
       "gaslining": 1,
       "inscrutable": 1,
       "atmospheric scan": 1000,
-      "ion resistance": 1
+      "ion resistance": 1,
+      "description": "\"hyperdrive\""
     },
     "blood": "1",
     "description": "Embersylphs are notably strange creatures, even compared to other known space fauna. Glowing in various hues while gracefully swinging several long appendages in a strangely methodical motion, the only consistent behavior these creatures are known to display is curiosity for other life."
@@ -11068,7 +11068,7 @@
       "outfit space": 210,
       "weapon capacity": 55,
       "engine capacity": 95,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 27,
         "shield damage": 265,
@@ -11134,7 +11134,7 @@
       "outfit space": 240,
       "weapon capacity": 80,
       "engine capacity": 115,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 35,
         "shield damage": 350,
@@ -11225,7 +11225,7 @@
       "outfit space": 620,
       "weapon capacity": 275,
       "engine capacity": 165,
-      "self destruct": 0.15,
+      "capture self destruct": 0.15,
       "weapon": {
         "blast radius": 170,
         "shield damage": 1750,
@@ -11307,7 +11307,7 @@
       "outfit space": 450,
       "weapon capacity": 175,
       "engine capacity": 110,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 110,
         "shield damage": 1100,
@@ -11399,7 +11399,7 @@
       "outfit space": 680,
       "weapon capacity": 265,
       "engine capacity": 140,
-      "self destruct": 0.15,
+      "capture self destruct": 0.15,
       "weapon": {
         "blast radius": 90,
         "shield damage": 900,
@@ -11486,7 +11486,7 @@
       "outfit space": 400,
       "weapon capacity": 155,
       "engine capacity": 110,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 90,
         "shield damage": 900,
@@ -11552,7 +11552,7 @@
       "outfit space": 265,
       "weapon capacity": 85,
       "engine capacity": 75,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 45,
         "shield damage": 450,
@@ -11627,7 +11627,7 @@
       "outfit space": 310,
       "weapon capacity": 115,
       "engine capacity": 110,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 65,
         "shield damage": 650,
@@ -11704,7 +11704,7 @@
       "outfit space": 450,
       "weapon capacity": 165,
       "engine capacity": 110,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 60,
         "shield damage": 600,
@@ -17888,7 +17888,6 @@
       "steering flare sound": "ayym",
       "jump fuel": 100,
       "jump speed": 0.2,
-      "hyperdrive": 1,
       "hyperdrive sound": "organ drive",
       "hyperdrive out sound": "organ drive out",
       "hyperdrive in sound": "organ drive in",
@@ -17906,7 +17905,8 @@
         "shield damage": 3000,
         "hull damage": 1500,
         "hit force": 4500
-      }
+      },
+      "description": "\"hyperdrive\""
     },
     "final explode": "\"ayym boom\"",
     "description": "This is an adult form of the Iije, having grown enormous from consuming stellar matter over hundreds of thousands of years. They can be seen carrying the smaller Jje around the Umbral Reach, but the exact purpose of this activity is unknown."
@@ -20078,8 +20078,8 @@
       "cost": 29370000,
       "shields": 32500,
       "hull": 16500,
-      "required crew": 137,
-      "bunks": 357,
+      "required crew": 68,
+      "bunks": 135,
       "mass": 3542,
       "drag": 32.5,
       "heat dissipation": 0.24,
@@ -20196,8 +20196,8 @@
       "cost": 16570000,
       "shields": 27000,
       "hull": 9000,
-      "required crew": 145,
-      "bunks": 250,
+      "required crew": 72,
+      "bunks": 128,
       "mass": 1770,
       "drag": 20.4,
       "heat dissipation": 0.3,
@@ -20371,8 +20371,8 @@
       "cost": 22895000,
       "shields": 29500,
       "hull": 11000,
-      "required crew": 157,
-      "bunks": 250,
+      "required crew": 78,
+      "bunks": 128,
       "mass": 2228,
       "drag": 25.5,
       "heat dissipation": 0.36,
@@ -20485,8 +20485,8 @@
       "cost": 24760000,
       "shields": 32700,
       "hull": 9850,
-      "required crew": 193,
-      "bunks": 221,
+      "required crew": 96,
+      "bunks": 124,
       "mass": 2228,
       "drag": 18.7,
       "heat dissipation": 0.39,
@@ -22566,6 +22566,7 @@
     "sprite": "ship/kar ik vot 349",
     "thumbnail": "thumbnail/kar ik vot 349",
     "administrative cost": "10",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 41280000,
@@ -22581,7 +22582,8 @@
       "outfit space": 1054,
       "weapon capacity": 447,
       "engine capacity": 173,
-      "self destruct": 0.8,
+      "self destruct time": 3600,
+      "random self destruct time": 1800,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 450,
@@ -22726,6 +22728,7 @@
     "sprite": "ship/tek far 71 lek",
     "thumbnail": "thumbnail/tek far 71 lek",
     "administrative cost": "5",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Medium Warship",
       "cost": 22870000,
@@ -22741,7 +22744,8 @@
       "outfit space": 533,
       "weapon capacity": 235,
       "engine capacity": 102,
-      "self destruct": 0.7,
+      "self destruct time": 5400,
+      "random self destruct time": 2700,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 320,
@@ -22889,6 +22893,7 @@
     "sprite": "ship/tek far 78 osk",
     "thumbnail": "thumbnail/tek far 78 osk",
     "administrative cost": "6",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Medium Warship",
       "cost": 25630000,
@@ -22904,7 +22909,8 @@
       "outfit space": 611,
       "weapon capacity": 272,
       "engine capacity": 117,
-      "self destruct": 0.7,
+      "self destruct time": 5400,
+      "random self destruct time": 2700,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 340,
@@ -23081,6 +23087,7 @@
     "sprite": "ship/tek far 109",
     "thumbnail": "thumbnail/tek far 109",
     "administrative cost": "4",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Medium Warship",
       "cost": 18290000,
@@ -23096,7 +23103,8 @@
       "outfit space": 491,
       "weapon capacity": 217,
       "engine capacity": 98,
-      "self destruct": 0.7,
+      "self destruct time": 5400,
+      "random self destruct time": 2700,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 280,
@@ -23180,6 +23188,7 @@
     "sprite": "ship/met par tek 53",
     "thumbnail": "thumbnail/met par tek 53",
     "administrative cost": "4",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Light Warship",
       "cost": 14480000,
@@ -23195,7 +23204,8 @@
       "outfit space": 610,
       "weapon capacity": 213,
       "engine capacity": 110,
-      "self destruct": 0.65,
+      "self destruct time": 7200,
+      "random self destruct time": 3600,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 250,
@@ -23238,6 +23248,7 @@
     "sprite": "ship/far lek 14",
     "thumbnail": "thumbnail/far lek 14",
     "administrative cost": "0",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Drone",
       "cost": 573000,
@@ -23251,7 +23262,8 @@
       "outfit space": 65,
       "weapon capacity": 11,
       "engine capacity": 24,
-      "self destruct": 0.6,
+      "self destruct time": 7200,
+      "random self destruct time": 3600,
       "weapon": {
         "blast radius": 5,
         "shield damage": 50,
@@ -23294,6 +23306,7 @@
     "sprite": "ship/far osk 27",
     "thumbnail": "thumbnail/far osk 27",
     "administrative cost": "0",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Fighter",
       "cost": 761000,
@@ -23307,7 +23320,8 @@
       "outfit space": 99,
       "weapon capacity": 22,
       "engine capacity": 24,
-      "self destruct": 0.6,
+      "self destruct time": 7200,
+      "random self destruct time": 3600,
       "weapon": {
         "blast radius": 12,
         "shield damage": 120,
@@ -23350,6 +23364,7 @@
     "sprite": "ship/model 8",
     "thumbnail": "thumbnail/model 8",
     "administrative cost": "1",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Interceptor",
       "cost": 3725000,
@@ -23365,7 +23380,8 @@
       "outfit space": 220,
       "weapon capacity": 49,
       "engine capacity": 60,
-      "self destruct": 0.6,
+      "self destruct time": 7200,
+      "random self destruct time": 3600,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 100,
@@ -23416,6 +23432,7 @@
     "sprite": "ship/model 16",
     "thumbnail": "thumbnail/model 16",
     "administrative cost": "3",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Light Warship",
       "cost": 8449000,
@@ -23431,7 +23448,8 @@
       "outfit space": 426,
       "weapon capacity": 149,
       "engine capacity": 107,
-      "self destruct": 0.65,
+      "self destruct time": 7200,
+      "random self destruct time": 3600,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 200,
@@ -23489,6 +23507,7 @@
     "sprite": "ship/model 32",
     "thumbnail": "thumbnail/model 32",
     "administrative cost": "4",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Light Warship",
       "cost": 12765000,
@@ -23504,7 +23523,8 @@
       "outfit space": 481,
       "weapon capacity": 205,
       "engine capacity": 110,
-      "self destruct": 0.7,
+      "self destruct time": 7200,
+      "random self destruct time": 3600,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 240,
@@ -23567,6 +23587,7 @@
     "sprite": "ship/model 64",
     "thumbnail": "thumbnail/model 64",
     "administrative cost": "5",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Medium Warship",
       "cost": 19552000,
@@ -23582,7 +23603,8 @@
       "outfit space": 567,
       "weapon capacity": 263,
       "engine capacity": 114,
-      "self destruct": 0.74,
+      "self destruct time": 5400,
+      "random self destruct time": 2700,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 280,
@@ -23655,6 +23677,7 @@
     "sprite": "ship/model 128",
     "thumbnail": "thumbnail/model 128",
     "administrative cost": "6",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Medium Warship",
       "cost": 24073000,
@@ -23670,7 +23693,8 @@
       "outfit space": 713,
       "weapon capacity": 344,
       "engine capacity": 132,
-      "self destruct": 0.77,
+      "self destruct time": 5400,
+      "random self destruct time": 2700,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 320,
@@ -23748,6 +23772,7 @@
     "sprite": "ship/model 256",
     "thumbnail": "thumbnail/model 256",
     "administrative cost": "8",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 34920000,
@@ -23763,7 +23788,8 @@
       "outfit space": 857,
       "weapon capacity": 393,
       "engine capacity": 145,
-      "self destruct": 0.79,
+      "self destruct time": 3600,
+      "random self destruct time": 1800,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 340,
@@ -23846,6 +23872,7 @@
     "sprite": "ship/model 512",
     "thumbnail": "thumbnail/model 512",
     "administrative cost": "9",
+    "rewiring multiplier": "2.",
     "attributes": {
       "category": "Heavy Warship",
       "cost": 40375000,
@@ -23861,7 +23888,8 @@
       "outfit space": 994,
       "weapon capacity": 440,
       "engine capacity": 161,
-      "self destruct": 0.8,
+      "self destruct time": 3600,
+      "random self destruct time": 1800,
       "ramscoop": 3,
       "weapon": {
         "blast radius": 380,
@@ -24125,7 +24153,6 @@
       "turn": 2453.7,
       "jump speed": 0.2,
       "jump fuel": 50,
-      "hyperdrive": 1,
       "energy generation": 1,
       "atmosphere scan": 100,
       "spinal mount": 1,
@@ -24137,7 +24164,8 @@
         "hull damage": 79999,
         "piercing": 1,
         "hit force": -8200
-      }
+      },
+      "description": "\"hyperdrive\""
     },
     "pug tiny explosion": "5",
     "pug small explosion": "20",
@@ -25884,7 +25912,6 @@
       "cloaked shield permeability": 1,
       "cloaking energy": 5,
       "cloaking fuel": 0.1,
-      "cloaked communication": 1,
       "outfit scan power": 12,
       "outfit scan efficiency": 20,
       "tactical scan power": 26,
@@ -25893,7 +25920,8 @@
         "shield damage": 800,
         "hull damage": 400,
         "hit force": 1200
-      }
+      },
+      "description": "\"cloaked communication\""
     },
     "remnant leak": "30 7",
     "remnant leak sparkle": "30 7",
@@ -26253,7 +26281,6 @@
       "cloaked shield permeability": 1,
       "cloaking energy": 3,
       "cloaking fuel": 0.05,
-      "cloaked communication": 1,
       "gaslining": 1,
       "atmosphere scan": 100,
       "outfit scan power": 175,
@@ -26271,7 +26298,8 @@
         "shield damage": 1400,
         "hull damage": 700,
         "hit force": 2100
-      }
+      },
+      "description": "\"cloaked communication\""
     },
     "small explosion": "40",
     "medium explosion": "30",
@@ -26499,7 +26527,6 @@
       "cloaked shield permeability": 1,
       "cloaking energy": 4,
       "cloaking fuel": 0.075,
-      "cloaked communication": 1,
       "atmosphere scan": 100,
       "outfit scan power": 12,
       "outfit scan efficiency": 12,
@@ -26526,7 +26553,8 @@
         "shield damage": 100,
         "hull damage": 150,
         "hit force": 250
-      }
+      },
+      "description": "\"cloaked communication\""
     },
     "tiny explosion": "30",
     "small explosion": "20",
@@ -26720,8 +26748,6 @@
       "cloaked shield permeability": 1,
       "cloaking energy": 3,
       "cloaking fuel": 0.05,
-      "cloaked communication": 1,
-      "cloaked scanning": 1,
       "outfit scan power": 50,
       "outfit scan efficiency": 36,
       "tactical scan power": 50,
@@ -26753,7 +26779,8 @@
         "shield damage": 260,
         "hull damage": 160,
         "hit force": 800
-      }
+      },
+      "description": "\"cloaked communication\" \"cloaked scanning\""
     },
     "remnant leak sparkle": "30 2",
     "tiny explosion": "8",
@@ -26855,7 +26882,6 @@
       "cloaked shield permeability": 1,
       "cloaking energy": 4,
       "cloaking fuel": 0.075,
-      "cloaked communication": 1,
       "gaslining": 1,
       "outfit scan power": 18,
       "outfit scan efficiency": 22,
@@ -26868,7 +26894,8 @@
         "shield damage": 2400,
         "hull damage": 1200,
         "hit force": 3000
-      }
+      },
+      "description": "\"cloaked communication\""
     },
     "leak": "50 50",
     "flame": "50 80",
@@ -27165,7 +27192,6 @@
       "cloaked shield permeability": 1,
       "cloaking energy": 5,
       "cloaking fuel": 0.1,
-      "cloaked communication": 1,
       "outfit scan power": 12,
       "outfit scan efficiency": 20,
       "tactical scan power": 26,
@@ -27174,7 +27200,8 @@
         "shield damage": 800,
         "hull damage": 400,
         "hit force": 1200
-      }
+      },
+      "description": "\"cloaked communication\""
     },
     "remnant leak": "30 4",
     "remnant leak sparkle": "30 10",
@@ -30067,7 +30094,6 @@
       "steering flare sound": "astral cetacean",
       "jump fuel": 80,
       "jump speed": 0.1,
-      "hyperdrive": 1,
       "hyperdrive sound": "organ drive",
       "hyperdrive out sound": "organ drive out",
       "hyperdrive in sound": "organ drive in",
@@ -30079,7 +30105,8 @@
         "shield damage": 3000,
         "hull damage": 1500,
         "hit force": 4500
-      }
+      },
+      "description": "\"hyperdrive\""
     },
     "blood": "160",
     "final explode": "\"blood\"",

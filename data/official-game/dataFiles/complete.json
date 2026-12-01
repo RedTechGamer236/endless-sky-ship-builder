@@ -6859,8 +6859,8 @@
         "energy capacity": 1,
         "inscrutable": 1,
         "gaslining": 1,
-        "hyperdrive": 1,
-        "jump speed": 0.2
+        "jump speed": 0.2,
+        "description": "\"hyperdrive\""
       },
       "blood": "45",
       "final explode": "\"subsidurial death\"",
@@ -6995,7 +6995,7 @@
         "gaslining": 1,
         "jump speed": 0.3,
         "jump fuel": 10,
-        "jump drive": 1
+        "description": "\"jump drive\""
       },
       "blood": "40",
       "description": "This unusual creature, first spotted in Postverta, seems to have an affinity for void sprites and is usually found close to them. This 'Ember Waste Node,' as it is being called, bears a superficial resemblance to void sprites but is clearly a different species. The Node demonstrates an ability to manipulate energy fields to create shield-like structures around itself. Most remarkably, it has been seen appearing and disappearing with an energy signature reminiscent of jump drives. Although the Node's cloaking power is believed to be connected to its other energy manipulation abilities, the exact method is unknown."
@@ -7044,12 +7044,12 @@
         "cloak": 0.02,
         "cloaked firing": 0.02,
         "cloaking energy": 5,
-        "hyperdrive": 1,
         "jump speed": 0.1,
         "ramscoop": 0.05,
         "gaslining": 1,
         "inscrutable": 1,
-        "atmosphere scan": 1000
+        "atmosphere scan": 1000,
+        "description": "\"hyperdrive\""
       },
       "blood": "40",
       "description": "Long regarded as mere ghost stories, the ray-like Embershades have finally been proven to exist thanks to recent generations of ion storm resistant sensor suites. Shy by nature, these creatures generate a natural cloaking field and prefer to move unseen."
@@ -7096,12 +7096,12 @@
         "shield generation": 2,
         "scram drive": 0.4,
         "jump fuel": 100,
-        "hyperdrive": 1,
         "ramscoop": 1.5,
         "gaslining": 1,
         "inscrutable": 1,
         "atmospheric scan": 1000,
-        "ion resistance": 1
+        "ion resistance": 1,
+        "description": "\"hyperdrive\""
       },
       "blood": "1",
       "description": "Embersylphs are notably strange creatures, even compared to other known space fauna. Glowing in various hues while gracefully swinging several long appendages in a strangely methodical motion, the only consistent behavior these creatures are known to display is curiosity for other life."
@@ -11071,7 +11071,7 @@
         "outfit space": 210,
         "weapon capacity": 55,
         "engine capacity": 95,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 27,
           "shield damage": 265,
@@ -11137,7 +11137,7 @@
         "outfit space": 240,
         "weapon capacity": 80,
         "engine capacity": 115,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 35,
           "shield damage": 350,
@@ -11228,7 +11228,7 @@
         "outfit space": 620,
         "weapon capacity": 275,
         "engine capacity": 165,
-        "self destruct": 0.15,
+        "capture self destruct": 0.15,
         "weapon": {
           "blast radius": 170,
           "shield damage": 1750,
@@ -11310,7 +11310,7 @@
         "outfit space": 450,
         "weapon capacity": 175,
         "engine capacity": 110,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 110,
           "shield damage": 1100,
@@ -11402,7 +11402,7 @@
         "outfit space": 680,
         "weapon capacity": 265,
         "engine capacity": 140,
-        "self destruct": 0.15,
+        "capture self destruct": 0.15,
         "weapon": {
           "blast radius": 90,
           "shield damage": 900,
@@ -11489,7 +11489,7 @@
         "outfit space": 400,
         "weapon capacity": 155,
         "engine capacity": 110,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 90,
           "shield damage": 900,
@@ -11555,7 +11555,7 @@
         "outfit space": 265,
         "weapon capacity": 85,
         "engine capacity": 75,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 45,
           "shield damage": 450,
@@ -11630,7 +11630,7 @@
         "outfit space": 310,
         "weapon capacity": 115,
         "engine capacity": 110,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 65,
           "shield damage": 650,
@@ -11707,7 +11707,7 @@
         "outfit space": 450,
         "weapon capacity": 165,
         "engine capacity": 110,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 60,
           "shield damage": 600,
@@ -17891,7 +17891,6 @@
         "steering flare sound": "ayym",
         "jump fuel": 100,
         "jump speed": 0.2,
-        "hyperdrive": 1,
         "hyperdrive sound": "organ drive",
         "hyperdrive out sound": "organ drive out",
         "hyperdrive in sound": "organ drive in",
@@ -17909,7 +17908,8 @@
           "shield damage": 3000,
           "hull damage": 1500,
           "hit force": 4500
-        }
+        },
+        "description": "\"hyperdrive\""
       },
       "final explode": "\"ayym boom\"",
       "description": "This is an adult form of the Iije, having grown enormous from consuming stellar matter over hundreds of thousands of years. They can be seen carrying the smaller Jje around the Umbral Reach, but the exact purpose of this activity is unknown."
@@ -20081,8 +20081,8 @@
         "cost": 29370000,
         "shields": 32500,
         "hull": 16500,
-        "required crew": 137,
-        "bunks": 357,
+        "required crew": 68,
+        "bunks": 135,
         "mass": 3542,
         "drag": 32.5,
         "heat dissipation": 0.24,
@@ -20199,8 +20199,8 @@
         "cost": 16570000,
         "shields": 27000,
         "hull": 9000,
-        "required crew": 145,
-        "bunks": 250,
+        "required crew": 72,
+        "bunks": 128,
         "mass": 1770,
         "drag": 20.4,
         "heat dissipation": 0.3,
@@ -20374,8 +20374,8 @@
         "cost": 22895000,
         "shields": 29500,
         "hull": 11000,
-        "required crew": 157,
-        "bunks": 250,
+        "required crew": 78,
+        "bunks": 128,
         "mass": 2228,
         "drag": 25.5,
         "heat dissipation": 0.36,
@@ -20488,8 +20488,8 @@
         "cost": 24760000,
         "shields": 32700,
         "hull": 9850,
-        "required crew": 193,
-        "bunks": 221,
+        "required crew": 96,
+        "bunks": 124,
         "mass": 2228,
         "drag": 18.7,
         "heat dissipation": 0.39,
@@ -22569,6 +22569,7 @@
       "sprite": "ship/kar ik vot 349",
       "thumbnail": "thumbnail/kar ik vot 349",
       "administrative cost": "10",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 41280000,
@@ -22584,7 +22585,8 @@
         "outfit space": 1054,
         "weapon capacity": 447,
         "engine capacity": 173,
-        "self destruct": 0.8,
+        "self destruct time": 3600,
+        "random self destruct time": 1800,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 450,
@@ -22729,6 +22731,7 @@
       "sprite": "ship/tek far 71 lek",
       "thumbnail": "thumbnail/tek far 71 lek",
       "administrative cost": "5",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Medium Warship",
         "cost": 22870000,
@@ -22744,7 +22747,8 @@
         "outfit space": 533,
         "weapon capacity": 235,
         "engine capacity": 102,
-        "self destruct": 0.7,
+        "self destruct time": 5400,
+        "random self destruct time": 2700,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 320,
@@ -22892,6 +22896,7 @@
       "sprite": "ship/tek far 78 osk",
       "thumbnail": "thumbnail/tek far 78 osk",
       "administrative cost": "6",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Medium Warship",
         "cost": 25630000,
@@ -22907,7 +22912,8 @@
         "outfit space": 611,
         "weapon capacity": 272,
         "engine capacity": 117,
-        "self destruct": 0.7,
+        "self destruct time": 5400,
+        "random self destruct time": 2700,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 340,
@@ -23084,6 +23090,7 @@
       "sprite": "ship/tek far 109",
       "thumbnail": "thumbnail/tek far 109",
       "administrative cost": "4",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Medium Warship",
         "cost": 18290000,
@@ -23099,7 +23106,8 @@
         "outfit space": 491,
         "weapon capacity": 217,
         "engine capacity": 98,
-        "self destruct": 0.7,
+        "self destruct time": 5400,
+        "random self destruct time": 2700,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 280,
@@ -23183,6 +23191,7 @@
       "sprite": "ship/met par tek 53",
       "thumbnail": "thumbnail/met par tek 53",
       "administrative cost": "4",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Light Warship",
         "cost": 14480000,
@@ -23198,7 +23207,8 @@
         "outfit space": 610,
         "weapon capacity": 213,
         "engine capacity": 110,
-        "self destruct": 0.65,
+        "self destruct time": 7200,
+        "random self destruct time": 3600,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 250,
@@ -23241,6 +23251,7 @@
       "sprite": "ship/far lek 14",
       "thumbnail": "thumbnail/far lek 14",
       "administrative cost": "0",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Drone",
         "cost": 573000,
@@ -23254,7 +23265,8 @@
         "outfit space": 65,
         "weapon capacity": 11,
         "engine capacity": 24,
-        "self destruct": 0.6,
+        "self destruct time": 7200,
+        "random self destruct time": 3600,
         "weapon": {
           "blast radius": 5,
           "shield damage": 50,
@@ -23297,6 +23309,7 @@
       "sprite": "ship/far osk 27",
       "thumbnail": "thumbnail/far osk 27",
       "administrative cost": "0",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Fighter",
         "cost": 761000,
@@ -23310,7 +23323,8 @@
         "outfit space": 99,
         "weapon capacity": 22,
         "engine capacity": 24,
-        "self destruct": 0.6,
+        "self destruct time": 7200,
+        "random self destruct time": 3600,
         "weapon": {
           "blast radius": 12,
           "shield damage": 120,
@@ -23353,6 +23367,7 @@
       "sprite": "ship/model 8",
       "thumbnail": "thumbnail/model 8",
       "administrative cost": "1",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Interceptor",
         "cost": 3725000,
@@ -23368,7 +23383,8 @@
         "outfit space": 220,
         "weapon capacity": 49,
         "engine capacity": 60,
-        "self destruct": 0.6,
+        "self destruct time": 7200,
+        "random self destruct time": 3600,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 100,
@@ -23419,6 +23435,7 @@
       "sprite": "ship/model 16",
       "thumbnail": "thumbnail/model 16",
       "administrative cost": "3",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Light Warship",
         "cost": 8449000,
@@ -23434,7 +23451,8 @@
         "outfit space": 426,
         "weapon capacity": 149,
         "engine capacity": 107,
-        "self destruct": 0.65,
+        "self destruct time": 7200,
+        "random self destruct time": 3600,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 200,
@@ -23492,6 +23510,7 @@
       "sprite": "ship/model 32",
       "thumbnail": "thumbnail/model 32",
       "administrative cost": "4",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Light Warship",
         "cost": 12765000,
@@ -23507,7 +23526,8 @@
         "outfit space": 481,
         "weapon capacity": 205,
         "engine capacity": 110,
-        "self destruct": 0.7,
+        "self destruct time": 7200,
+        "random self destruct time": 3600,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 240,
@@ -23570,6 +23590,7 @@
       "sprite": "ship/model 64",
       "thumbnail": "thumbnail/model 64",
       "administrative cost": "5",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Medium Warship",
         "cost": 19552000,
@@ -23585,7 +23606,8 @@
         "outfit space": 567,
         "weapon capacity": 263,
         "engine capacity": 114,
-        "self destruct": 0.74,
+        "self destruct time": 5400,
+        "random self destruct time": 2700,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 280,
@@ -23658,6 +23680,7 @@
       "sprite": "ship/model 128",
       "thumbnail": "thumbnail/model 128",
       "administrative cost": "6",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Medium Warship",
         "cost": 24073000,
@@ -23673,7 +23696,8 @@
         "outfit space": 713,
         "weapon capacity": 344,
         "engine capacity": 132,
-        "self destruct": 0.77,
+        "self destruct time": 5400,
+        "random self destruct time": 2700,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 320,
@@ -23751,6 +23775,7 @@
       "sprite": "ship/model 256",
       "thumbnail": "thumbnail/model 256",
       "administrative cost": "8",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 34920000,
@@ -23766,7 +23791,8 @@
         "outfit space": 857,
         "weapon capacity": 393,
         "engine capacity": 145,
-        "self destruct": 0.79,
+        "self destruct time": 3600,
+        "random self destruct time": 1800,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 340,
@@ -23849,6 +23875,7 @@
       "sprite": "ship/model 512",
       "thumbnail": "thumbnail/model 512",
       "administrative cost": "9",
+      "rewiring multiplier": "2.",
       "attributes": {
         "category": "Heavy Warship",
         "cost": 40375000,
@@ -23864,7 +23891,8 @@
         "outfit space": 994,
         "weapon capacity": 440,
         "engine capacity": 161,
-        "self destruct": 0.8,
+        "self destruct time": 3600,
+        "random self destruct time": 1800,
         "ramscoop": 3,
         "weapon": {
           "blast radius": 380,
@@ -24128,7 +24156,6 @@
         "turn": 2453.7,
         "jump speed": 0.2,
         "jump fuel": 50,
-        "hyperdrive": 1,
         "energy generation": 1,
         "atmosphere scan": 100,
         "spinal mount": 1,
@@ -24140,7 +24167,8 @@
           "hull damage": 79999,
           "piercing": 1,
           "hit force": -8200
-        }
+        },
+        "description": "\"hyperdrive\""
       },
       "pug tiny explosion": "5",
       "pug small explosion": "20",
@@ -25887,7 +25915,6 @@
         "cloaked shield permeability": 1,
         "cloaking energy": 5,
         "cloaking fuel": 0.1,
-        "cloaked communication": 1,
         "outfit scan power": 12,
         "outfit scan efficiency": 20,
         "tactical scan power": 26,
@@ -25896,7 +25923,8 @@
           "shield damage": 800,
           "hull damage": 400,
           "hit force": 1200
-        }
+        },
+        "description": "\"cloaked communication\""
       },
       "remnant leak": "30 7",
       "remnant leak sparkle": "30 7",
@@ -26256,7 +26284,6 @@
         "cloaked shield permeability": 1,
         "cloaking energy": 3,
         "cloaking fuel": 0.05,
-        "cloaked communication": 1,
         "gaslining": 1,
         "atmosphere scan": 100,
         "outfit scan power": 175,
@@ -26274,7 +26301,8 @@
           "shield damage": 1400,
           "hull damage": 700,
           "hit force": 2100
-        }
+        },
+        "description": "\"cloaked communication\""
       },
       "small explosion": "40",
       "medium explosion": "30",
@@ -26502,7 +26530,6 @@
         "cloaked shield permeability": 1,
         "cloaking energy": 4,
         "cloaking fuel": 0.075,
-        "cloaked communication": 1,
         "atmosphere scan": 100,
         "outfit scan power": 12,
         "outfit scan efficiency": 12,
@@ -26529,7 +26556,8 @@
           "shield damage": 100,
           "hull damage": 150,
           "hit force": 250
-        }
+        },
+        "description": "\"cloaked communication\""
       },
       "tiny explosion": "30",
       "small explosion": "20",
@@ -26723,8 +26751,6 @@
         "cloaked shield permeability": 1,
         "cloaking energy": 3,
         "cloaking fuel": 0.05,
-        "cloaked communication": 1,
-        "cloaked scanning": 1,
         "outfit scan power": 50,
         "outfit scan efficiency": 36,
         "tactical scan power": 50,
@@ -26756,7 +26782,8 @@
           "shield damage": 260,
           "hull damage": 160,
           "hit force": 800
-        }
+        },
+        "description": "\"cloaked communication\" \"cloaked scanning\""
       },
       "remnant leak sparkle": "30 2",
       "tiny explosion": "8",
@@ -26858,7 +26885,6 @@
         "cloaked shield permeability": 1,
         "cloaking energy": 4,
         "cloaking fuel": 0.075,
-        "cloaked communication": 1,
         "gaslining": 1,
         "outfit scan power": 18,
         "outfit scan efficiency": 22,
@@ -26871,7 +26897,8 @@
           "shield damage": 2400,
           "hull damage": 1200,
           "hit force": 3000
-        }
+        },
+        "description": "\"cloaked communication\""
       },
       "leak": "50 50",
       "flame": "50 80",
@@ -27168,7 +27195,6 @@
         "cloaked shield permeability": 1,
         "cloaking energy": 5,
         "cloaking fuel": 0.1,
-        "cloaked communication": 1,
         "outfit scan power": 12,
         "outfit scan efficiency": 20,
         "tactical scan power": 26,
@@ -27177,7 +27203,8 @@
           "shield damage": 800,
           "hull damage": 400,
           "hit force": 1200
-        }
+        },
+        "description": "\"cloaked communication\""
       },
       "remnant leak": "30 4",
       "remnant leak sparkle": "30 10",
@@ -30070,7 +30097,6 @@
         "steering flare sound": "astral cetacean",
         "jump fuel": 80,
         "jump speed": 0.1,
-        "hyperdrive": 1,
         "hyperdrive sound": "organ drive",
         "hyperdrive out sound": "organ drive out",
         "hyperdrive in sound": "organ drive in",
@@ -30082,7 +30108,8 @@
           "shield damage": 3000,
           "hull damage": 1500,
           "hit force": 4500
-        }
+        },
+        "description": "\"hyperdrive\""
       },
       "blood": "160",
       "final explode": "\"blood\"",
@@ -32500,9 +32527,7 @@
           "hit force": -10000
         },
         "cloak": 0.04,
-        "cloaked communication": 1,
-        "cloak phasing": 1,
-        "cloaked scanning": 1
+        "cloak phasing": 1
       },
       "final explode": "\"archon a teleport\"",
       "description": "The Archon's presence is chilling. The \"ship\" has an almost organic appearance, but your ship's scanners give you no discernible information on its construction. What exactly it is you do not know, but you can feel that it is powerful.",
@@ -32656,11 +32681,8 @@
           "hit force": -10000
         },
         "cloak": 0.04,
-        "cloaked communication": 1,
         "cloak phasing": 1,
-        "cloaked scanning": 1,
         "jump speed": 1,
-        "hyperdrive": 1,
         "silent jumps": 1
       },
       "final explode": "\"archon a teleport\"",
@@ -36026,7 +36048,7 @@
         "outfit space": 210,
         "weapon capacity": 55,
         "engine capacity": 115,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 27,
           "shield damage": 265,
@@ -36104,7 +36126,7 @@
         "outfit space": 210,
         "weapon capacity": 60,
         "engine capacity": 95,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 27,
           "shield damage": 265,
@@ -36178,7 +36200,7 @@
         "outfit space": 240,
         "weapon capacity": 80,
         "engine capacity": 130,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 35,
           "shield damage": 350,
@@ -36251,7 +36273,7 @@
         "outfit space": 240,
         "weapon capacity": 100,
         "engine capacity": 115,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 35,
           "shield damage": 350,
@@ -36350,7 +36372,7 @@
         "outfit space": 620,
         "weapon capacity": 275,
         "engine capacity": 190,
-        "self destruct": 0.15,
+        "capture self destruct": 0.15,
         "weapon": {
           "blast radius": 170,
           "shield damage": 1750,
@@ -36454,7 +36476,7 @@
         "outfit space": 620,
         "weapon capacity": 310,
         "engine capacity": 165,
-        "self destruct": 0.15,
+        "capture self destruct": 0.15,
         "weapon": {
           "blast radius": 170,
           "shield damage": 1750,
@@ -36542,7 +36564,7 @@
         "outfit space": 450,
         "weapon capacity": 175,
         "engine capacity": 130,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 110,
           "shield damage": 1100,
@@ -36626,7 +36648,7 @@
         "outfit space": 450,
         "weapon capacity": 210,
         "engine capacity": 110,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 110,
           "shield damage": 1100,
@@ -36732,7 +36754,7 @@
         "outfit space": 680,
         "weapon capacity": 265,
         "engine capacity": 180,
-        "self destruct": 0.15,
+        "capture self destruct": 0.15,
         "weapon": {
           "blast radius": 90,
           "shield damage": 900,
@@ -36826,7 +36848,7 @@
         "outfit space": 680,
         "weapon capacity": 300,
         "engine capacity": 140,
-        "self destruct": 0.15,
+        "capture self destruct": 0.15,
         "weapon": {
           "blast radius": 90,
           "shield damage": 900,
@@ -36920,7 +36942,7 @@
         "outfit space": 400,
         "weapon capacity": 155,
         "engine capacity": 130,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 90,
           "shield damage": 900,
@@ -37008,7 +37030,7 @@
         "outfit space": 400,
         "weapon capacity": 175,
         "engine capacity": 110,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 90,
           "shield damage": 900,
@@ -37076,7 +37098,7 @@
         "outfit space": 265,
         "weapon capacity": 85,
         "engine capacity": 75,
-        "self destruct": 0,
+        "capture self destruct": 0,
         "weapon": {
           "blast radius": 45,
           "shield damage": 450,
@@ -37147,7 +37169,7 @@
         "outfit space": 265,
         "weapon capacity": 85,
         "engine capacity": 115,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 45,
           "shield damage": 450,
@@ -37218,7 +37240,7 @@
         "outfit space": 265,
         "weapon capacity": 85,
         "engine capacity": 115,
-        "self destruct": 0,
+        "capture self destruct": 0,
         "weapon": {
           "blast radius": 45,
           "shield damage": 450,
@@ -37285,7 +37307,7 @@
         "outfit space": 265,
         "weapon capacity": 100,
         "engine capacity": 75,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 45,
           "shield damage": 450,
@@ -37352,7 +37374,7 @@
         "outfit space": 265,
         "weapon capacity": 100,
         "engine capacity": 75,
-        "self destruct": 0,
+        "capture self destruct": 0,
         "weapon": {
           "blast radius": 45,
           "shield damage": 450,
@@ -37439,7 +37461,7 @@
         "outfit space": 310,
         "weapon capacity": 115,
         "engine capacity": 130,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 65,
           "shield damage": 650,
@@ -37518,7 +37540,7 @@
         "outfit space": 310,
         "weapon capacity": 145,
         "engine capacity": 110,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 65,
           "shield damage": 650,
@@ -37603,7 +37625,7 @@
         "outfit space": 450,
         "weapon capacity": 165,
         "engine capacity": 130,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 60,
           "shield damage": 600,
@@ -37692,7 +37714,7 @@
         "outfit space": 450,
         "weapon capacity": 180,
         "engine capacity": 110,
-        "self destruct": 0.25,
+        "capture self destruct": 0.25,
         "weapon": {
           "blast radius": 60,
           "shield damage": 600,
@@ -40361,8 +40383,8 @@
         "cost": 22895000,
         "shields": 29500,
         "hull": 11000,
-        "required crew": 157,
-        "bunks": 130,
+        "required crew": 78,
+        "bunks": 8,
         "mass": 2228,
         "drag": 25.5,
         "heat dissipation": 0.36,
@@ -40585,8 +40607,8 @@
         "cost": 29370000,
         "shields": 32500,
         "hull": 16500,
-        "required crew": 137,
-        "bunks": 357,
+        "required crew": 68,
+        "bunks": 135,
         "mass": 3542,
         "drag": 32.5,
         "heat dissipation": 0.24,
@@ -40611,146 +40633,6 @@
       "final explode": "\"final explosion large\"",
       "description": "After the Korath were exiled from their homelands, efficient resource collection became a priority. World-ships were too precious to risk on dangerous forays, and raiders lacked the cargo capacity. The Rano'erek-class Asteroid Dredging Ship, named for a respected civilian politician and economist, was born as an answer to this problem. \tFeaturing an abundance of cargo and passenger space in addition to their formidable defensive armament, these bulky ships can also offer potent support for frontline Palavrets.",
       "variant": "Rano'erek (Civilian)",
-      "baseShip": "Rano'erek"
-    },
-    {
-      "name": "Rano'erek (Rano'erek (Ground Assault))",
-      "engines": [
-        {
-          "x": 0,
-          "y": 179
-        },
-        {
-          "x": -32,
-          "y": 164,
-          "zoom": 0.7
-        },
-        {
-          "x": 32,
-          "y": 164,
-          "zoom": 0.7
-        }
-      ],
-      "reverseEngines": [
-        {
-          "x": -116,
-          "y": -68,
-          "position": "zoom 0.6"
-        },
-        {
-          "x": 116,
-          "y": -68,
-          "position": "zoom 0.6"
-        },
-        {
-          "x": -80.5,
-          "y": 73,
-          "position": "zoom 0.7"
-        },
-        {
-          "x": 80.5,
-          "y": 73,
-          "position": "zoom 0.7"
-        }
-      ],
-      "steeringEngines": [],
-      "guns": [],
-      "turrets": [
-        {
-          "x": 0,
-          "y": -153,
-          "turret": ""
-        },
-        {
-          "x": -37.5,
-          "y": -152.5,
-          "turret": ""
-        },
-        {
-          "x": 37.5,
-          "y": -152.5,
-          "turret": ""
-        },
-        {
-          "x": -45,
-          "y": -27.5,
-          "turret": ""
-        },
-        {
-          "x": 45,
-          "y": -27.5,
-          "turret": ""
-        },
-        {
-          "x": -85.5,
-          "y": 128,
-          "turret": ""
-        },
-        {
-          "x": 85.5,
-          "y": 128,
-          "turret": ""
-        }
-      ],
-      "bays": [
-        {
-          "type": "Fighter",
-          "x": -93.5,
-          "y": -61,
-          "launch effect": "korath internal"
-        },
-        {
-          "type": "Fighter",
-          "x": 93.5,
-          "y": -61,
-          "launch effect": "korath internal"
-        },
-        {
-          "type": "Fighter",
-          "x": -84,
-          "y": 174,
-          "launch effect": "korath internal"
-        },
-        {
-          "type": "Fighter",
-          "x": 84,
-          "y": 174,
-          "launch effect": "korath internal"
-        }
-      ],
-      "sprite": "ship/dredger",
-      "thumbnail": "thumbnail/dredger",
-      "administrative cost": "9",
-      "attributes": {
-        "category": "Utility",
-        "cost": 29370000,
-        "shields": 32500,
-        "hull": 16500,
-        "required crew": 137,
-        "bunks": 449,
-        "mass": 3657,
-        "drag": 32.5,
-        "heat dissipation": 0.24,
-        "fuel capacity": 900,
-        "cargo space": 555,
-        "outfit space": 515,
-        "weapon capacity": 276,
-        "engine capacity": 206,
-        "weapon": {
-          "blast radius": 300,
-          "shield damage": 4600,
-          "hull damage": 2300,
-          "hit force": 5900
-        }
-      },
-      "tiny explosion": "120",
-      "small explosion": "60",
-      "medium explosion": "70",
-      "large explosion": "50",
-      "huge explosion": "15",
-      "final explode": "\"final explosion large\"",
-      "description": "After the Korath were exiled from their homelands, efficient resource collection became a priority. World-ships were too precious to risk on dangerous forays, and raiders lacked the cargo capacity. The Rano'erek-class Asteroid Dredging Ship, named for a respected civilian politician and economist, was born as an answer to this problem. \tFeaturing an abundance of cargo and passenger space in addition to their formidable defensive armament, these bulky ships can also offer potent support for frontline Palavrets.",
-      "variant": "Rano'erek (Ground Assault)",
       "baseShip": "Rano'erek"
     },
     {
@@ -40903,8 +40785,8 @@
         "cost": 22895000,
         "shields": 29500,
         "hull": 11000,
-        "required crew": 157,
-        "bunks": 250,
+        "required crew": 78,
+        "bunks": 128,
         "mass": 2228,
         "drag": 25.5,
         "heat dissipation": 0.36,
@@ -42592,7 +42474,6 @@
         "cloaked shield permeability": 1,
         "cloaking energy": 4,
         "cloaking fuel": 0.075,
-        "cloaked communication": 1,
         "atmosphere scan": 100,
         "outfit scan power": 12,
         "outfit scan efficiency": 12,
@@ -42619,7 +42500,8 @@
           "shield damage": 100,
           "hull damage": 150,
           "hit force": 250
-        }
+        },
+        "description": "\"cloaked communication\""
       },
       "tiny explosion": "30",
       "small explosion": "20",
@@ -42722,7 +42604,6 @@
         "cloaked shield permeability": 1,
         "cloaking energy": 4,
         "cloaking fuel": 0.075,
-        "cloaked communication": 1,
         "gaslining": 1,
         "outfit scan power": 18,
         "outfit scan efficiency": 22,
@@ -42735,7 +42616,8 @@
           "shield damage": 2400,
           "hull damage": 1200,
           "hit force": 3000
-        }
+        },
+        "description": "\"cloaked communication\""
       },
       "leak": "50 50",
       "flame": "50 80",
@@ -43908,8 +43790,7 @@
       "mass": 5,
       "outfit space": 15,
       "cargo space": -20,
-      "unplunderable": 1,
-      "description": "A mass expansion allows you to sacrifice some cargo space in order to make room for more outfits, in situations where you need just a bit more space to install a particular system. It does not increase your weapon or engine space unfortunately."
+      "description": "unplunderable"
     },
     {
       "name": "Cruiser License",
@@ -44365,8 +44246,7 @@
       "thumbnail": "outfit/korath rifle",
       "capture attack": 1.6,
       "capture defense": 2.4,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "This rifle is commonplace among the Korath, predating the creation of the Repeater by at least two centuries. As it uses superheated plasma instead of lasers, the rifle is slow to fire and can sometimes burn its user's hands if they aren't careful. It makes up for these setbacks by guaranteeing that those hit won't live long enough to fire back."
     },
     {
@@ -44397,8 +44277,7 @@
       "category": "Hand to Hand",
       "thumbnail": "outfit/quarg countermeasures",
       "capture defense": 24,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "Quarg ships are outfitted with special systems for repelling boarders. Because no one wants to be caught by the Quarg with stolen technology, these systems are pretty much worthless on the open market."
     },
     {
@@ -44467,7 +44346,6 @@
       "slowing protection": 0.5,
       "corrosion protection": 0.5,
       "multimodal armor": -1,
-      "unplunderable": 1,
       "description": "\tThis configuration is designed for exploring hazardous areas, substantially increasing the armor's ability to resist engine-dampening effects and long-term degradation."
     },
     {
@@ -44622,7 +44500,8 @@
       "solar heat": 9,
       "drag": 3,
       "weapon": {
-        "hardpoint sprite": "hardpoint/plasmadyne scoop"
+        "hardpoint sprite": "hardpoint/plasmadyne scoop",
+        "decorative": 1
       },
       "description": "\tThis magnetic field spans a range far larger than what can be generated by any physical loop of wire of reasonable size, while also sparing a starship from carrying an enormous mass of superconducting wire. It does require a rather large amount of power to function, however, and the interaction with the plasma of the interplanetary medium causes a significant amount of drag."
     },
@@ -45082,8 +44961,7 @@
       "thumbnail": "outfit/optical laser rifle",
       "capture attack": 0.9,
       "capture defense": 1.8,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "\tBoth the aiming scope and laser aperture share the same focusing mirror, eliminating scope parallax and allowing auto-focusing optics to easily aim the beam at anything the user can see in the scope."
     },
     {
@@ -45095,9 +44973,7 @@
       "thumbnail": "outfit/trefoil board",
       "capture attack": 0.3,
       "capture defense": 0.9,
-      "unique": 1,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "\tYou suppose the dense wood would make an adequate blunt weapon in a pinch, though it would be a shame to damage such a fine piece in something so crass as melee combat."
     },
     {
@@ -45105,8 +44981,7 @@
       "thumbnail": "outfit/void sprite parts",
       "capture attack": 30,
       "capture defense": 60,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "This mysterious radioactive tumor, while benign, has grown unnaturally in the center of your chest, creating a glowing dragonfly-shaped patch in the middle of your sternum. Enemies panic and flee at the sight of it, but only when possession of a disabled starship is contested. Also, you really shouldn't be able to see this 'outfit.'"
     },
     {
@@ -45118,8 +44993,7 @@
       "thumbnail": "outfit/unknown",
       "capture attack": 3,
       "capture defense": 6,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "A purely ceremonial weapon, this sleek shortspear is made from a continuous piece of adamantine, or nanodiamond. While not particularly useful in the realities of modern ranged combat, it certainly looks impressive."
     },
     {
@@ -45588,7 +45462,6 @@
       "outfit space": -30,
       "weapon capacity": -30,
       "gun ports": -1,
-      "unplunderable": 1,
       "weapon": {
         "inaccuracy": 20,
         "velocity": 13,
@@ -45615,8 +45488,6 @@
       "thumbnail": "outfit/pollen particle",
       "flotsam sprite": "effect/flotsam pollen particle",
       "mass": 0.3,
-      "installable": -1,
-      "minable": 1,
       "flotsam chance": 0.6,
       "description": "\tAchoo!"
     },
@@ -45627,8 +45498,6 @@
       "thumbnail": "outfit/jamfruit pod",
       "flotsam sprite": "effect/flotsam jamfruit pod",
       "mass": 0.3,
-      "installable": -1,
-      "minable": 1,
       "flotsam chance": 0.3,
       "description": "Closer to a berry than a fruit, this tart prize of a Windjammer tree is not only delicious, but is rich in nutrients. It can be refined to extract a variety of useful medicinal compounds, giving it value both as a delicacy and as a remedy."
     },
@@ -45860,8 +45729,7 @@
       "thumbnail": "outfit/lasher pistol",
       "capture attack": 1.1,
       "capture defense": 2.8,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "During their wars with the Korath, it was not uncommon for Bunrodean vessels to be boarded by Korath raiders looking for technology and supplies to steal. As such, effective small arms weapons became an essential part of every Bunrodean crew that may need to fight off any boarding parties."
     },
     {
@@ -46574,7 +46442,6 @@
       "thumbnail": "outfit/outskirts gauger",
       "mass": 8,
       "outfit space": -8,
-      "unique": 1,
       "tactical scan power": 169,
       "energy consumption": 0.2,
       "description": "\tConstantly running its calculations about every little thing it detects within its impressive range, the gauger needs a steady supply of energy to function."
@@ -46711,8 +46578,7 @@
       "thumbnail": "outfit/enforcer confrontation gear",
       "capture attack": 3.1,
       "capture defense": 4.9,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "The peak of Heliarch combat engineering, this weapon uses condensed blasts of energy to dispatch any who dare threaten the safety of the Coalition."
     },
     {
@@ -46727,8 +46593,7 @@
       "thumbnail": "outfit/enforcer riot staff",
       "capture attack": 2,
       "capture defense": 3.5,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "Made to deal with the occasional dissidents that pop up around Coalition space in a non-lethal manner, these weapons see minimal use in shipbound combat, but are carried anyway in the event a dissident gets aboard."
     },
     {
@@ -46744,7 +46609,6 @@
       "mass": 1,
       "outfit space": -1,
       "capture defense": 19,
-      "unplunderable": 1,
       "description": "\tThe only downside is the relatively tedious process of registering every member of the crew with the turrets' systems, so that it can recognize and avoid firing at allies during boarding encounters."
     },
     {
@@ -46756,8 +46620,7 @@
       "thumbnail": "outfit/anti-materiel gun",
       "capture attack": 3.4,
       "capture defense": 1.9,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "Easy to use and relatively cheap to manufacture, these weapons were born by refurbishing the Heliarchs' favored arms, with the new barrel shaping the energy into deadly blasts that make short work of even the toughest body armor."
     },
     {
@@ -46782,7 +46645,6 @@
       "series": "Non-Functional Unique",
       "index": 11,
       "thumbnail": "outfit/beyond the hyperdrive",
-      "unique": 1,
       "description": "\tThe story follows a human captain who steals a jump drive from the Quarg and travels beyond the hyperlanes, learning new things about the aliens of the galaxy."
     },
     {
@@ -48284,7 +48146,6 @@
       "outfit space": -10,
       "weapon capacity": -10,
       "gun ports": -1,
-      "unplunderable": 1,
       "weapon": {
         "hit effect": "bludgeon impact",
         "inaccuracy": 360,
@@ -48309,8 +48170,7 @@
       "thumbnail": "outfit/savagery pike",
       "capture attack": 0.9,
       "capture defense": 0.9,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "This is a ceremonial spear-like weapon presented to Vi warriors when they officially become part of the military. On the forward end are several long, sharp pikes that can easily pierce enemies, and on the rear end is a built-in cannon that can fire up to two explosive rounds. The cannon rounds are rarely used by the Vi unless they deem it absolutely necessary to defeat their foe or deal with unanticipated outside factors."
     },
     {
@@ -48326,7 +48186,6 @@
       "mass": 3,
       "outfit space": -3,
       "capture defense": 3.7,
-      "unplunderable": 1,
       "description": "Miniaturizing ship-to-ship cannons and haphazardly shoving them into small makeshift barricades isn't exactly the safest way to install boarding defenses. Despite this, the hard-armored hulls of larger Gegno warships prove resilient enough to field Irate Carronades. Anyone, or anything, that unknowingly approaches a corridor where one is installed will likely become a new paint layer on the nearby walls."
     },
     {
@@ -48341,8 +48200,7 @@
       "thumbnail": "outfit/plasmasickle",
       "capture attack": 0.7,
       "capture defense": 0.6,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "Plasmasickles are weapons specialized for close-quarters combat. Incorporating the Scin's recently developed plasma technology, the blade is heated to high temperatures, enabling it to slice through tough targets. Only select groups of Scin crew are equipped with these, but they are trained well enough to use them effectively."
     },
     {
@@ -48358,8 +48216,7 @@
       "thumbnail": "outfit/plasma grenades",
       "capture attack": 1.9,
       "capture defense": 1.2,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "With development of more plasma-based weaponry, the Scin invented their own type of grenades using plasma to create powerful explosions. They are effective at clearing out large groups of enemies and are less of a hazard than unpredictable fragmentation grenades, allowing them to be a bit more reliable for defensive use. These grenades are kept in odd magnetic storage devices that prevent them from accidentally detonating - except on rare occasions."
     },
     {
@@ -48435,7 +48292,6 @@
       "thumbnail": "outfit/holovid zone",
       "mass": 20,
       "outfit space": -20,
-      "unplunderable": 1,
       "holographic entertainment": 1,
       "energy consumption": 0.5,
       "heat generation": 1,
@@ -49241,8 +49097,7 @@
       "thumbnail": "outfit/hai rifle",
       "capture attack": 0.7,
       "capture defense": 1,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "The Pulse Rifle was first developed by the Hai to help protect their ships from boarders during the Korath raids. While it has since been adapted to more effectively incapacitate its target, if several bolts land in quick succession, the accumulated charge has a lethal effect on most species' nervous systems."
     },
     {
@@ -49252,7 +49107,6 @@
       "index": 30,
       "thumbnail": "outfit/crystal pendant",
       "quantum keystone": 1,
-      "unique": 1,
       "description": "\tIt comes with a finely crafted lit shadowbox so it can be installed and displayed with pride. A trio of mounting brackets - miniatures of those used on Quantum Keystones - provide a secure anchor to keep the pendant safe."
     },
     {
@@ -49263,8 +49117,6 @@
       "thumbnail": "outfit/harvested aluminum",
       "flotsam sprite": "effect/flotsam aluminum",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "Lightweight and rust resistant, aluminum is often used for the hulls of civilian spacecraft that do not need to be able to stand up to prolonged weapons fire."
     },
     {
@@ -49275,8 +49127,6 @@
       "thumbnail": "outfit/harvested copper",
       "flotsam sprite": "effect/flotsam copper",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "In its pure form, copper is valued mostly for its high thermal and electrical conductivity. But, it is also used in small quantities in a wide variety of alloys."
     },
     {
@@ -49287,8 +49137,6 @@
       "thumbnail": "outfit/harvested gold",
       "flotsam sprite": "effect/flotsam gold",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "Useful for its high electrical conductivity and prized for its beauty and luxury status, gold can always find a well-paying market."
     },
     {
@@ -49299,8 +49147,6 @@
       "thumbnail": "outfit/harvested iron",
       "flotsam sprite": "effect/flotsam iron",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "Although it is one of the most common metals, iron is also one of the most useful."
     },
     {
@@ -49311,8 +49157,6 @@
       "thumbnail": "outfit/harvested lead",
       "flotsam sprite": "effect/flotsam lead",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "As one of the densest non-radioactive elements, lead has been the material of choice for bullets ever since the invention of firearms. Its other uses are limited by regulations for preventing lead poisoning."
     },
     {
@@ -49323,8 +49167,6 @@
       "thumbnail": "outfit/harvested neodymium",
       "flotsam sprite": "effect/flotsam neodymium",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "One of the most abundant of the rare earth elements, neodymium is used to make strongly magnetic alloys for use in engines and generators."
     },
     {
@@ -49335,8 +49177,6 @@
       "thumbnail": "outfit/harvested platinum",
       "flotsam sprite": "effect/flotsam platinum",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "As rare as gold and even more valuable, platinum has many industrial uses because it resists oxidation even when heated to high temperatures."
     },
     {
@@ -49347,8 +49187,6 @@
       "thumbnail": "outfit/harvested silicon",
       "flotsam sprite": "effect/flotsam silicon",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "Silicon in its pure form is used for electronics and semiconductors. It is a very common element and easy to harvest."
     },
     {
@@ -49359,8 +49197,6 @@
       "thumbnail": "outfit/harvested silver",
       "flotsam sprite": "effect/flotsam silver",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "Although not as pricey as gold, silver is used not just in jewelry but in electronics, disinfectants, and high-quality mirrors, and as a chemical catalyst."
     },
     {
@@ -49371,8 +49207,6 @@
       "thumbnail": "outfit/harvested titanium",
       "flotsam sprite": "effect/flotsam titanium",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "Strong, lightweight, and resistant to corrosion, titanium is one of the chief metals used for starship hulls and structural members."
     },
     {
@@ -49383,8 +49217,6 @@
       "thumbnail": "outfit/harvested tungsten",
       "flotsam sprite": "effect/flotsam tungsten",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "Tungsten has many industrial uses due to its high melting point and its strength."
     },
     {
@@ -49395,8 +49227,6 @@
       "thumbnail": "outfit/harvested uranium",
       "flotsam sprite": "effect/flotsam uranium",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "Uranium is best known for its use in the nuclear reactors that power large starships. Its most stable isotope U-238 is also used for ultra-strong hull plating and for armor-piercing projectiles."
     },
     {
@@ -49407,8 +49237,6 @@
       "thumbnail": "outfit/harvested yottrite",
       "flotsam sprite": "effect/flotsam yottrite",
       "mass": 3.14,
-      "installable": -1,
-      "minable": 1,
       "description": "An extraordinarily rare crystalline formation, forged over tens of thousands of years in the molecular clouds around supernova remnants. Although less advanced species can potentially harvest it, very few civilizations other than the Quarg have developed the technology needed to incorporate yottrite in an alloy."
     },
     {
@@ -49419,8 +49247,6 @@
       "thumbnail": "outfit/harvested silicon",
       "flotsam sprite": "effect/flotsam silicon",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "'Void Orchid' is the generic term for a variety of strange, plant-like organisms that live primarily on asteroids. Due to the way they concentrate minerals from their host asteroid, they are valued both as scientific curiosities as well as for their mineral content."
     },
     {
@@ -49431,8 +49257,6 @@
       "thumbnail": "outfit/voidfish",
       "flotsam sprite": "effect/flotsam voidfish",
       "mass": 1,
-      "installable": -1,
-      "minable": 1,
       "description": "These are a collection of numerous species of voidborne fish harvested in a perhaps unconventional manner. Despite being both flash-boiled and freeze-dried, they are surprisingly appetizing, and equally nourishing."
     },
     {
@@ -49443,8 +49267,6 @@
       "thumbnail": "outfit/integral wood",
       "flotsam sprite": "effect/flotsam integral wood",
       "mass": 0.3,
-      "installable": -1,
-      "minable": 1,
       "description": "\tSome claim it would even be the material of choice for a wooden starship, as ridiculous as the idea would be."
     },
     {
@@ -50260,7 +50082,7 @@
       "outfit space": -20,
       "jump speed": 0.2,
       "jump fuel": 100,
-      "hyperdrive": 1,
+      "jump duration": 100,
       "description": "\tThey say that fewer than a dozen human beings alive today understand the inner workings of the hyperdrive."
     },
     {
@@ -50274,7 +50096,7 @@
       "outfit space": -30,
       "scram drive": 0.2,
       "jump fuel": 150,
-      "hyperdrive": 1,
+      "jump duration": 100,
       "description": "A scram drive is a specially designed hyperdrive that works even if your ship is traveling at a much higher speed, at the expense of using more fuel. If you are being pursued by pirates (or just want to get somewhere in a hurry) that extra bit of speed can make a big difference."
     },
     {
@@ -50288,7 +50110,8 @@
       "outfit space": -20,
       "jump speed": 0.3,
       "jump fuel": 200,
-      "jump drive": 1,
+      "jump duration": 100,
+      "\"jump": "drive\"",
       "description": "The workings of the jump drive are a total mystery. The best that human scientists have been able to find out is that this device is a containment field for matter in a state that cannot normally exist in this universe; if the drive is opened up, the field collapses and its contents disappear. Therefore, even though a few jump drives have been captured over the years, it has so far proved impossible to reverse engineer them."
     },
     {
@@ -50383,8 +50206,6 @@
       "cloaking fuel": 0.2,
       "cloaked regen multiplier": -1,
       "cloaked repair multiplier": -1,
-      "unique": 1,
-      "unplunderable": 1,
       "description": "You're sure the cloaking device is here somewhere, but you can't see it."
     },
     {
@@ -50399,7 +50220,6 @@
       "cargo space": -20,
       "cooling inefficiency": 1,
       "heat dissipation": -0.0065,
-      "unplunderable": 1,
       "description": "\tUnfortunately, rearranging the interior of your ship in such a fundamental way tends to interfere with its cooling systems."
     },
     {
@@ -50412,7 +50232,6 @@
       "mass": 5,
       "cargo space": 15,
       "outfit space": -20,
-      "unplunderable": 1,
       "description": "If being able to carry more cargo is more important to you than having advanced weapons or other systems, a cargo expansion will significantly increase the size of your cargo hold."
     },
     {
@@ -50425,7 +50244,6 @@
       "mass": 5,
       "bunks": 4,
       "outfit space": -20,
-      "unplunderable": 1,
       "description": "If you really want to make space for a few more passengers (or crew members, if you're trying to capture other ships), you can expand the living space of your ship into the area usually reserved for outfits."
     },
     {
@@ -50438,7 +50256,6 @@
       "mass": 3,
       "bunks": 2,
       "outfit space": -12,
-      "unplunderable": 1,
       "description": "Captains who do not care particularly much about the comfort of their passengers or crew can usually find a way to shove a bunk bed in behind the power generator or to hang a few hammocks from the engines as a makeshift way to make space for more people."
     },
     {
@@ -50450,7 +50267,6 @@
       "thumbnail": "outfit/brig",
       "mass": 3,
       "outfit space": -3,
-      "unplunderable": 1,
       "description": "With the addition of some reinforced doors, locks, and security systems, any ship's passenger compartment can be turned into a brig. This makes it suitable for transporting criminals and prisoners, or participating in the highly illegal galactic slave trade. These cells are often found on ships owned by bounty hunters, pirates, and of course, the Republic's interstellar law enforcement."
     },
     {
@@ -50464,7 +50280,6 @@
       "mass": 10,
       "outfit space": -10,
       "required crew": 2,
-      "unplunderable": 1,
       "description": "Most deep space voyages involve a certain amount of passenger discomfort. With the addition of a few extra fresh water tanks, private bathrooms, wooden fixtures, and some hospitality staff, any ship can be made attractive to a significantly higher - and better paying - class of passenger."
     },
     {
@@ -50500,8 +50315,7 @@
       "thumbnail": "outfit/laser rifle",
       "capture attack": 0.6,
       "capture defense": 0.8,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "A laser rifle is a step up from the sidearms that crew members typically carry for defense against pirates: more powerful, and more accurate as well. For each of these rifles that one of your crew is wielding, your odds of capturing another ship or defending your own ship from boarders are increased substantially."
     },
     {
@@ -50514,8 +50328,7 @@
       "thumbnail": "outfit/fragmentation grenades",
       "capture attack": 1.3,
       "capture defense": 0.3,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "Fragmentation grenades are an only marginally legal weapon for hand-to-hand combat when boarding a ship, useful for flushing out defenders who are hunkered down in defensible choke points inside their own ship. They are much less useful as a defensive weapon, but still better than nothing."
     },
     {
@@ -50528,7 +50341,6 @@
       "mass": 2,
       "outfit space": -2,
       "capture defense": 3.4,
-      "unplunderable": 1,
       "description": "This is a specially designed barricade, which can be installed in the hallways of your ship as a powerful defense against anyone who boards you in an attempt to take over your ship."
     },
     {
@@ -50543,8 +50355,7 @@
       "capture defense": 0.8,
       "scan brightness": 1,
       "illegal": 1000000,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "This is a highly illegal weapon for hand-to-hand combat when boarding an enemy ship. Because chemical weapons are banned by interstellar law, you can be severely fined for getting caught in possession of nerve gas canisters. But, they do clear out an enemy ship quicker than just about anything else..."
     },
     {
@@ -50555,9 +50366,7 @@
       "cost": 50,
       "thumbnail": "outfit/mug",
       "capture attack": 0.1,
-      "unique": 1,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "You can throw it in a pinch, you guess."
     },
     {
@@ -50569,9 +50378,7 @@
       "cost": 25,
       "thumbnail": "outfit/unknown",
       "capture attack": 0.2,
-      "unique": 1,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "\tThe miniature repulsor installed on the bottom makes this glass a bit heavier than other cups, so if the time ever comes that you need to knock someone else out with a drinking vessel, you suspect this one will be marginally more effective than anything else you've got."
     },
     {
@@ -50583,9 +50390,7 @@
       "thumbnail": "outfit/sword",
       "capture attack": 1.4,
       "capture defense": 1,
-      "unplunderable": 1,
-      "unique": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "While swords are seen today as being old curios and commemorative objects, rendered useless when gunpowder became dominant on the battlefield thousands of years ago, this sword is unlike any you have seen before. Despite how heavy it looks, it is remarkably light, and there are inscriptions on the blade itself that don't appear to be in any human language."
     },
     {
@@ -50595,8 +50400,7 @@
       "index": 10,
       "display name": "\"Puny\"",
       "thumbnail": "outfit/collar",
-      "unique": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "\tHer history matches with Pookie's, but Pookie's owner claimed that Puny was not hers. Puny is also vastly less urine-prone; you suspect that the race organizers may have toilet-trained her."
     },
     {
@@ -50606,8 +50410,7 @@
       "index": 20,
       "thumbnail": "outfit/skadetear",
       "cooling": 4,
-      "unique": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "A strange glowing stone gifted to you by the Skadenga. It lacks any power source, yet is quite cold."
     },
     {
@@ -50618,8 +50421,7 @@
       "thumbnail": "outfit/surtrblood",
       "energy generation": 2,
       "heat generation": 4,
-      "unique": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "A strange glowing stone gifted to you by Ildico Drifa. It hums with energy and heat."
     },
     {
@@ -50628,7 +50430,7 @@
       "cost": 1000,
       "thumbnail": "outfit/map",
       "map": 12,
-      "map minables": 1,
+      "\"map": "minables\"",
       "description": "This data chip contains complete information on the twelve star systems closest to this one: planets, ports, governments, trade prices, available services, etc. You can get all the same information just by exploring those systems yourself, but having a map can save you from making wrong turns if you are trying to travel through new territory to reach a certain system quickly."
     },
     {
@@ -52881,8 +52683,7 @@
       },
       "capture attack": 0.55,
       "capture defense": 1.5,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "When it comes to close combat, the Incipias are formidable opponents. This brutal weapon may not be the best to invade another ship with, but when it comes to defending, it quite literally shreds enemies."
     },
     {
@@ -52937,7 +52738,6 @@
       "outfit space": -23,
       "weapon capacity": -23,
       "gun ports": -1,
-      "unplunderable": 1,
       "weapon": {
         "sprite": "projectile/aberrant spike",
         "spriteData": {
@@ -52987,7 +52787,6 @@
       "weapon capacity": -31,
       "flotsam chance": 0.1,
       "gun ports": -1,
-      "unplunderable": 1,
       "weapon": {
         "sprite": "projectile/nucleolysis",
         "spriteData": {
@@ -53021,7 +52820,6 @@
       "outfit space": -40,
       "weapon capacity": -40,
       "flotsam chance": 0.1,
-      "unplunderable": 1,
       "turret mounts": -1,
       "weapon": {
         "hit effect": "quarg anti-missile",
@@ -53047,7 +52845,6 @@
       "shield generation": 3,
       "shield energy": 6,
       "flotsam chance": 0.05,
-      "unplunderable": 1,
       "description": "This emitter produces no detectable fields of any kind, but a shield springs into existence whenever any danger comes near."
     },
     {
@@ -53063,7 +52860,6 @@
       "energy generation": 2.8,
       "heat generation": 4.9,
       "flotsam chance": 0.05,
-      "unplunderable": 1,
       "description": "This strange device seems to be partially organic in nature, slowly leaking antiprotons through a constantly-regrowing spongelike structure to release energy. The amount of power produced is inconsistent with the amount of matter and antimatter annihilated, generating more energy than should be possible."
     },
     {
@@ -53079,7 +52875,6 @@
       "heat generation": 0.4,
       "drag": 0.04,
       "inertia reduction": 0.01,
-      "unplunderable": 1,
       "description": "Found with widely varying properties in different mechanisms of an Aberration, this mass of glassy, fleshy material is characterized by the very difficulty of classifying its composition. Webs of anomalous material embedded in the mass seem not to be composed of atomic matter as the Avgi know it, but by something entirely different, which resists any attempts to probe its makeup. This is thought to enable many of the Aberrants' more baffling abilities, for lack of any other explanation."
     },
     {
@@ -53295,7 +53090,8 @@
       "outfit space": -20,
       "jump speed": 0.2,
       "jump fuel": 200,
-      "jump drive": 1,
+      "jump duration": 100,
+      "\"jump": "drive\"",
       "asteroid mount jd": -1,
       "jump effect": "jump drive 15",
       "description": "Whatever the mechanism that hides beneath the translucent orb may be, it functions similarly to a jump drive, bridging different parts of the universe together for the cost of merely 200 units of fuel."
@@ -53311,7 +53107,7 @@
       "jump speed": 10,
       "jump fuel": 200,
       "jump range": 48,
-      "jump drive": 1,
+      "\"jump": "drive\"",
       "asteroid mount jd": -1,
       "jump effect": "jump drive 15",
       "description": "Whatever the mechanism that hides beneath the translucent orb may be, it functions similarly to a jump drive, bridging different parts of the universe together for the cost of merely 200 units of fuel."
@@ -53796,8 +53592,7 @@
       "thumbnail": "outfit/ka'het taser",
       "capture attack": 1.3,
       "capture defense": 8.5,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "A weapon of curious design, clearly not built with human hands in mind. Its short range makes it effective only for defending against enemy boarders, using the knowledge of your ship's architecture to your advantage."
     },
     {
@@ -54017,8 +53812,7 @@
       "bunks": 1,
       "required crew": 1,
       "automaton": -1,
-      "unplunderable": 1,
-      "description": "In response to occasional raids by the robotic war machines left behind after their recent conflict, the Kor Efret have developed this minimal, spartan Command Center that can be installed in a captured robotic ship to allow a pilot to override the AI and interface with the ship's controls. The Command Center only provides a single bunk for the captain, so more bunks may be necessary if the ship has turrets or other systems that require crew."
+      "description": "unplunderable"
     },
     {
       "name": "Reasoning Node",
@@ -54605,8 +54399,7 @@
       "thumbnail": "outfit/korath rifle",
       "capture attack": 1.6,
       "capture defense": 2.4,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "This rifle is commonplace among the Korath, predating the creation of the ship-scale Thermal Repeater by at least two centuries. As it uses superheated plasma instead of lasers, the rifle is slow to fire and can sometimes burn its user's hands if they aren't careful. It makes up for these setbacks by guaranteeing that those hit won't live long enough to fire back."
     },
     {
@@ -54622,8 +54415,7 @@
       "illegal": 10000000,
       "energy consumption": 0.01,
       "heat generation": 0.1,
-      "unplunderable": 1,
-      "description": "This insidious trap awaits anyone foolish enough to attempt to capture Korath World-Ships. Intruders are trapped before this airlock, ahead of which a cloud of microbots programmed to break down organic matter into nutrigel is released. The resulting gel then drains into the vat below while the robots are recalled.",
+      "description": "unplunderable",
       "escape,": "possession of these airlocks may result in heavy fines."
     },
     {
@@ -55447,7 +55239,6 @@
       "required crew": 20,
       "gun ports": -1,
       "spinal mount": -1,
-      "unplunderable": 1,
       "weapon": {
         "hardpoint sprite": "hardpoint/factory/microbot factory",
         "hit effect": "shunt-strike hit",
@@ -55557,7 +55348,6 @@
       "outfit space": -2,
       "gun ports": -1,
       "crystal projector": -1,
-      "unique": 1,
       "weapon": {
         "hardpoint sprite": "hardpoint/shooting star flare/ss-rays"
       },
@@ -55572,7 +55362,6 @@
       "outfit space": -3,
       "turret mounts": -1,
       "spinal mount": -1,
-      "unique": 1,
       "weapon": {
         "turret turn": 6,
         "velocity": 250,
@@ -55592,7 +55381,6 @@
       "outfit space": -1,
       "turret mounts": -1,
       "shooting star": -1,
-      "unique": 1,
       "core crystal": 1,
       "weapon": {
         "sound": "crunch",
@@ -55615,7 +55403,6 @@
       "outfit space": -1,
       "turret mounts": -1,
       "shooting star": -1,
-      "unique": 1,
       "core crystal": 1,
       "weapon": {
         "sound": "crunch",
@@ -55638,7 +55425,6 @@
       "thumbnail": "outfit/rock 1",
       "mass": 1,
       "outfit space": -1,
-      "unique": 1,
       "quantum keystone": 1,
       "description": "Although in appearance it may look somewhat similar to a tree, you don't know how it is supposed to resemble a skeleton. You aren't sure you want to find out either."
     },
@@ -55834,7 +55620,6 @@
       "outfit space": -67,
       "weapon capacity": -67,
       "turret mounts": -1,
-      "unique": 1,
       "weapon": {
         "hardpoint sprite": "hardpoint/t3 anti missile",
         "fire effect": "tier 3 anti-missile fire",
@@ -55859,7 +55644,6 @@
       "outfit space": -83,
       "weapon capacity": -83,
       "turret mounts": -1,
-      "unique": 1,
       "weapon": {
         "hardpoint sprite": "hardpoint/pug gridfire turret",
         "fire effect": "gridfire fire",
@@ -55993,8 +55777,7 @@
       "cost": 100000,
       "thumbnail": "outfit/pug biodefenses",
       "capture defense": 100,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "This semi-organic defense system is designed to release a highly lethal bioengineered virus capable of rapidly infecting any foreign entities present on the ship that it is installed on while leaving the crew of the ship unharmed. The virus, when combined with the defense system itself, is highly accurate at automatically determining friend from foe."
     },
     {
@@ -56007,8 +55790,7 @@
       "thumbnail": "outfit/pug staff",
       "capture attack": 2.3,
       "capture defense": 2.3,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "Though designed for planetary population control, the peacekeeping staff also works exceptionally well for ship defense. The staff emits a short-ranged beam that incapacitates anyone it touches by causing them to enter a euphoric and hallucinogenic state, wandering off to somewhere where they won't cause any trouble. Coming down from the state of euphoria is never pleasant."
     },
     {
@@ -56481,8 +56263,7 @@
       "index": 91010,
       "thumbnail": "outfit/quarg countermeasures",
       "capture defense": 36,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "With an abundance of caution regarding the potential theft and misuse of their technology, Quarg ships are outfitted with special systems for repelling boarders in a manner that could be considered overkill. Because no one wants to be caught by the Quarg with stolen technology, these systems are pretty much worthless on the open market."
     },
     {
@@ -56884,7 +56665,6 @@
       "weapon capacity": -200,
       "gun ports": -1,
       "spinal mount": -1,
-      "unplunderable": 1,
       "weapon": {
         "sprite": "projectile/ember tear/ember tear",
         "spriteData": {
@@ -57012,9 +56792,7 @@
       "thumbnail": "outfit/android",
       "required crew": -1,
       "energy consumption": 0.01,
-      "unique": 1,
-      "unplunderable": 1,
-      "description": "\tDespite this, some captains commissioned these directly from their inventor, effectively replacing one of their crew members with a robotic counterpart. These captains found that androids possessed sufficient capabilities to perform most work, but lacked the capability to captain a ship or take part in boarding actions."
+      "description": "unplunderable"
     },
     {
       "name": "Research Laboratory",
@@ -57033,7 +56811,6 @@
       "cargo scan efficiency": 6,
       "atmosphere scan": 100,
       "required crew": 1,
-      "unplunderable": 1,
       "description": "\tWhile planetbound scientists might consider it little more than a closet packed with scanners and equipment, to the Remnant it is a base of operations used to investigate alien and stellar phenomena on-site. For captains, having advanced equipment to support their sensor suites as well as a trained scientist to serve in their crew amount to a strong benefit."
     },
     {
@@ -57270,8 +57047,7 @@
       "thumbnail": "outfit/remnant rifle",
       "capture attack": 1.2,
       "capture defense": 1.8,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "The Tuning Rifle uses sound waves to destabilize the weaker internal tissue of many races and liquefies them."
     },
     {
@@ -57287,9 +57063,7 @@
       "capture attack": 20,
       "capture defense": 20,
       "energy consumption": 0.017,
-      "unique": 1,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "\tWhen fired, the Void Rifle emits a beam that has a strong paralyzing effect on the nervous system. With an area of effect that penetrates walls and other solid objects, it is an incredibly effective weapon."
     },
     {
@@ -57304,8 +57078,6 @@
       "mass": 1,
       "outfit space": -1,
       "flotsam chance": 0.5,
-      "installable": -1,
-      "unique": 1,
       "description": "\tThis could have been very valuable to someone who knew what they were doing, if it had been handled properly. Instead, it is worth little more than the value of the compounds contained within."
     },
     {
@@ -57432,7 +57204,6 @@
       "thumbnail": "outfit/small embattery",
       "mass": 14,
       "outfit space": -14,
-      "unique": 1,
       "shield generation": 0.14,
       "shield energy": 0.14,
       "shield heat": 0.14,
@@ -57450,7 +57221,6 @@
       "thumbnail": "outfit/embattery",
       "mass": 150,
       "outfit space": -150,
-      "unique": 1,
       "shield generation": 0.8,
       "shield energy": 0.8,
       "shield heat": 0.8,
@@ -57467,7 +57237,6 @@
       "thumbnail": "outfit/small sheragi cooling",
       "mass": 8,
       "outfit space": -8,
-      "unique": 1,
       "cooling": 9,
       "active cooling": 17,
       "cooling energy": 3.1,
@@ -57482,7 +57251,6 @@
       "thumbnail": "outfit/sheragicooling",
       "mass": 40,
       "outfit space": -40,
-      "unique": 1,
       "cooling": 24,
       "active cooling": 128,
       "cooling energy": 16.2,
@@ -57499,7 +57267,6 @@
       "mass": 71,
       "outfit space": -71,
       "engine capacity": -38,
-      "unique": 1,
       "energy generation": 5.2,
       "heat generation": 19.4,
       "thrust": 26.7,
@@ -57524,10 +57291,9 @@
       "mass": 480,
       "outfit space": -480,
       "engine capacity": -230,
-      "unique": 1,
       "jump fuel": 100,
+      "jump duration": 100,
       "jump speed": 0.2,
-      "hyperdrive": 1,
       "energy generation": 54,
       "heat generation": 156,
       "turn": 3744,
@@ -57545,7 +57311,6 @@
       "steering flare sound": "atomic medium",
       "reverse flare sprite": "effect/fusionflare",
       "reverse flare sound": "atomic large",
-      "unplunderable": 1,
       "description": "The Sheragi engines are much more than simple tubes spewing fire; they are a collection of interdependent devices, providing increased efficiency at the cost of modularity. These include a hyperdrive, an enormous fusion reactor, and the most powerful plasma engines you've ever seen. It's all examples of relatively simple technology, but they have been refined and taken to their extreme. The engines are fundamentally connected to the fusion reactor, increasing their thrust even further and thereby allowing the Emerald Sword to fly at impressive speeds, traveling through interstellar space with relative ease."
     },
     {
@@ -57557,7 +57322,6 @@
       "thumbnail": "outfit/sheragi ews",
       "mass": 6,
       "outfit space": -6,
-      "unique": 1,
       "radar jamming": 10,
       "tactical scan power": 25,
       "scan interference": 2,
@@ -57577,7 +57341,6 @@
       "required crew": 10,
       "gun ports": -1,
       "spinal mount": -1,
-      "unique": 1,
       "weapon": {
         "sound": "dragonflame",
         "icon": "icon/dragonflame",
@@ -57614,7 +57377,6 @@
       "outfit space": -35,
       "weapon capacity": -35,
       "turret mounts": -1,
-      "unique": 1,
       "weapon": {
         "hardpoint sprite": "hardpoint/sheragiam",
         "hardpoint offset": 1.5,
@@ -57640,7 +57402,6 @@
       "weapon capacity": -47,
       "turret mounts": -1,
       "required crew": 1,
-      "unique": 1,
       "weapon": {
         "sprite": "projectile/pwavecannon",
         "spriteData": {
@@ -57678,7 +57439,6 @@
       "weapon capacity": -7,
       "fuel capacity": 36,
       "gun ports": -1,
-      "unique": 1,
       "operating costs": 150,
       "weapon": {
         "sprite": "projectile/shardactive",
@@ -57723,7 +57483,6 @@
       "outfit space": -33,
       "weapon capacity": -21,
       "gun ports": -1,
-      "unique": 1,
       "weapon": {
         "sprite": "projectile/hion",
         "spriteData": {
@@ -57752,7 +57511,6 @@
       "outfit space": -17,
       "weapon capacity": -17,
       "gun ports": -1,
-      "unique": 1,
       "weapon": {
         "sprite": "projectile/iasa",
         "spriteData": {
@@ -57774,7 +57532,7 @@
         "piercing": 0.33,
         "firing shields": 11
       },
-      "description": "Resja's chosen implement of death, Iasa was a drone ship's perfect coilgun, a fearsome, hungry weapon with respect for the shields of neither friend nor foe. It remains remarkably efficient, even after fifteen hundred years of waiting."
+      "description": "unique"
     },
     {
       "name": "\"Kis,\" Lethal Wish",
@@ -57788,7 +57546,6 @@
       "outfit space": -24,
       "weapon capacity": -24,
       "gun ports": -1,
-      "unique": 1,
       "weapon": {
         "sound": "drag cannon",
         "hit effect": "kis impact",
@@ -57801,7 +57558,7 @@
         "firing shields": 120,
         "submunition": "kis short range"
       },
-      "description": "Like a cold and ravenous beast, the frightful Kis tears through the defenses of anything that dares stride close enough to its jaws. At long range this weapon loses its high shield penetration but continues to output respectable damage, encouraging enemies to retreat while they still can."
+      "description": "unique"
     },
     {
       "name": "\"Torji,\" Lethal Sight",
@@ -57862,8 +57619,7 @@
       "outfit space": -10,
       "cooling": 28,
       "shield generation": -0.6,
-      "unique": 1,
-      "description": "Radiating excess heat through a starship's shield matrix, this compact, ancient cooling system is strikingly efficient. On Resja's furious drone ships, the shield strength that this saps is all but insignificant, but on lesser craft it may come with a cost to endurance."
+      "description": "unique"
     },
     {
       "name": "\"Sarija\" Heirloom Coilgun",
@@ -57921,7 +57677,6 @@
       "gun ports": -1,
       "spike capacity": 30,
       "spinal mount": -1,
-      "unplunderable": 1,
       "weapon": {
         "sprite": "projectile/sjeja kinetic lance",
         "spriteData": {
@@ -58022,8 +57777,6 @@
       "cloak": 0.05,
       "cloaking fuel": 0.04,
       "cloaking shields": 3.2,
-      "unique": 1,
-      "unplunderable": 1,
       "description": "An ancient cloaking device stolen from House Kaatrij. It has been temporarily deactivated by a detector device."
     },
     {
@@ -58620,7 +58373,6 @@
       "hull protection": 0.1,
       "inertia reduction": 0.15,
       "multimodal armor": -1,
-      "unplunderable": 1,
       "description": "\tThis configuration introduces well-ordered nanoscale voids into the armor's structure, reducing a warship's mass without compromising structural integrity."
     },
     {
@@ -58634,7 +58386,6 @@
       },
       "hull protection": 0.2,
       "multimodal armor": -1,
-      "unplunderable": 1,
       "description": "\tThis configuration strengthens the bonds between the atoms making up the armor, increasing its resistance to direct damage."
     },
     {
@@ -58648,7 +58399,6 @@
       },
       "hull repair multiplier": 0.75,
       "multimodal armor": -1,
-      "unplunderable": 1,
       "description": "\tThis configuration increases the plasticity of the armor, greatly increasing the effectiveness of in-combat repair efforts."
     },
     {
@@ -58664,7 +58414,6 @@
       "quantum keystone": 1,
       "scan interference": 3,
       "multimodal armor": -1,
-      "unplunderable": 1,
       "description": "\tThis configuration allows a vessel equipped with it to safely pass through unstable wormholes. As a side effect, it also substantially interferes with external scans of a vessel's cargo or outfits."
     },
     {
@@ -58677,8 +58426,7 @@
       "cost": 72000,
       "capture attack": 1.9,
       "capture defense": 3.2,
-      "unplunderable": 1,
-      "can jettison": 1,
+      "\"can": "jettison\"",
       "description": "While projectile weapons of this scale are considered obsolete in human space, having been superseded by laser weaponry, the Successors' generations of experience with high-power kinetic weapons have allowed them to produce this particularly terrifying railgun rifle, firing projectiles capable of piercing body armor and even intervening bulkheads. Particularly effective at repelling boarders, it is capable of interfacing with a Successor ship's computer and surveillance systems, routing target information to a built-in display."
     },
     {
@@ -58693,8 +58441,6 @@
       "heat protection": 5,
       "shield generation multiplier": -0.5,
       "starlining": 1,
-      "unique": 1,
-      "installable": -1,
       "description": "\tWith wires and connectors that snake through the entire interior of a ship, this outfit cannot be installed by non-specialists."
     },
     {
@@ -58931,14 +58677,15 @@
         "burst count": 4,
         "burst reload": 1,
         "reload": 7,
-        "firing energy": 9.1,
+        "firing energy": 13.3,
         "firing heat": 30.8,
-        "shield damage": 14,
-        "hull damage": 13.3,
-        "piercing": 0.05,
+        "shield damage": 1.75,
+        "discharge damage": 0.112,
+        "hull damage": 14.35,
+        "piercing": 0.08,
         "description": "\"cluster\""
       },
-      "description": "Unable to access large quantities of the high-quality weaponry produced by the High Houses, the People's Houses have had to work with what is available to them: mostly the relatively low-powered pulse lasers produced independently in Successor space. This pulse laser has had its safeties bypassed and its optics upgraded, allowing it to do more damage to shields at a lower power cost in exchange for producing substantially more heat."
+      "description": "Without access to the high-quality weaponry produced by the High Houses, the People's Houses have had to work with what is available to them: mostly the relatively low-powered pulse lasers produced independently in Successor space. Black-market fire controllers and a recalibrated pulse generator enable this upgraded laser to continuously adapt its firing frequencies, improving shield penetration and inducing lingering instabilities in a target's shield matrix that better prevent targets from using their inductive afterburners."
     },
     {
       "name": "Overcharged Laser Turret",
@@ -58966,21 +58713,22 @@
         "hardpoint offset": 8,
         "sound": "overcharged pulse laser",
         "hit effect": "overcharged pulse laser impact",
-        "inaccuracy": 5.5,
+        "inaccuracy": 3.5,
         "velocity": 490,
         "lifetime": 1,
         "turret turn": 3,
         "burst count": 4,
         "burst reload": 1,
         "reload": 7,
-        "firing energy": 12.6,
+        "firing energy": 18.62,
         "firing heat": 43.05,
-        "shield damage": 19.6,
-        "hull damage": 18.667,
-        "piercing": 0.05,
+        "shield damage": 2.45,
+        "discharge damage": 0.1568,
+        "hull damage": 20.09,
+        "piercing": 0.08,
         "description": "\"cluster\""
       },
-      "description": "Hand-crafted by the more colorful members of the People's Houses, this bespoke overcharged Pulse Laser turret has had even more power pumped into its laser generator compared to the fixed version, producing a truly prodigious amount of heat for a weapon of its size. Despite its inelegant design, it is nonetheless a fearsome weapon, especially considering that it retains the ability to partially punch through shielding."
+      "description": "Hand-crafted by the more colorful members of the People's Houses, this bespoke overcharged Pulse Laser turret has had even more power pumped into its laser generator compared to the fixed version. In addition, rapid actuators within the turret assembly allow it to partially compensate for jitter produced by the overcharging process, improving the weapon's performance at longer ranges."
     },
     {
       "name": "\"Sjeja\" Kinetic Lance",
@@ -59697,5 +59445,5 @@
       "description": "The history of the Wanderers is not without hardship and failure. Immortalized in a bronze mold, this withered branch recalls the time the Wanderers could not save a world, for skilled as they may be, they cannot stop destruction when it is actively sought after by others mightier than them. The fall of the Noble Watchwood, their cherished emblem, now stands as a solemn vow: when peace fails, they too must prepare to fight. To stand and fight with the Wanderers, this license grants access to their greatest warships."
     }
   ],
-  "parsedAt": "2026-11-01T03:35:10.230Z"
+  "parsedAt": "2026-12-01T13:21:17.363Z"
 }

@@ -1330,9 +1330,7 @@
         "hit force": -10000
       },
       "cloak": 0.04,
-      "cloaked communication": 1,
-      "cloak phasing": 1,
-      "cloaked scanning": 1
+      "cloak phasing": 1
     },
     "final explode": "\"archon a teleport\"",
     "description": "The Archon's presence is chilling. The \"ship\" has an almost organic appearance, but your ship's scanners give you no discernible information on its construction. What exactly it is you do not know, but you can feel that it is powerful.",
@@ -1486,11 +1484,8 @@
         "hit force": -10000
       },
       "cloak": 0.04,
-      "cloaked communication": 1,
       "cloak phasing": 1,
-      "cloaked scanning": 1,
       "jump speed": 1,
-      "hyperdrive": 1,
       "silent jumps": 1
     },
     "final explode": "\"archon a teleport\"",
@@ -4856,7 +4851,7 @@
       "outfit space": 210,
       "weapon capacity": 55,
       "engine capacity": 115,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 27,
         "shield damage": 265,
@@ -4934,7 +4929,7 @@
       "outfit space": 210,
       "weapon capacity": 60,
       "engine capacity": 95,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 27,
         "shield damage": 265,
@@ -5008,7 +5003,7 @@
       "outfit space": 240,
       "weapon capacity": 80,
       "engine capacity": 130,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 35,
         "shield damage": 350,
@@ -5081,7 +5076,7 @@
       "outfit space": 240,
       "weapon capacity": 100,
       "engine capacity": 115,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 35,
         "shield damage": 350,
@@ -5180,7 +5175,7 @@
       "outfit space": 620,
       "weapon capacity": 275,
       "engine capacity": 190,
-      "self destruct": 0.15,
+      "capture self destruct": 0.15,
       "weapon": {
         "blast radius": 170,
         "shield damage": 1750,
@@ -5284,7 +5279,7 @@
       "outfit space": 620,
       "weapon capacity": 310,
       "engine capacity": 165,
-      "self destruct": 0.15,
+      "capture self destruct": 0.15,
       "weapon": {
         "blast radius": 170,
         "shield damage": 1750,
@@ -5372,7 +5367,7 @@
       "outfit space": 450,
       "weapon capacity": 175,
       "engine capacity": 130,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 110,
         "shield damage": 1100,
@@ -5456,7 +5451,7 @@
       "outfit space": 450,
       "weapon capacity": 210,
       "engine capacity": 110,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 110,
         "shield damage": 1100,
@@ -5562,7 +5557,7 @@
       "outfit space": 680,
       "weapon capacity": 265,
       "engine capacity": 180,
-      "self destruct": 0.15,
+      "capture self destruct": 0.15,
       "weapon": {
         "blast radius": 90,
         "shield damage": 900,
@@ -5656,7 +5651,7 @@
       "outfit space": 680,
       "weapon capacity": 300,
       "engine capacity": 140,
-      "self destruct": 0.15,
+      "capture self destruct": 0.15,
       "weapon": {
         "blast radius": 90,
         "shield damage": 900,
@@ -5750,7 +5745,7 @@
       "outfit space": 400,
       "weapon capacity": 155,
       "engine capacity": 130,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 90,
         "shield damage": 900,
@@ -5838,7 +5833,7 @@
       "outfit space": 400,
       "weapon capacity": 175,
       "engine capacity": 110,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 90,
         "shield damage": 900,
@@ -5906,7 +5901,7 @@
       "outfit space": 265,
       "weapon capacity": 85,
       "engine capacity": 75,
-      "self destruct": 0,
+      "capture self destruct": 0,
       "weapon": {
         "blast radius": 45,
         "shield damage": 450,
@@ -5977,7 +5972,7 @@
       "outfit space": 265,
       "weapon capacity": 85,
       "engine capacity": 115,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 45,
         "shield damage": 450,
@@ -6048,7 +6043,7 @@
       "outfit space": 265,
       "weapon capacity": 85,
       "engine capacity": 115,
-      "self destruct": 0,
+      "capture self destruct": 0,
       "weapon": {
         "blast radius": 45,
         "shield damage": 450,
@@ -6115,7 +6110,7 @@
       "outfit space": 265,
       "weapon capacity": 100,
       "engine capacity": 75,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 45,
         "shield damage": 450,
@@ -6182,7 +6177,7 @@
       "outfit space": 265,
       "weapon capacity": 100,
       "engine capacity": 75,
-      "self destruct": 0,
+      "capture self destruct": 0,
       "weapon": {
         "blast radius": 45,
         "shield damage": 450,
@@ -6269,7 +6264,7 @@
       "outfit space": 310,
       "weapon capacity": 115,
       "engine capacity": 130,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 65,
         "shield damage": 650,
@@ -6348,7 +6343,7 @@
       "outfit space": 310,
       "weapon capacity": 145,
       "engine capacity": 110,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 65,
         "shield damage": 650,
@@ -6433,7 +6428,7 @@
       "outfit space": 450,
       "weapon capacity": 165,
       "engine capacity": 130,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 60,
         "shield damage": 600,
@@ -6522,7 +6517,7 @@
       "outfit space": 450,
       "weapon capacity": 180,
       "engine capacity": 110,
-      "self destruct": 0.25,
+      "capture self destruct": 0.25,
       "weapon": {
         "blast radius": 60,
         "shield damage": 600,
@@ -9191,8 +9186,8 @@
       "cost": 22895000,
       "shields": 29500,
       "hull": 11000,
-      "required crew": 157,
-      "bunks": 130,
+      "required crew": 78,
+      "bunks": 8,
       "mass": 2228,
       "drag": 25.5,
       "heat dissipation": 0.36,
@@ -9415,8 +9410,8 @@
       "cost": 29370000,
       "shields": 32500,
       "hull": 16500,
-      "required crew": 137,
-      "bunks": 357,
+      "required crew": 68,
+      "bunks": 135,
       "mass": 3542,
       "drag": 32.5,
       "heat dissipation": 0.24,
@@ -9441,146 +9436,6 @@
     "final explode": "\"final explosion large\"",
     "description": "After the Korath were exiled from their homelands, efficient resource collection became a priority. World-ships were too precious to risk on dangerous forays, and raiders lacked the cargo capacity. The Rano'erek-class Asteroid Dredging Ship, named for a respected civilian politician and economist, was born as an answer to this problem. \tFeaturing an abundance of cargo and passenger space in addition to their formidable defensive armament, these bulky ships can also offer potent support for frontline Palavrets.",
     "variant": "Rano'erek (Civilian)",
-    "baseShip": "Rano'erek"
-  },
-  {
-    "name": "Rano'erek (Rano'erek (Ground Assault))",
-    "engines": [
-      {
-        "x": 0,
-        "y": 179
-      },
-      {
-        "x": -32,
-        "y": 164,
-        "zoom": 0.7
-      },
-      {
-        "x": 32,
-        "y": 164,
-        "zoom": 0.7
-      }
-    ],
-    "reverseEngines": [
-      {
-        "x": -116,
-        "y": -68,
-        "position": "zoom 0.6"
-      },
-      {
-        "x": 116,
-        "y": -68,
-        "position": "zoom 0.6"
-      },
-      {
-        "x": -80.5,
-        "y": 73,
-        "position": "zoom 0.7"
-      },
-      {
-        "x": 80.5,
-        "y": 73,
-        "position": "zoom 0.7"
-      }
-    ],
-    "steeringEngines": [],
-    "guns": [],
-    "turrets": [
-      {
-        "x": 0,
-        "y": -153,
-        "turret": ""
-      },
-      {
-        "x": -37.5,
-        "y": -152.5,
-        "turret": ""
-      },
-      {
-        "x": 37.5,
-        "y": -152.5,
-        "turret": ""
-      },
-      {
-        "x": -45,
-        "y": -27.5,
-        "turret": ""
-      },
-      {
-        "x": 45,
-        "y": -27.5,
-        "turret": ""
-      },
-      {
-        "x": -85.5,
-        "y": 128,
-        "turret": ""
-      },
-      {
-        "x": 85.5,
-        "y": 128,
-        "turret": ""
-      }
-    ],
-    "bays": [
-      {
-        "type": "Fighter",
-        "x": -93.5,
-        "y": -61,
-        "launch effect": "korath internal"
-      },
-      {
-        "type": "Fighter",
-        "x": 93.5,
-        "y": -61,
-        "launch effect": "korath internal"
-      },
-      {
-        "type": "Fighter",
-        "x": -84,
-        "y": 174,
-        "launch effect": "korath internal"
-      },
-      {
-        "type": "Fighter",
-        "x": 84,
-        "y": 174,
-        "launch effect": "korath internal"
-      }
-    ],
-    "sprite": "ship/dredger",
-    "thumbnail": "thumbnail/dredger",
-    "administrative cost": "9",
-    "attributes": {
-      "category": "Utility",
-      "cost": 29370000,
-      "shields": 32500,
-      "hull": 16500,
-      "required crew": 137,
-      "bunks": 449,
-      "mass": 3657,
-      "drag": 32.5,
-      "heat dissipation": 0.24,
-      "fuel capacity": 900,
-      "cargo space": 555,
-      "outfit space": 515,
-      "weapon capacity": 276,
-      "engine capacity": 206,
-      "weapon": {
-        "blast radius": 300,
-        "shield damage": 4600,
-        "hull damage": 2300,
-        "hit force": 5900
-      }
-    },
-    "tiny explosion": "120",
-    "small explosion": "60",
-    "medium explosion": "70",
-    "large explosion": "50",
-    "huge explosion": "15",
-    "final explode": "\"final explosion large\"",
-    "description": "After the Korath were exiled from their homelands, efficient resource collection became a priority. World-ships were too precious to risk on dangerous forays, and raiders lacked the cargo capacity. The Rano'erek-class Asteroid Dredging Ship, named for a respected civilian politician and economist, was born as an answer to this problem. \tFeaturing an abundance of cargo and passenger space in addition to their formidable defensive armament, these bulky ships can also offer potent support for frontline Palavrets.",
-    "variant": "Rano'erek (Ground Assault)",
     "baseShip": "Rano'erek"
   },
   {
@@ -9733,8 +9588,8 @@
       "cost": 22895000,
       "shields": 29500,
       "hull": 11000,
-      "required crew": 157,
-      "bunks": 250,
+      "required crew": 78,
+      "bunks": 128,
       "mass": 2228,
       "drag": 25.5,
       "heat dissipation": 0.36,
@@ -11422,7 +11277,6 @@
       "cloaked shield permeability": 1,
       "cloaking energy": 4,
       "cloaking fuel": 0.075,
-      "cloaked communication": 1,
       "atmosphere scan": 100,
       "outfit scan power": 12,
       "outfit scan efficiency": 12,
@@ -11449,7 +11303,8 @@
         "shield damage": 100,
         "hull damage": 150,
         "hit force": 250
-      }
+      },
+      "description": "\"cloaked communication\""
     },
     "tiny explosion": "30",
     "small explosion": "20",
@@ -11552,7 +11407,6 @@
       "cloaked shield permeability": 1,
       "cloaking energy": 4,
       "cloaking fuel": 0.075,
-      "cloaked communication": 1,
       "gaslining": 1,
       "outfit scan power": 18,
       "outfit scan efficiency": 22,
@@ -11565,7 +11419,8 @@
         "shield damage": 2400,
         "hull damage": 1200,
         "hit force": 3000
-      }
+      },
+      "description": "\"cloaked communication\""
     },
     "leak": "50 50",
     "flame": "50 80",
